@@ -153,6 +153,6 @@ python src/build_powerbi.py       # tidy tables + Power BI project
 
 ## 👤 Author
 
-**Jainam Jain**: [GitHub](https://github.com/JainamJain07) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN)
+**Jainam Jain**: [GitHub](https://github.com/JainamJain07) · [LinkedIn](https://www.linkedin.com/in/jain-jainam/)
 
 If you work in beauty, D2C or marketing analytics and found this useful, I'd love to hear from you.
