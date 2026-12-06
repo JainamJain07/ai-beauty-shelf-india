@@ -1,0 +1,30 @@
+table apps
+	lineageTag: 62b6b84d-0848-4a87-8310-65586006f3cc
+
+	column app
+		dataType: string
+		lineageTag: fcdb72df-d442-4fa8-9c2c-fbea26a7fbf8
+		summarizeBy: none
+		sourceColumn: app
+
+		annotation SummarizationSetBy = Automatic
+
+	column search_mode
+		dataType: string
+		lineageTag: 40f552de-7f92-47b5-bdec-23125664450d
+		summarizeBy: none
+		sourceColumn: search_mode
+
+		annotation SummarizationSetBy = Automatic
+
+	partition apps = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\apps.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					#"Changed Types" = Table.TransformColumnTypes(#"Promoted Headers", {{"app", type text}, {"search_mode", type text}})
+				in
+					#"Changed Types"
+
+	annotation PBI_ResultType = Table

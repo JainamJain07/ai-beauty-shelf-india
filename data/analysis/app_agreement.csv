@@ -1,0 +1,7 @@
+app_1,app_2,avg_overlap_%,same_first_brand_%
+ChatGPT,Claude,24.3,35.0
+ChatGPT,Gemini,26.3,31.0
+ChatGPT,Perplexity,21.9,27.0
+Claude,Gemini,35.2,42.0
+Claude,Perplexity,28.5,32.0
+Gemini,Perplexity,20.1,27.0

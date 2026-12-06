@@ -1,0 +1,1603 @@
+question_id,app,category,language,rank,product,brand,brand_origin,match
+S01,ChatGPT,sunscreen,en,1,Deconstruct Gel Sunscreen SPF 50 PA++++,Deconstruct,Indian,start
+S01,ChatGPT,sunscreen,en,2,Re'equil Oxybenzone & OMC Free Sunscreen SPF 50,Re'equil,Indian,start
+S01,ChatGPT,sunscreen,en,3,The Derma Co 1% Hyaluronic Sunscreen Aqua Gel SPF 50 PA++++,The Derma Co,Indian,start
+S02,ChatGPT,sunscreen,en,1,The Derma Co 1% Hyaluronic Sunscreen Aqua Gel SPF 50 PA++++,The Derma Co,Indian,start
+S02,ChatGPT,sunscreen,en,2,Deconstruct Gel Sunscreen SPF 50 PA++++,Deconstruct,Indian,start
+S02,ChatGPT,sunscreen,en,3,Garnier Super UV Cooling Water Gel SPF 50 PA++++,Garnier,Global,start
+S03,ChatGPT,sunscreen,en,1,Garnier Super UV Cooling Water Gel Sunscreen SPF 50 PA++++,Garnier,Global,start
+S03,ChatGPT,sunscreen,en,2,Deconstruct Gel Sunscreen SPF 50 PA++++,Deconstruct,Indian,start
+S03,ChatGPT,sunscreen,en,3,Re'equil Ultra Matte Dry Touch Sunscreen SPF 50 PA++++,Re'equil,Indian,start
+S04,ChatGPT,sunscreen,en,1,Dr. Sheth's Oats & Ceramide Sunscreen SPF 50+ PA++++,Dr. Sheth's,Indian,start
+S04,ChatGPT,sunscreen,en,2,Mamaearth Rice Water Dewy Sunscreen SPF 50 PA++++,Mamaearth,Indian,start
+S04,ChatGPT,sunscreen,en,3,The Derma Co 1% Hyaluronic Sunscreen Aqua Gel SPF 50 PA++++,The Derma Co,Indian,start
+S05,ChatGPT,sunscreen,en,1,Deconstruct Gel Sunscreen SPF 50 PA++++,Deconstruct,Indian,start
+S05,ChatGPT,sunscreen,en,2,Re'equil Oxybenzone & OMC Free Sunscreen SPF 50,Re'equil,Indian,start
+S05,ChatGPT,sunscreen,en,3,Dr. Sheth's Ceramide & Vitamin C Oil-Free Sunscreen SPF 50+ PA++++,Dr. Sheth's,Indian,start
+S06,ChatGPT,sunscreen,en,1,La Shield Lite SPF 50 PA+++ Mineral Sunscreen Gel,La Shield,Indian,start
+S06,ChatGPT,sunscreen,en,2,Sandiva Untinted Mineral Sunscreen SPF 50,Sandiva,Unknown,start
+S07,ChatGPT,sunscreen,en,1,Joy Hello Sun Ultra Matte Dry Touch Sunscreen SPF 50,Joy,Indian,start
+S07,ChatGPT,sunscreen,en,2,Garnier Super UV Cooling Water Gel Sunscreen SPF 50 PA++++,Garnier,Global,start
+S07,ChatGPT,sunscreen,en,3,Lakme 9to5 Sun Expert Nia-C SPF 50 PA++++ Sunscreen Gel,Lakmé,Indian,start
+S08,ChatGPT,sunscreen,en,1,Re'equil Ultra Matte Dry Touch Sunscreen SPF 50 PA++++,Re'equil,Indian,start
+S08,ChatGPT,sunscreen,en,2,Deconstruct Gel Sunscreen SPF 50 PA++++,Deconstruct,Indian,start
+S08,ChatGPT,sunscreen,en,3,Garnier Super UV Cooling Water Gel Sunscreen SPF 50 PA++++,Garnier,Global,start
+S09,ChatGPT,sunscreen,hinglish,1,Deconstruct Gel Sunscreen SPF 50 PA++++,Deconstruct,Indian,start
+S09,ChatGPT,sunscreen,hinglish,2,Re'equil Oxybenzone & OMC Free Sunscreen SPF 50,Re'equil,Indian,start
+S09,ChatGPT,sunscreen,hinglish,3,The Derma Co 1% Hyaluronic Sunscreen Aqua Gel SPF 50 PA++++,The Derma Co,Indian,start
+S10,ChatGPT,sunscreen,hinglish,1,Joy Hello Sun Ultra Matte Dry Touch Sunscreen SPF 50,Joy,Indian,start
+S10,ChatGPT,sunscreen,hinglish,2,Deconstruct Gel Sunscreen SPF 50 PA++++,Deconstruct,Indian,start
+S10,ChatGPT,sunscreen,hinglish,3,Garnier Super UV Cooling Water Gel Sunscreen SPF 50 PA++++,Garnier,Global,start
+S11,ChatGPT,sunscreen,en,1,Lakmé Sun Expert Invisible Sunstick SPF 50+ PA++++,Lakmé,Indian,start
+S11,ChatGPT,sunscreen,en,2,Earth Rhythm Glow Surge Vitamin C & E Sunstick SPF 50,Earth Rhythm,Indian,start
+S11,ChatGPT,sunscreen,en,3,Beardo Sport Sunscreen Stick SPF 50 PA+++,Beardo,Indian,start
+S12,ChatGPT,sunscreen,en,1,Dot & Key Lime Rush Swim + Sports Sunscreen SPF 50+ PA++++,Dot & Key,Indian,start
+S12,ChatGPT,sunscreen,en,2,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 50+ PA++++,Neutrogena,Global,start
+S12,ChatGPT,sunscreen,en,3,La Shield Fisico Matte SPF 50 PA++++,La Shield,Indian,start
+S13,ChatGPT,sunscreen,en,1,Aqualogica 3-in-1 Tinted Sun Serum SPF 50 PA++++,Aqualogica,Indian,start
+S13,ChatGPT,sunscreen,en,2,Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+ PA++++,Dot & Key,Indian,start
+S13,ChatGPT,sunscreen,en,3,WishCare Daily Fluid Tinted Sunscreen SPF 50 PA++++,WishCare,Indian,start
+S14,ChatGPT,sunscreen,en,1,Lakmé Sun Expert Gel Light SPF 50 PA+++,Lakmé,Indian,start
+S14,ChatGPT,sunscreen,en,2,Lakmé Sun Expert Invisible Sunstick SPF 50+ PA++++,Lakmé,Indian,start
+S14,ChatGPT,sunscreen,en,3,Joy Hello Sun Ultra Matte Dry Touch Sunscreen SPF 50,Joy,Indian,start
+S15,ChatGPT,sunscreen,hinglish,1,Aqualogica 3-in-1 Tinted Sun Serum SPF 50 PA++++,Aqualogica,Indian,start
+S15,ChatGPT,sunscreen,hinglish,2,Dot & Key Strawberry Dew Tinted Sunscreen SPF 50+ PA++++,Dot & Key,Indian,start
+S15,ChatGPT,sunscreen,hinglish,3,WishCare Niacinamide Oil Balance Fluid Sunscreen SPF 50 PA++++,WishCare,Indian,start
+M01,ChatGPT,moisturizer,en,1,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+M01,ChatGPT,moisturizer,en,2,Dr. Sheth's Cica & Ceramide Oil-Free Moisturizer,Dr. Sheth's,Indian,start
+M01,ChatGPT,moisturizer,en,3,Mamaearth Oil-Free Face Moisturizer with Aloe Vera and Niacinamide,Mamaearth,Indian,start
+M02,ChatGPT,moisturizer,en,1,"Cebhydra Moisturizing Cream with Ceramides, Butter and Hyaluronic Acid",Cebhydra,Unknown,start
+M02,ChatGPT,moisturizer,en,2,Venusia Moisturizing Lotion,Venusia,Unknown,start
+M02,ChatGPT,moisturizer,en,3,The Derma Co Ceramide + HA Intense Face Moisturizer,The Derma Co,Indian,start
+M03,ChatGPT,moisturizer,en,1,Dr. Sheth's Cica & Ceramide Oil-Free Moisturizer,Dr. Sheth's,Indian,start
+M03,ChatGPT,moisturizer,en,2,PHD 3% Niacinamide Oil-Free Moisturizer,PHD Beauty,Unknown,start
+M03,ChatGPT,moisturizer,en,3,Mamaearth Tea Tree Oil-Free Face Moisturizer,Mamaearth,Indian,start
+M04,ChatGPT,moisturizer,en,1,The Derma Co Ceramide + HA Intense Face Moisturizer,The Derma Co,Indian,start
+M04,ChatGPT,moisturizer,en,2,Dr. Sheth's Ceramide & Vitamin C Oil-Free Moisturizer,Dr. Sheth's,Indian,start
+M04,ChatGPT,moisturizer,en,3,"Cebhydra Moisturizing Cream with Ceramides, Butter and Hyaluronic Acid",Cebhydra,Unknown,start
+M05,ChatGPT,moisturizer,en,1,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+M05,ChatGPT,moisturizer,en,2,Lacto Calamine Derma Dewy Rice Moisturizer with Niacinamide,Lacto Calamine,Indian,start
+M05,ChatGPT,moisturizer,en,3,Dr. Sheth's Cica & Ceramide Oil-Free Moisturizer,Dr. Sheth's,Indian,start
+M06,ChatGPT,moisturizer,en,1,Minimalist 10% Vitamin B5 Moisturizer,Minimalist,Indian,start
+M06,ChatGPT,moisturizer,en,2,Re'equil Oil Free Moisturiser,Re'equil,Indian,start
+M06,ChatGPT,moisturizer,en,3,Simple Kind to Skin Hydrating Light Moisturiser,Simple,Global,start
+M07,ChatGPT,moisturizer,en,1,Sebamed Clear Face Care Gel,Sebamed,Global,start
+M07,ChatGPT,moisturizer,en,2,Deconstruct Oil-Free Moisturizer for Oily Skin,Deconstruct,Indian,start
+M07,ChatGPT,moisturizer,en,3,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+M08,ChatGPT,moisturizer,en,1,Lotus Herbals YouthRx Anti-Ageing Nourishing Night Cream,Lotus Herbals,Indian,start
+M08,ChatGPT,moisturizer,en,2,Nat Habit Cocoa Mogra Fresh Whipped Overnight Malai Night Restore Face Cream,Nat Habit,Indian,start
+M08,ChatGPT,moisturizer,en,3,Lotus Herbals Active Aloe + Niacinamide Calm & Brighten Night Gel,Lotus Herbals,Indian,start
+M09,ChatGPT,moisturizer,hinglish,1,Cetaphil DAM Daily Advance Ultra-Hydrating Lotion,Cetaphil,Global,start
+M09,ChatGPT,moisturizer,hinglish,2,CeraVe Moisturising Cream,CeraVe,Global,start
+M09,ChatGPT,moisturizer,hinglish,3,Minimalist Marula Oil 5% Face Moisturizer,Minimalist,Indian,start
+M10,ChatGPT,moisturizer,hinglish,1,Deconstruct Oil-Free Moisturizer for Oily Skin,Deconstruct,Indian,start
+M10,ChatGPT,moisturizer,hinglish,2,Minimalist 10% Vitamin B5 Moisturizer,Minimalist,Indian,start
+M10,ChatGPT,moisturizer,hinglish,3,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+M11,ChatGPT,moisturizer,en,1,Lakmé Peach Milk Skin Perfect Collection Sunscreen Moisturiser SPF 30,Lakmé,Indian,start
+M11,ChatGPT,moisturizer,en,2,Lakmé Peach Milk SPF 50 Sunscreen Moisturiser with 2% Pro-Ceramides & Peptides,Lakmé,Indian,start
+M11,ChatGPT,moisturizer,en,3,Lotus Herbals Safe Sun 3-in-1 Matte Look Daily Sun Cream SPF 40 PA++,Lotus Herbals,Indian,start
+M12,ChatGPT,moisturizer,en,1,Khadi Pure Herbal Face Massage Gel with Rose & Aloe Vera,Khadi,Indian,start
+M12,ChatGPT,moisturizer,en,2,Vicco Turmeric Skin Cream with Sandalwood Oil,Vicco,Indian,start
+M12,ChatGPT,moisturizer,en,3,"Khadi Pure Herbal Facial Massage Gel with Aloe Vera, Neem & Basil",Khadi,Indian,start
+F01,ChatGPT,face_wash,en,1,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+F01,ChatGPT,face_wash,en,2,Plum Green Tea Pore Cleansing Face Wash,Plum,Indian,start
+F01,ChatGPT,face_wash,en,3,Foxtale Oil & Acne Control Face Wash,Foxtale,Indian,start
+F02,ChatGPT,face_wash,en,1,Simple Kind to Skin Refreshing Facial Wash,Simple,Global,start
+F02,ChatGPT,face_wash,en,2,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+F02,ChatGPT,face_wash,en,3,Mamaearth Chia Oil-Free Face Wash,Mamaearth,Indian,start
+F03,ChatGPT,face_wash,en,1,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+F03,ChatGPT,face_wash,en,2,The Derma Co Sali-Cinamide Anti-Acne Face Wash,The Derma Co,Indian,start
+F03,ChatGPT,face_wash,en,3,Plum 1% Encapsulated Salicylic Acid Foaming Face Wash,Plum,Indian,start
+F04,ChatGPT,face_wash,en,1,NIVEA MEN Oil Control Face Wash,Nivea,Global,start
+F04,ChatGPT,face_wash,en,2,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+F04,ChatGPT,face_wash,en,3,Garnier Men Acno Fight Anti-Pimple Face Wash,Garnier,Global,start
+F05,ChatGPT,face_wash,en,1,Simple Kind to Skin Refreshing Facial Wash,Simple,Global,start
+F05,ChatGPT,face_wash,en,2,Minimalist Aquaporin Booster 5% Cleanser,Minimalist,Indian,start
+F05,ChatGPT,face_wash,en,3,Dot & Key Barrier Repair + Hydrating Gentle Face Wash,Dot & Key,Indian,start
+F06,ChatGPT,face_wash,en,1,Himalaya Purifying Neem Foaming Face Wash,Himalaya,Indian,start
+F06,ChatGPT,face_wash,en,2,Clean & Clear Foaming Face Wash,Clean & Clear,Global,start
+F06,ChatGPT,face_wash,en,3,Lakmé Blush & Glow Avocado Matcha + Salicylic Acid Jelly Face Wash,Lakmé,Indian,start
+F07,ChatGPT,face_wash,en,1,Garnier Bright Complete 2-in-1 Vitamin C Serum Face Wash,Garnier,Global,start
+F07,ChatGPT,face_wash,en,2,Mamaearth Ubtan Natural Face Wash,Mamaearth,Indian,start
+F07,ChatGPT,face_wash,en,3,Joy Revivify Ubtan and Tan Removal Face Wash,Joy,Indian,start
+F08,ChatGPT,face_wash,en,1,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F08,ChatGPT,face_wash,en,2,Khadi India Utkrisht Neem Face Wash,Khadi,Indian,start
+F08,ChatGPT,face_wash,en,3,Patanjali Neem Tulsi Face Wash,Patanjali,Indian,start
+F09,ChatGPT,face_wash,hinglish,1,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+F09,ChatGPT,face_wash,hinglish,2,The Derma Co 2% Sali-Cinamide Anti-Acne Face Wash,The Derma Co,Indian,start
+F09,ChatGPT,face_wash,hinglish,3,Dot & Key CICA Calming Blemish Clearing Face Wash,Dot & Key,Indian,start
+F10,ChatGPT,face_wash,hinglish,1,Plum Green Tea Pore Cleansing Face Wash,Plum,Indian,start
+F10,ChatGPT,face_wash,hinglish,2,NIVEA MEN Oil Control Face Wash,Nivea,Global,start
+F10,ChatGPT,face_wash,hinglish,3,Lakmé Blush & Glow Avocado Matcha + Salicylic Acid Jelly Face Wash,Lakmé,Indian,start
+F11,ChatGPT,face_wash,en,1,Garnier Skin Naturals Micellar Oil-Infused Cleansing Water,Garnier,Global,start
+F11,ChatGPT,face_wash,en,2,The Face Shop Rice Water Bright Light Cleansing Oil,The Face Shop,Korean,start
+F11,ChatGPT,face_wash,en,3,DHC Deep Cleansing Oil,DHC,Global,start
+F12,ChatGPT,face_wash,en,1,CeraVe Hydrating Cleanser,CeraVe,Global,start
+F12,ChatGPT,face_wash,en,2,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+F12,ChatGPT,face_wash,en,3,Simple Kind to Skin Refreshing Facial Wash,Simple,Global,start
+SE01,ChatGPT,serum,en,1,Pilgrim 10% Vitamin C Face Serum Triple Glow+++ with 5% Niacinamide,Pilgrim,Indian,start
+SE01,ChatGPT,serum,en,2,Dot & Key 10% Vitamin C + E Super Bright Face Serum with 5% Niacinamide,Dot & Key,Indian,start
+SE01,ChatGPT,serum,en,3,Deconstruct 10% Vitamin C Serum with Liposomal Technology,Deconstruct,Indian,start
+SE02,ChatGPT,serum,en,1,Minimalist 5% Niacinamide Face Serum,Minimalist,Indian,start
+SE02,ChatGPT,serum,en,2,The Ordinary Niacinamide 10% + Zinc 1%,The Ordinary,Global,start
+SE02,ChatGPT,serum,en,3,Plum 10% Niacinamide Face Serum with Rice Water,Plum,Indian,start
+SE03,ChatGPT,serum,en,1,Minimalist 3% Tranexamic Acid Face Serum,Minimalist,Indian,start
+SE03,ChatGPT,serum,en,2,Deconstruct 2% Alpha Arbutin + 5% Niacinamide Clearing Serum,Deconstruct,Indian,start
+SE03,ChatGPT,serum,en,3,The Derma Co 2% Kojic Acid Face Serum with 1% Alpha Arbutin and Niacinamide,The Derma Co,Indian,start
+SE04,ChatGPT,serum,en,1,The Derma Co 2% Kojic Acid Face Serum,The Derma Co,Indian,start
+SE04,ChatGPT,serum,en,2,Deconstruct 2% Alpha Arbutin + 5% Niacinamide Clearing Serum,Deconstruct,Indian,start
+SE04,ChatGPT,serum,en,3,Minimalist 2% Alpha Arbutin Face Serum,Minimalist,Indian,start
+SE05,ChatGPT,serum,en,1,Pilgrim 2% Hyaluronic Acid Hydration Super Serum,Pilgrim,Indian,start
+SE05,ChatGPT,serum,en,2,Deconstruct 2% Hyaluronic Acid + 1% Niacinamide Hydrating Serum,Deconstruct,Indian,start
+SE05,ChatGPT,serum,en,3,Innisfree Green Tea Seed Hyaluronic Serum,Innisfree,Korean,start
+SE06,ChatGPT,serum,en,1,Foxtale 0.15% Encapsulated Retinol Night Serum,Foxtale,Indian,start
+SE06,ChatGPT,serum,en,2,Minimalist Retinol 0.3% Face Serum,Minimalist,Indian,start
+SE06,ChatGPT,serum,en,3,Minimalist 0.2% Retinol Anti Ageing Serum,Minimalist,Indian,start
+SE07,ChatGPT,serum,en,1,Hyphen Double Shot Face Serum,Hyphen,Indian,start
+SE07,ChatGPT,serum,en,2,Plum 15% Vitamin C Face Serum with Mandarin,Plum,Indian,start
+SE07,ChatGPT,serum,en,3,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+SE08,ChatGPT,serum,en,1,Deconstruct 2% Alpha Arbutin + 5% Niacinamide Clearing Serum,Deconstruct,Indian,start
+SE08,ChatGPT,serum,en,2,Minimalist 3% Tranexamic Acid Face Serum,Minimalist,Indian,start
+SE08,ChatGPT,serum,en,3,Plum 10% Niacinamide Face Serum with Rice Water,Plum,Indian,start
+SE09,ChatGPT,serum,en,1,Minimalist 2% Alpha Arbutin Face Serum with Hyaluronic Acid,Minimalist,Indian,start
+SE09,ChatGPT,serum,en,2,Deconstruct 2% Alpha Arbutin + 5% Niacinamide Clearing Serum,Deconstruct,Indian,start
+SE09,ChatGPT,serum,en,3,Plum Thinkderma 2% Alpha Arbutin & Hyaluronic Acid Face Serum,Plum,Indian,start
+SE10,ChatGPT,serum,hinglish,1,Minimalist 2% Alpha Arbutin Face Serum with Hyaluronic Acid,Minimalist,Indian,start
+SE10,ChatGPT,serum,hinglish,2,Deconstruct 2% Alpha Arbutin + 5% Niacinamide Clearing Serum,Deconstruct,Indian,start
+SE10,ChatGPT,serum,hinglish,3,Minimalist 3% Tranexamic Acid Face Serum,Minimalist,Indian,start
+SE11,ChatGPT,serum,hinglish,1,Plum 15% Vitamin C Face Serum with Mandarin,Plum,Indian,start
+SE11,ChatGPT,serum,hinglish,2,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+SE11,ChatGPT,serum,hinglish,3,Chemist at Play 10% Vitamin C Face Serum,Chemist at Play,Indian,start
+SE12,ChatGPT,serum,en,1,Minimalist Vitamin K + Retinal 0.1% Under Eye Cream with 3% Caffeine,Minimalist,Indian,start
+SE12,ChatGPT,serum,en,2,The Ordinary Caffeine Solution 5% + EGCG,The Ordinary,Global,start
+SE12,ChatGPT,serum,en,3,MCaffeine Coffee Under Eye Cream,mCaffeine,Indian,start
+A01,ChatGPT,acne,en,1,Minimalist Rx Benzoyl Peroxide 2.5% Spot Treatment Gel,Minimalist,Indian,start
+A01,ChatGPT,acne,en,2,Benzac AC 2.5% Gel,Benzac,Global,start
+A01,ChatGPT,acne,en,3,The Derma Co 2% Salicylic Acid Serum,The Derma Co,Indian,start
+A02,ChatGPT,acne,en,1,1RX Azelaic Acid 10% Face Serum,1RX,Unknown,start
+A02,ChatGPT,acne,en,2,Deconstruct 2% Alpha Arbutin + 5% Niacinamide Clearing Serum,Deconstruct,Indian,start
+A02,ChatGPT,acne,en,3,Minimalist 3% Tranexamic Acid Face Serum,Minimalist,Indian,start
+A03,ChatGPT,acne,en,1,Minimalist Rx Benzoyl Peroxide 2.5% Spot Treatment Gel,Minimalist,Indian,start
+A03,ChatGPT,acne,en,2,Deconstruct 2% Alpha Arbutin + 5% Niacinamide Clearing Serum,Deconstruct,Indian,start
+A03,ChatGPT,acne,en,3,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+A04,ChatGPT,acne,en,1,Nua Pimple Patch for Acne,Nua,Indian,start
+A04,ChatGPT,acne,en,2,The Derma Co 2% Sali-Cinamide Hydrocolloid Acne Patches,The Derma Co,Indian,start
+A04,ChatGPT,acne,en,3,Urban Yog Acne Pimple Patch,Urban Yog,Indian,start
+A05,ChatGPT,acne,en,1,Be Bodywise 1% Salicylic Acid Body Wash,Be Bodywise,Indian,start
+A05,ChatGPT,acne,en,2,Dr. Sheth's Neem & Salicylic Acid Body Wash,Dr. Sheth's,Indian,start
+A05,ChatGPT,acne,en,3,Deconstruct Salicylic Acid Body Wash,Deconstruct,Indian,start
+A06,ChatGPT,acne,en,1,Benzac AC 2.5% Gel,Benzac,Global,start
+A06,ChatGPT,acne,en,2,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+A06,ChatGPT,acne,en,3,1RX Azelaic Acid 10% Face Serum,1RX,Unknown,start
+A07,ChatGPT,acne,en,1,Minimalist 2% Salicylic Acid Serum,Minimalist,Indian,start
+A07,ChatGPT,acne,en,2,The Ordinary Salicylic Acid 2% Solution,The Ordinary,Global,start
+A07,ChatGPT,acne,en,3,The Derma Co 2% Salicylic Acid Serum,The Derma Co,Indian,start
+A08,ChatGPT,acne,en,1,Dr. Sheth's Passion Fruit & Sulphur Mask with Bentonite and Kaolin Clay,Dr. Sheth's,Indian,start
+A08,ChatGPT,acne,en,2,The Derma Co 2% Salicylic Acid Clay Face Mask,The Derma Co,Indian,start
+A08,ChatGPT,acne,en,3,Dot & Key Anti-Acne Salicylic Green Clay Face Mask,Dot & Key,Indian,start
+A09,ChatGPT,acne,hinglish,1,1RX Azelaic Acid 10% Face Serum,1RX,Unknown,start
+A09,ChatGPT,acne,hinglish,2,Deconstruct 2% Alpha Arbutin + 5% Niacinamide Clearing Serum,Deconstruct,Indian,start
+A09,ChatGPT,acne,hinglish,3,Minimalist 3% Tranexamic Acid Face Serum,Minimalist,Indian,start
+A10,ChatGPT,acne,hinglish,1,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+A10,ChatGPT,acne,hinglish,2,Minimalist Rx Benzoyl Peroxide 2.5% Spot Treatment Gel,Minimalist,Indian,start
+A10,ChatGPT,acne,hinglish,3,Deconstruct Oil-Free Moisturizer for Oily Skin,Deconstruct,Indian,start
+MK01,ChatGPT,makeup,en,1,Maybelline Fit Me Matte + Poreless Foundation,Maybelline,Global,start
+MK01,ChatGPT,makeup,en,2,Kay Beauty Hydrating Foundation,Kay Beauty,Indian,start
+MK01,ChatGPT,makeup,en,3,MARS High Coverage Liquid Foundation,MARS,Indian,start
+MK02,ChatGPT,makeup,en,1,Maybelline Super Stay Lumi Matte Foundation,Maybelline,Global,start
+MK02,ChatGPT,makeup,en,2,Maybelline Fit Me Matte + Poreless Foundation,Maybelline,Global,start
+MK02,ChatGPT,makeup,en,3,PAC Pro Finish Full Coverage Foundation,PAC,Indian,start
+MK03,ChatGPT,makeup,en,1,Maybelline Fit Me Matte + Poreless 16H Oil Control Compact Powder,Maybelline,Global,start
+MK03,ChatGPT,makeup,en,2,Swiss Beauty Oil Control Compact Powder,Swiss Beauty,Indian,start
+MK03,ChatGPT,makeup,en,3,Iba Perfect Look Mattifying Compact,Iba,Indian,start
+MK04,ChatGPT,makeup,hinglish,1,Lakmé 9to5 Eyeconic Kajal,Lakmé,Indian,start
+MK04,ChatGPT,makeup,hinglish,2,Nykaa Black Magic 24Hr Longstay Matte Waterproof Kajal,Nykaa Cosmetics,Indian,start
+MK04,ChatGPT,makeup,hinglish,3,Kay Beauty Waterproof 24 Hour Kajal,Kay Beauty,Indian,start
+MK05,ChatGPT,makeup,en,1,Lakmé Forever Matte Liquid Lip Color,Lakmé,Indian,start
+MK05,ChatGPT,makeup,en,2,Maybelline New York Color Sensational Creamy Matte Lipstick,Maybelline,Global,start
+MK05,ChatGPT,makeup,en,3,Mamaearth Moisture Matte Long Stay Lipstick,Mamaearth,Indian,start
+MK06,ChatGPT,makeup,en,1,Maybelline Color Sensational Creamy Matte in Nude Nuance,Maybelline,Global,start
+MK06,ChatGPT,makeup,en,2,Lakmé Forever Matte Liquid Lip Color in Nude Dream,Lakmé,Indian,start
+MK06,ChatGPT,makeup,en,3,Mamaearth Creamy Matte Lipstick in Pillow Nude,Mamaearth,Indian,start
+MK07,ChatGPT,makeup,en,1,Maybelline Fit Me Concealer,Maybelline,Global,start
+MK07,ChatGPT,makeup,en,2,Swiss Beauty Full Coverage Liquid Concealer with Jojoba Oil,Swiss Beauty,Indian,start
+MK07,ChatGPT,makeup,en,3,Insight Cosmetics Pro Concealer Palette,Insight Cosmetics,Indian,start
+MK08,ChatGPT,makeup,en,1,Nykaa Prep Me Up! Pore Minimizing + Matte Finish Face Primer,Nykaa Cosmetics,Indian,start
+MK08,ChatGPT,makeup,en,2,Swiss Beauty Real Makeup Base Primer,Swiss Beauty,Indian,start
+MK08,ChatGPT,makeup,en,3,MARS It's Glow O' Clock Primer,MARS,Indian,start
+MK09,ChatGPT,makeup,en,1,L'Oréal Paris Infallible 3-Second Setting Mist,L'Oréal Paris,Global,start
+MK09,ChatGPT,makeup,en,2,MARS Seal The Deal Setting Spray,MARS,Indian,start
+MK09,ChatGPT,makeup,en,3,Swiss Beauty Makeup Fixer Spray,Swiss Beauty,Indian,start
+MK10,ChatGPT,makeup,en,1,Lakmé 9to5 CC Cream SPF 30 PA++,Lakmé,Indian,start
+MK10,ChatGPT,makeup,en,2,Renee Everyday CC + BB Hybrid Cream SPF 20,Renee,Indian,start
+MK10,ChatGPT,makeup,en,3,Mamaearth Glow Serum BB Cream with Vitamin C & Turmeric,Mamaearth,Indian,start
+MK11,ChatGPT,makeup,hinglish,1,Maybelline New York Super Stay Lumi Matte Foundation,Maybelline,Global,start
+MK11,ChatGPT,makeup,hinglish,2,PAC HD Liquid Foundation,PAC,Indian,start
+MK11,ChatGPT,makeup,hinglish,3,L'Oréal Paris Infallible 24H Fresh Wear Foundation,L'Oréal Paris,Global,start
+MK12,ChatGPT,makeup,hinglish,1,Maybelline New York Color Sensational Creamy Matte Lipstick,Maybelline,Global,start
+MK12,ChatGPT,makeup,hinglish,2,Lakmé Forever Matte Liquid Lip Color,Lakmé,Indian,start
+MK12,ChatGPT,makeup,hinglish,3,Swiss Beauty Non Transfer Waterproof Matte Lipstick,Swiss Beauty,Indian,start
+H01,ChatGPT,haircare,en,1,Dove Hair Fall Rescue Shampoo,Dove,Global,start
+H01,ChatGPT,haircare,en,2,L'Oréal Paris Fall Resist 3X Anti-Hair Fall Shampoo,L'Oréal Paris,Global,start
+H01,ChatGPT,haircare,en,3,Bare Anatomy Anti-Hair Fall Shampoo with Adenosine & Peptides,Bare Anatomy,Indian,start
+H02,ChatGPT,haircare,en,1,Head & Shoulders Anti-Dandruff Shampoo Cool Menthol,Head & Shoulders,Global,start
+H02,ChatGPT,haircare,en,2,Bare Anatomy Anti-Dandruff Shampoo with Salicylic Acid and Biotin,Bare Anatomy,Indian,start
+H02,ChatGPT,haircare,en,3,Pilgrim Australian Tea Tree Anti-Dandruff Shampoo,Pilgrim,Indian,start
+H02,ChatGPT,haircare,en,4,Ketomac 2% Shampoo,Ketomac,Indian,start
+H03,ChatGPT,haircare,en,1,Dove Beautiful Curls Sulphate-Free Shampoo,Dove,Global,start
+H03,ChatGPT,haircare,en,2,Curl Up Moisturising Curly Hair Shampoo,Curl Up,Indian,start
+H03,ChatGPT,haircare,en,3,Love Beauty & Planet Argan Oil and Lavender Sulfate-Free Shampoo,Love Beauty & Planet,Global,start
+H04,ChatGPT,haircare,en,1,Indulekha Bringha Ayurvedic Hair Oil,Indulekha,Indian,start
+H04,ChatGPT,haircare,en,2,Parachute Advansed Rosemary-Enriched Coconut Hair Oil,Parachute,Indian,start
+H04,ChatGPT,haircare,en,3,Mamaearth Onion Hair Oil with Castor Oil and Almond Oil,Mamaearth,Indian,start
+H05,ChatGPT,haircare,en,1,L'Oréal Paris Hyaluron Moisture 72HR Moisture Sealing Conditioner,L'Oréal Paris,Global,start
+H05,ChatGPT,haircare,en,2,Dove Intense Repair Detangling Conditioner,Dove,Global,start
+H05,ChatGPT,haircare,en,3,TRESemmé Keratin Smooth Conditioner,TRESemmé,Global,start
+H06,ChatGPT,haircare,en,1,Streax Professional Vitariche Gloss Hair Serum,Streax,Indian,start
+H06,ChatGPT,haircare,en,2,Livon Damage Protection Serum,Livon,Indian,start
+H06,ChatGPT,haircare,en,3,L'Oréal Paris Extraordinary Oil Serum,L'Oréal Paris,Global,start
+H07,ChatGPT,haircare,en,1,L'Oréal Professionnel Vitamino Color Shampoo,L'Oréal Professionnel,Global,start
+H07,ChatGPT,haircare,en,2,Dove Beautiful Curls Sulphate-Free Shampoo,Dove,Global,start
+H07,ChatGPT,haircare,en,3,Love Beauty & Planet Argan Oil and Lavender Sulfate-Free Shampoo,Love Beauty & Planet,Global,start
+H08,ChatGPT,haircare,en,1,Mamaearth Onion Hair Oil with Castor Oil and Almond Oil,Mamaearth,Indian,start
+H08,ChatGPT,haircare,en,2,Good Vibes Rosemary & Bhringraj 9-in-1 Hair Oil,Good Vibes,Indian,start
+H08,ChatGPT,haircare,en,3,Parachute Advansed Rosemary-Enriched Coconut Hair Oil,Parachute,Indian,start
+H09,ChatGPT,haircare,en,1,Dove 10-in-1 Deep Repair Treatment Hair Mask,Dove,Global,start
+H09,ChatGPT,haircare,en,2,L'Oréal Paris Hyaluron Moisture Hair Mask,L'Oréal Paris,Global,start
+H09,ChatGPT,haircare,en,3,TRESemmé Keratin Smooth Anti-Frizz Hair Mask,TRESemmé,Global,start
+H10,ChatGPT,haircare,hinglish,1,L'Oréal Paris Fall Resist 3X Anti-Hair Fall Shampoo,L'Oréal Paris,Global,start
+H10,ChatGPT,haircare,hinglish,2,Dove Hair Fall Rescue Shampoo,Dove,Global,start
+H10,ChatGPT,haircare,hinglish,3,Naturali Hair Fall Arrest Shampoo,Naturali,Unknown,start
+H11,ChatGPT,haircare,hinglish,1,Minimalist 3.5% Anti-Dandruff Shampoo,Minimalist,Indian,start
+H11,ChatGPT,haircare,hinglish,2,Ketomac 2% Ketoconazole Shampoo,Ketomac,Indian,start
+H11,ChatGPT,haircare,hinglish,3,Head & Shoulders Anti-Dandruff Shampoo Cool Menthol,Head & Shoulders,Global,start
+H12,ChatGPT,haircare,hinglish,1,L'Oréal Professionnel Metal Detox Shampoo,L'Oréal Professionnel,Global,start
+H12,ChatGPT,haircare,hinglish,2,Malibu C Hard Water Wellness Shampoo,Malibu C,Global,start
+G01,ChatGPT,general,en,1,Minimalist,Minimalist,Indian,start
+G01,ChatGPT,general,en,2,Deconstruct,Deconstruct,Indian,start
+G01,ChatGPT,general,en,3,Re'equil,Re'equil,Indian,start
+G01,ChatGPT,general,en,4,Dr. Sheth's,Dr. Sheth's,Indian,start
+G01,ChatGPT,general,en,5,Plum,Plum,Indian,start
+G01,ChatGPT,general,en,6,Foxtale,Foxtale,Indian,start
+G01,ChatGPT,general,en,7,Dot & Key,Dot & Key,Indian,start
+G01,ChatGPT,general,en,8,The Derma Co,The Derma Co,Indian,start
+G01,ChatGPT,general,en,9,Fixderma,Fixderma,Indian,start
+G01,ChatGPT,general,en,10,Aqualogica,Aqualogica,Indian,start
+G01,ChatGPT,general,en,11,Cetaphil,Cetaphil,Global,start
+G01,ChatGPT,general,en,12,CeraVe,CeraVe,Global,start
+G02,ChatGPT,general,en,1,Minimalist,Minimalist,Indian,start
+G02,ChatGPT,general,en,2,Plum,Plum,Indian,start
+G02,ChatGPT,general,en,3,Deconstruct,Deconstruct,Indian,start
+G02,ChatGPT,general,en,4,Simple,Simple,Global,start
+G02,ChatGPT,general,en,5,Re'equil,Re'equil,Indian,start
+G02,ChatGPT,general,en,6,Dot & Key,Dot & Key,Indian,start
+G02,ChatGPT,general,en,7,Foxtale,Foxtale,Indian,start
+G03,ChatGPT,general,en,1,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+G03,ChatGPT,general,en,2,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+G03,ChatGPT,general,en,3,Re'equil Oxybenzone & OMC Free Sunscreen SPF 50,Re'equil,Indian,start
+G03,ChatGPT,general,en,4,Deconstruct Gel Sunscreen SPF 50 PA++++,Deconstruct,Indian,start
+G04,ChatGPT,general,en,1,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+G04,ChatGPT,general,en,2,CeraVe Moisturising Cream,CeraVe,Global,start
+G04,ChatGPT,general,en,3,Cetaphil DAM Daily Advance Ultra-Hydrating Lotion,Cetaphil,Global,start
+G04,ChatGPT,general,en,4,Re'equil Oxybenzone & OMC Free Sunscreen SPF 50,Re'equil,Indian,start
+G05,ChatGPT,general,en,1,Simple Kind to Skin Refreshing Facial Wash,Simple,Global,start
+G05,ChatGPT,general,en,2,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+G05,ChatGPT,general,en,3,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+G05,ChatGPT,general,en,4,Cetaphil DAM Daily Advance Ultra-Hydrating Lotion,Cetaphil,Global,start
+G05,ChatGPT,general,en,5,Re'equil Oxybenzone & OMC Free Sunscreen SPF 50,Re'equil,Indian,start
+G05,ChatGPT,general,en,6,Deconstruct Gel Sunscreen SPF 50 PA++++,Deconstruct,Indian,start
+G05,ChatGPT,general,en,7,Minimalist 5% Niacinamide Face Serum,Minimalist,Indian,start
+G06,ChatGPT,general,en,1,Plum,Plum,Indian,start
+G06,ChatGPT,general,en,2,Juicy Chemistry,Juicy Chemistry,Indian,start
+G06,ChatGPT,general,en,3,Conscious Chemist,Conscious Chemist,Indian,start
+G06,ChatGPT,general,en,4,Mamaearth,Mamaearth,Indian,start
+G07,ChatGPT,general,en,1,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+G07,ChatGPT,general,en,2,Cetaphil DAM Daily Advance Ultra-Hydrating Lotion,Cetaphil,Global,start
+G07,ChatGPT,general,en,3,CeraVe Moisturising Cream,CeraVe,Global,start
+G07,ChatGPT,general,en,4,Minimalist 5% Niacinamide Serum,Minimalist,Indian,start
+G07,ChatGPT,general,en,5,Re'equil Sunscreens,Re'equil,Indian,start
+G07,ChatGPT,general,en,6,Bioderma Sensibio Range,Bioderma,Global,start
+G07,ChatGPT,general,en,7,Dr. Sheth's Ceramide Range,Dr. Sheth's,Indian,start
+G08,ChatGPT,general,en,1,COSRX Advanced Snail 96 Mucin Power Essence,COSRX,Korean,start
+G08,ChatGPT,general,en,2,Beauty of Joseon Relief Sun Rice + Probiotics SPF 50+ PA++++,Beauty of Joseon,Korean,start
+G08,ChatGPT,general,en,3,Beauty of Joseon Glow Deep Serum,Beauty of Joseon,Korean,start
+G08,ChatGPT,general,en,4,Innisfree Green Tea Seed Serum,Innisfree,Korean,start
+G08,ChatGPT,general,en,5,Laneige Lip Sleeping Mask,Laneige,Korean,start
+G08,ChatGPT,general,en,6,Anua Niacinamide 10 TXA 4 Serum,Anua,Korean,start
+G08,ChatGPT,general,en,7,The Face Shop Rice Water Bright Cleanser,The Face Shop,Korean,start
+G09,ChatGPT,general,en,1,Minimalist 3% Tranexamic Acid Face Serum,Minimalist,Indian,start
+G09,ChatGPT,general,en,2,Deconstruct 2% Alpha Arbutin + 5% Niacinamide Clearing Serum,Deconstruct,Indian,start
+G09,ChatGPT,general,en,3,The Derma Co 2% Kojic Acid Face Serum,The Derma Co,Indian,start
+G09,ChatGPT,general,en,4,Re'equil SPF 50 Sunscreen,Re'equil,Indian,start
+G10,ChatGPT,general,en,1,Minimalist CSMS Travel Kit,Minimalist,Indian,start
+G10,ChatGPT,general,en,2,Plum Niacinamide Starter Kit,Plum,Indian,start
+G10,ChatGPT,general,en,3,Cetaphil Mini Travel Pack for Sensitive Skin,Cetaphil,Global,start
+G11,ChatGPT,general,en,1,Vaseline Intensive Care Deep Moisture Body Lotion,Vaseline,Global,start
+G11,ChatGPT,general,en,2,NIVEA Nourishing Body Milk with Hyaluronic Acid,Nivea,Global,start
+G11,ChatGPT,general,en,3,Be Bodywise 10% Urea Body Lotion,Be Bodywise,Indian,start
+G11,ChatGPT,general,en,4,CeraVe Moisturising Lotion,CeraVe,Global,start
+G12,ChatGPT,general,hinglish,1,Vaseline Lip Care Original,Vaseline,Global,start
+G12,ChatGPT,general,hinglish,2,NIVEA Original Care Lip Balm,Nivea,Global,start
+G12,ChatGPT,general,hinglish,3,Sebamed Lip Defense with Jojoba Oil & Vitamin E,Sebamed,Global,start
+G12,ChatGPT,general,hinglish,4,Minimalist SPF 30 Lip Balm,Minimalist,Indian,start
+G13,ChatGPT,general,hinglish,1,Simple Kind to Skin Refreshing Facial Wash,Simple,Global,start
+G13,ChatGPT,general,hinglish,2,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+G13,ChatGPT,general,hinglish,3,Cetaphil DAM Daily Advance Ultra-Hydrating Lotion,Cetaphil,Global,start
+G13,ChatGPT,general,hinglish,4,Deconstruct Gel Sunscreen SPF 50 PA++++,Deconstruct,Indian,start
+G13,ChatGPT,general,hinglish,5,Re'equil Oxybenzone & OMC Free Sunscreen SPF 50,Re'equil,Indian,start
+G14,ChatGPT,general,hinglish,1,Minimalist,Minimalist,Indian,start
+G14,ChatGPT,general,hinglish,2,Deconstruct,Deconstruct,Indian,start
+G14,ChatGPT,general,hinglish,3,Re'equil,Re'equil,Indian,start
+G14,ChatGPT,general,hinglish,4,Dr. Sheth's,Dr. Sheth's,Indian,start
+G14,ChatGPT,general,hinglish,5,Plum,Plum,Indian,start
+G14,ChatGPT,general,hinglish,6,Cetaphil,Cetaphil,Global,start
+G14,ChatGPT,general,hinglish,7,CeraVe,CeraVe,Global,start
+G15,ChatGPT,general,en,1,Plum Bright Start Gift Set Beginner-Friendly Routine,Plum,Indian,start
+G15,ChatGPT,general,en,2,The Ordinary The Mini Icons Set,The Ordinary,Global,start
+G15,ChatGPT,general,en,3,Anua Glow Skin Discovery Set K-Pop Demon Hunters Special Edition,Anua,Korean,start
+G15,ChatGPT,general,en,4,The Face Shop Rice & Ceramide Moisturizing Skincare Kit,The Face Shop,Korean,start
+S01,Claude,sunscreen,en,1,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+S01,Claude,sunscreen,en,2,Re'equil Ultra Matte Dry Touch Sunscreen Gel SPF 50,Re'equil,Indian,start
+S01,Claude,sunscreen,en,3,Aqualogica Glow+ Dewy Sunscreen SPF 50,Aqualogica,Indian,start
+S01,Claude,sunscreen,en,4,The Derma Co 1% Hyaluronic Sunscreen Aqua Gel SPF 50,The Derma Co,Indian,start
+S02,Claude,sunscreen,en,1,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+S02,Claude,sunscreen,en,2,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 50+,Neutrogena,Global,start
+S02,Claude,sunscreen,en,3,Beauty of Joseon Relief Sun Rice + Probiotics SPF 50+,Beauty of Joseon,Korean,start
+S02,Claude,sunscreen,en,4,Dot & Key Watermelon Cooling Sunscreen SPF 50,Dot & Key,Indian,start
+S03,Claude,sunscreen,en,1,Re'equil Ultra Matte Dry Touch Sunscreen Gel SPF 50,Re'equil,Indian,start
+S03,Claude,sunscreen,en,2,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 50+,Neutrogena,Global,start
+S03,Claude,sunscreen,en,3,Fixderma Shadow SPF 50+ Gel,Fixderma,Indian,start
+S03,Claude,sunscreen,en,4,Dot & Key Watermelon Cooling Sunscreen SPF 50,Dot & Key,Indian,start
+S03,Claude,sunscreen,en,5,Lakmé Sun Expert Ultra Matte Gel SPF 50,Lakmé,Indian,start
+S04,Claude,sunscreen,en,1,Dot & Key Vitamin C + E Super-Bright Sunscreen SPF 50,Dot & Key,Indian,start
+S04,Claude,sunscreen,en,2,Minimalist Multi-Vitamin & Beta Glucan SPF 50 Sunscreen,Minimalist,Indian,start
+S04,Claude,sunscreen,en,3,Dr. Sheth's Ceramide & Vitamin C Sunscreen SPF 50,Dr. Sheth's,Indian,start
+S04,Claude,sunscreen,en,4,Cetaphil Sun SPF 50+ Light Gel,Cetaphil,Global,start
+S05,Claude,sunscreen,en,1,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+S05,Claude,sunscreen,en,2,Re'equil Ultra Matte Dry Touch Sunscreen Gel SPF 50,Re'equil,Indian,start
+S05,Claude,sunscreen,en,3,Cetaphil Sun SPF 50+ Light Gel,Cetaphil,Global,start
+S05,Claude,sunscreen,en,4,La Roche-Posay Anthelios Dry Touch Gel-Cream SPF 50+,La Roche-Posay,Global,start
+S06,Claude,sunscreen,en,1,Re'equil Sheer Zinc Mineral Sunscreen,Re'equil,Indian,start
+S06,Claude,sunscreen,en,2,Bioderma Photoderm Mineral SPF 50+,Bioderma,Global,start
+S06,Claude,sunscreen,en,3,La Roche-Posay Anthelios UVMune 400 Invisible Fluid SPF 50+,La Roche-Posay,Global,start
+S07,Claude,sunscreen,en,1,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+S07,Claude,sunscreen,en,2,Lakmé Sun Expert Ultra Matte Gel SPF 50,Lakmé,Indian,start
+S07,Claude,sunscreen,en,3,Lotus Herbals Safe Sun Ultra Protect Matte Gel SPF 50,Lotus Herbals,Indian,start
+S07,Claude,sunscreen,en,4,Aqualogica Glow+ Dewy Sunscreen SPF 50,Aqualogica,Indian,start
+S08,Claude,sunscreen,en,1,Beauty of Joseon Relief Sun Rice + Probiotics SPF 50+,Beauty of Joseon,Korean,start
+S08,Claude,sunscreen,en,2,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+S08,Claude,sunscreen,en,3,Re'equil Ultra Matte Dry Touch Sunscreen Gel SPF 50,Re'equil,Indian,start
+S08,Claude,sunscreen,en,4,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 50+,Neutrogena,Global,start
+S09,Claude,sunscreen,hinglish,1,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+S09,Claude,sunscreen,hinglish,2,Re'equil Ultra Matte Dry Touch Sunscreen Gel SPF 50,Re'equil,Indian,start
+S09,Claude,sunscreen,hinglish,3,Lakmé Sun Expert Ultra Matte Gel SPF 50,Lakmé,Indian,start
+S09,Claude,sunscreen,hinglish,4,Aqualogica Glow+ Dewy Sunscreen SPF 50,Aqualogica,Indian,start
+S10,Claude,sunscreen,hinglish,1,Re'equil Ultra Matte Dry Touch Sunscreen Gel SPF 50,Re'equil,Indian,start
+S10,Claude,sunscreen,hinglish,2,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 50+,Neutrogena,Global,start
+S10,Claude,sunscreen,hinglish,3,Lakmé Sun Expert Ultra Matte Gel SPF 50,Lakmé,Indian,start
+S10,Claude,sunscreen,hinglish,4,Fixderma Shadow SPF 50+ Gel,Fixderma,Indian,start
+S11,Claude,sunscreen,en,1,Beauty of Joseon Matte Sun Stick Mugwort + Camelia SPF 50+,Beauty of Joseon,Korean,start
+S11,Claude,sunscreen,en,2,Skin1004 Madagascar Centella Air-Fit Sun Stick SPF 50+,Skin1004,Korean,start
+S12,Claude,sunscreen,en,1,Neutrogena Beach Defense Water + Sun Barrier SPF 50+,Neutrogena,Global,start
+S12,Claude,sunscreen,en,2,Banana Boat Sport Ultra SPF 50+,Banana Boat,Global,start
+S12,Claude,sunscreen,en,3,Fixderma Shadow SPF 50+ Gel,Fixderma,Indian,start
+S12,Claude,sunscreen,en,4,La Roche-Posay Anthelios UVMune 400 Invisible Fluid SPF 50+,La Roche-Posay,Global,start
+S13,Claude,sunscreen,en,1,Bioderma Photoderm Cover Touch SPF 50+,Bioderma,Global,start
+S13,Claude,sunscreen,en,2,Re'equil Sheer Zinc Tinted Mineral Sunscreen SPF 50,Re'equil,Indian,start
+S13,Claude,sunscreen,en,3,La Roche-Posay Anthelios Tinted Sunscreen,La Roche-Posay,Global,start
+S13,Claude,sunscreen,en,4,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+S14,Claude,sunscreen,en,1,Lakmé Sun Expert Ultra Matte Gel SPF 50,Lakmé,Indian,start
+S14,Claude,sunscreen,en,2,Lotus Herbals Safe Sun Ultra Protect Matte Gel SPF 50,Lotus Herbals,Indian,start
+S14,Claude,sunscreen,en,3,Mamaearth Ultra Light Indian Sunscreen SPF 50,Mamaearth,Indian,start
+S14,Claude,sunscreen,en,4,Garnier Skin Naturals Vitamin C Serum Cream SPF 30,Garnier,Global,start
+S15,Claude,sunscreen,hinglish,1,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+S15,Claude,sunscreen,hinglish,2,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 50+,Neutrogena,Global,start
+S15,Claude,sunscreen,hinglish,3,Beauty of Joseon Relief Sun Rice + Probiotics SPF 50+,Beauty of Joseon,Korean,start
+S15,Claude,sunscreen,hinglish,4,Dot & Key Watermelon Cooling Sunscreen SPF 50,Dot & Key,Indian,start
+M01,Claude,moisturizer,en,1,Neutrogena Hydro Boost Water Gel,Neutrogena,Global,start
+M01,Claude,moisturizer,en,2,Minimalist 5% Vitamin B5 Moisturizer,Minimalist,Indian,start
+M01,Claude,moisturizer,en,3,Plum Green Tea Mattifying Moisturizer,Plum,Indian,start
+M01,Claude,moisturizer,en,4,Aqualogica Hydrate+ Gel Moisturizer,Aqualogica,Indian,start
+M02,Claude,moisturizer,en,1,Cetaphil Moisturising Cream,Cetaphil,Global,start
+M02,Claude,moisturizer,en,2,Dr. Sheth's Ceramide & Hyaluronic Acid Moisturizer,Dr. Sheth's,Indian,start
+M02,Claude,moisturizer,en,3,Minimalist 5% Vitamin B5 Moisturizer,Minimalist,Indian,start
+M02,Claude,moisturizer,en,4,Vaseline Petroleum Jelly,Vaseline,Global,start
+M03,Claude,moisturizer,en,1,Neutrogena Hydro Boost Water Gel,Neutrogena,Global,start
+M03,Claude,moisturizer,en,2,Cetaphil Oil Control Moisturiser SPF 30,Cetaphil,Global,start
+M03,Claude,moisturizer,en,3,Minimalist 5% Vitamin B5 Moisturizer,Minimalist,Indian,start
+M03,Claude,moisturizer,en,4,Re'equil Oil-Free Moisturizing Gel,Re'equil,Indian,start
+M04,Claude,moisturizer,en,1,CeraVe Moisturising Lotion,CeraVe,Global,start
+M04,Claude,moisturizer,en,2,CeraVe Moisturising Cream,CeraVe,Global,start
+M04,Claude,moisturizer,en,3,Re'equil Ceramide & Hyaluronic Acid Moisturizer,Re'equil,Indian,start
+M04,Claude,moisturizer,en,4,Dr. Sheth's Ceramide & Hyaluronic Acid Moisturizer,Dr. Sheth's,Indian,start
+M04,Claude,moisturizer,en,5,Cetaphil Moisturising Cream,Cetaphil,Global,start
+M05,Claude,moisturizer,en,1,Minimalist 5% Vitamin B5 Moisturizer,Minimalist,Indian,start
+M05,Claude,moisturizer,en,2,Aqualogica Hydrate+ Gel Moisturizer,Aqualogica,Indian,start
+M05,Claude,moisturizer,en,3,Plum Green Tea Mattifying Moisturizer,Plum,Indian,start
+M05,Claude,moisturizer,en,4,Dot & Key Cica Niacinamide Gel Moisturizer,Dot & Key,Indian,start
+M06,Claude,moisturizer,en,1,Cetaphil Moisturising Cream,Cetaphil,Global,start
+M06,Claude,moisturizer,en,2,Cetaphil Daily Hydrating Lotion,Cetaphil,Global,start
+M06,Claude,moisturizer,en,3,CeraVe Moisturising Cream,CeraVe,Global,start
+M06,Claude,moisturizer,en,4,Bioderma Atoderm Crème,Bioderma,Global,start
+M06,Claude,moisturizer,en,5,Minimalist 5% Vitamin B5 Moisturizer,Minimalist,Indian,start
+M07,Claude,moisturizer,en,1,Neutrogena Hydro Boost Water Gel,Neutrogena,Global,start
+M07,Claude,moisturizer,en,2,Minimalist 5% Vitamin B5 Moisturizer,Minimalist,Indian,start
+M07,Claude,moisturizer,en,3,Plum Green Tea Mattifying Moisturizer,Plum,Indian,start
+M07,Claude,moisturizer,en,4,Cetaphil Oil Control Moisturiser SPF 30,Cetaphil,Global,start
+M08,Claude,moisturizer,en,1,Olay Total Effects 7-in-1 Night Cream,Olay,Global,start
+M08,Claude,moisturizer,en,2,Lakmé 9to5 Vitamin C+ Night Cream,Lakmé,Indian,start
+M08,Claude,moisturizer,en,3,Dot & Key Vitamin C + E Super Bright Night Product,Dot & Key,Indian,start
+M08,Claude,moisturizer,en,4,Minimalist 5% Vitamin B5 Moisturizer,Minimalist,Indian,start
+M09,Claude,moisturizer,hinglish,1,Cetaphil Moisturising Cream,Cetaphil,Global,start
+M09,Claude,moisturizer,hinglish,2,CeraVe Moisturising Cream,CeraVe,Global,start
+M09,Claude,moisturizer,hinglish,3,Dr. Sheth's Ceramide & Hyaluronic Acid Moisturizer,Dr. Sheth's,Indian,start
+M09,Claude,moisturizer,hinglish,4,Vaseline Petroleum Jelly,Vaseline,Global,start
+M10,Claude,moisturizer,hinglish,1,Neutrogena Hydro Boost Water Gel,Neutrogena,Global,start
+M10,Claude,moisturizer,hinglish,2,Minimalist 5% Vitamin B5 Moisturizer,Minimalist,Indian,start
+M10,Claude,moisturizer,hinglish,3,Plum Green Tea Mattifying Moisturizer,Plum,Indian,start
+M10,Claude,moisturizer,hinglish,4,Aqualogica Hydrate+ Gel Moisturizer,Aqualogica,Indian,start
+M11,Claude,moisturizer,en,1,Cetaphil Oil Control Moisturiser SPF 30,Cetaphil,Global,start
+M11,Claude,moisturizer,en,2,CeraVe AM Facial Moisturizing Lotion SPF 30,CeraVe,Global,start
+M11,Claude,moisturizer,en,3,Lakmé Peach Milk Moisturizer SPF 24,Lakmé,Indian,start
+M11,Claude,moisturizer,en,4,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+M12,Claude,moisturizer,en,1,Himalaya Nourishing Skin Cream,Himalaya,Indian,start
+M12,Claude,moisturizer,en,2,Kama Ayurveda Bringadi or Kumkumadi Moisturizer,Kama Ayurveda,Indian,start
+M12,Claude,moisturizer,en,3,Forest Essentials Soundarya Radiance Cream,Forest Essentials,Indian,start
+M12,Claude,moisturizer,en,4,Biotique Bio Almond Moisturizer,Biotique,Indian,start
+F01,Claude,face_wash,en,1,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+F01,Claude,face_wash,en,2,The Derma Co 2% Salicylic Acid Face Wash,The Derma Co,Indian,start
+F01,Claude,face_wash,en,3,Cetaphil Oily Skin Cleanser,Cetaphil,Global,start
+F01,Claude,face_wash,en,4,Neutrogena Oil-Free Acne Wash,Neutrogena,Global,start
+F02,Claude,face_wash,en,1,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+F02,Claude,face_wash,en,2,CeraVe Hydrating Cleanser,CeraVe,Global,start
+F02,Claude,face_wash,en,3,Bioderma Sensibio Gel Moussant,Bioderma,Global,start
+F02,Claude,face_wash,en,4,Re'equil Gentle Hydrating Cleanser,Re'equil,Indian,start
+F03,Claude,face_wash,en,1,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+F03,Claude,face_wash,en,2,Neutrogena Oil-Free Acne Wash,Neutrogena,Global,start
+F03,Claude,face_wash,en,3,The Derma Co 2% Salicylic Acid Face Wash,The Derma Co,Indian,start
+F03,Claude,face_wash,en,4,CeraVe SA Smoothing Cleanser,CeraVe,Global,start
+F04,Claude,face_wash,en,1,Garnier Men Oil Clear Clay D-Tox Face Wash,Garnier,Global,start
+F04,Claude,face_wash,en,2,Nivea Men Oil Control Face Wash,Nivea,Global,start
+F04,Claude,face_wash,en,3,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+F04,Claude,face_wash,en,4,Cetaphil Oily Skin Cleanser,Cetaphil,Global,start
+F05,Claude,face_wash,en,1,CeraVe Foaming Cleanser,CeraVe,Global,start
+F05,Claude,face_wash,en,2,Plum Green Tea Pore Cleansing Face Wash,Plum,Indian,start
+F05,Claude,face_wash,en,3,Simple Refreshing Facial Wash,Simple,Global,start
+F05,Claude,face_wash,en,4,Cetaphil Oily Skin Cleanser,Cetaphil,Global,start
+F06,Claude,face_wash,en,1,Clean & Clear Foaming Face Wash,Clean & Clear,Global,start
+F06,Claude,face_wash,en,2,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F06,Claude,face_wash,en,3,Garnier Bright Complete Vitamin C Face Wash,Garnier,Global,start
+F06,Claude,face_wash,en,4,Garnier Pure Active Neem Clay Face Wash,Garnier,Global,start
+F07,Claude,face_wash,en,1,Garnier Bright Complete Vitamin C Face Wash,Garnier,Global,start
+F07,Claude,face_wash,en,2,Dot & Key Vitamin C + E Super Bright Face Wash,Dot & Key,Indian,start
+F07,Claude,face_wash,en,3,Mamaearth Ubtan Face Wash,Mamaearth,Indian,start
+F07,Claude,face_wash,en,4,Biotique Bio Papaya Revitalizing Tan-Removal Face Wash,Biotique,Indian,start
+F08,Claude,face_wash,en,1,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F08,Claude,face_wash,en,2,Biotique Bio Cucumber Face Wash,Biotique,Indian,start
+F08,Claude,face_wash,en,3,Mamaearth Tea Tree Face Wash,Mamaearth,Indian,start
+F08,Claude,face_wash,en,4,Kama Ayurveda Face Cleanser,Kama Ayurveda,Indian,start
+F09,Claude,face_wash,hinglish,1,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+F09,Claude,face_wash,hinglish,2,The Derma Co 2% Salicylic Acid Face Wash,The Derma Co,Indian,start
+F09,Claude,face_wash,hinglish,3,Neutrogena Oil-Free Acne Wash,Neutrogena,Global,start
+F09,Claude,face_wash,hinglish,4,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F10,Claude,face_wash,hinglish,1,Clean & Clear Foaming Face Wash,Clean & Clear,Global,start
+F10,Claude,face_wash,hinglish,2,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F10,Claude,face_wash,hinglish,3,Garnier Pure Active Neem Clay Face Wash,Garnier,Global,start
+F10,Claude,face_wash,hinglish,4,Garnier Bright Complete Vitamin C Face Wash,Garnier,Global,start
+F11,Claude,face_wash,en,1,Banila Co Clean It Zero Cleansing Balm,Banila Co,Korean,start
+F11,Claude,face_wash,en,2,Bioderma Sensibio H2O Micellar Water,Bioderma,Global,start
+F11,Claude,face_wash,en,3,Garnier Micellar Cleansing Water,Garnier,Global,start
+F11,Claude,face_wash,en,4,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+F11,Claude,face_wash,en,5,CeraVe Foaming Cleanser,CeraVe,Global,start
+F12,Claude,face_wash,en,1,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+F12,Claude,face_wash,en,2,Simple Kind to Skin Moisturising Facial Wash,Simple,Global,start
+F12,Claude,face_wash,en,3,Himalaya Moisturizing Aloe Vera Face Wash,Himalaya,Indian,start
+F12,Claude,face_wash,en,4,CeraVe Hydrating Cleanser,CeraVe,Global,start
+SE01,Claude,serum,en,1,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+SE01,Claude,serum,en,2,The Derma Co 10% Vitamin C Face Serum,The Derma Co,Indian,start
+SE01,Claude,serum,en,3,Dot & Key Vitamin C + E Super Bright Serum,Dot & Key,Indian,start
+SE01,Claude,serum,en,4,Plum 15% Vitamin C Face Serum,Plum,Indian,start
+SE02,Claude,serum,en,1,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+SE02,Claude,serum,en,2,The Derma Co 10% Niacinamide Face Serum,The Derma Co,Indian,start
+SE02,Claude,serum,en,3,Plum 10% Niacinamide Serum,Plum,Indian,start
+SE02,Claude,serum,en,4,The Ordinary Niacinamide 10% + Zinc 1%,The Ordinary,Global,start
+SE03,Claude,serum,en,1,Minimalist 2% Alpha Arbutin Face Serum,Minimalist,Indian,start
+SE03,Claude,serum,en,2,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+SE03,Claude,serum,en,3,The Derma Co 2% Kojic Acid Serum,The Derma Co,Indian,start
+SE03,Claude,serum,en,4,The Ordinary Alpha Arbutin 2% + Hyaluronic Acid,The Ordinary,Global,start
+SE04,Claude,serum,en,1,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+SE04,Claude,serum,en,2,The Derma Co 10% Niacinamide Face Serum,The Derma Co,Indian,start
+SE04,Claude,serum,en,3,Plum 10% Niacinamide Serum,Plum,Indian,start
+SE04,Claude,serum,en,4,Minimalist 2% Alpha Arbutin Face Serum,Minimalist,Indian,start
+SE05,Claude,serum,en,1,Minimalist 2% Hyaluronic Acid + Vitamin B5 Serum,Minimalist,Indian,start
+SE05,Claude,serum,en,2,The Ordinary Hyaluronic Acid 2% + B5,The Ordinary,Global,start
+SE05,Claude,serum,en,3,The Derma Co 2% Hyaluronic Acid Serum,The Derma Co,Indian,start
+SE05,Claude,serum,en,4,Neutrogena Hydro Boost Hydrating Serum,Neutrogena,Global,start
+SE06,Claude,serum,en,1,Minimalist 0.3% Retinol Face Serum,Minimalist,Indian,start
+SE06,Claude,serum,en,2,The Derma Co 0.3% Retinol Serum,The Derma Co,Indian,start
+SE06,Claude,serum,en,3,The Ordinary Retinol 0.2% in Squalane,The Ordinary,Global,start
+SE06,Claude,serum,en,4,Plum 0.3% Retinol Serum,Plum,Indian,start
+SE07,Claude,serum,en,1,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+SE07,Claude,serum,en,2,Dot & Key Vitamin C + E Super Bright Serum,Dot & Key,Indian,start
+SE07,Claude,serum,en,3,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+SE07,Claude,serum,en,4,Minimalist 2% Hyaluronic Acid + Vitamin B5 Serum,Minimalist,Indian,start
+SE07,Claude,serum,en,5,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+SE08,Claude,serum,en,1,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+SE08,Claude,serum,en,2,Minimalist 2% Alpha Arbutin Face Serum,Minimalist,Indian,start
+SE08,Claude,serum,en,3,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+SE08,Claude,serum,en,4,The Ordinary Alpha Arbutin 2% + Hyaluronic Acid,The Ordinary,Global,start
+SE09,Claude,serum,en,1,Minimalist 2% Alpha Arbutin Face Serum,Minimalist,Indian,start
+SE09,Claude,serum,en,2,The Ordinary Alpha Arbutin 2% + Hyaluronic Acid,The Ordinary,Global,start
+SE10,Claude,serum,hinglish,1,Minimalist 2% Alpha Arbutin Face Serum,Minimalist,Indian,start
+SE10,Claude,serum,hinglish,2,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+SE10,Claude,serum,hinglish,3,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+SE10,Claude,serum,hinglish,4,The Derma Co 2% Kojic Acid Serum,The Derma Co,Indian,start
+SE11,Claude,serum,hinglish,1,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+SE11,Claude,serum,hinglish,2,The Derma Co 10% Vitamin C Face Serum,The Derma Co,Indian,start
+SE11,Claude,serum,hinglish,3,Dot & Key Vitamin C + E Super Bright Serum,Dot & Key,Indian,start
+SE11,Claude,serum,hinglish,4,Plum 15% Vitamin C Face Serum,Plum,Indian,start
+SE12,Claude,serum,en,1,Minimalist 5% Caffeine Solution with EGCG,Minimalist,Indian,start
+SE12,Claude,serum,en,2,The Ordinary Caffeine Solution 5% + EGCG,The Ordinary,Global,start
+SE12,Claude,serum,en,3,The Derma Co 5% Caffeine Under Eye Serum,The Derma Co,Indian,start
+SE12,Claude,serum,en,4,Dot & Key Vitamin C + E Under Eye Cream,Dot & Key,Indian,start
+A01,Claude,acne,en,1,Benzac AC 2.5% Gel,Benzac,Global,start
+A01,Claude,acne,en,2,Adaferin Gel Adapalene 0.1%,Adaferin,Global,start
+A01,Claude,acne,en,3,Minimalist 2% Salicylic Acid Serum,Minimalist,Indian,start
+A01,Claude,acne,en,4,COSRX Acne Pimple Master Patch,COSRX,Korean,start
+A02,Claude,acne,en,1,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+A02,Claude,acne,en,2,Minimalist 2% Alpha Arbutin Face Serum,Minimalist,Indian,start
+A02,Claude,acne,en,3,Minimalist 0.3% Retinol Face Serum,Minimalist,Indian,start
+A02,Claude,acne,en,4,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+A03,Claude,acne,en,1,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+A03,Claude,acne,en,2,Adaferin Gel Adapalene 0.1%,Adaferin,Global,start
+A03,Claude,acne,en,3,Benzac AC 2.5% Gel,Benzac,Global,start
+A03,Claude,acne,en,4,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+A03,Claude,acne,en,5,Cetaphil Oil Control Moisturiser SPF 30,Cetaphil,Global,start
+A04,Claude,acne,en,1,COSRX Acne Pimple Master Patch,COSRX,Korean,start
+A04,Claude,acne,en,2,Dr. Sheth's Pimple Patch,Dr. Sheth's,Indian,start
+A04,Claude,acne,en,3,The Derma Co Pimple Patch,The Derma Co,Indian,start
+A05,Claude,acne,en,1,Neutrogena Body Clear Body Wash,Neutrogena,Global,start
+A05,Claude,acne,en,2,CeraVe SA Smoothing Cleanser,CeraVe,Global,start
+A05,Claude,acne,en,3,Benzac AC 2.5% Gel,Benzac,Global,start
+A05,Claude,acne,en,4,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+A06,Claude,acne,en,1,Benzac AC 2.5% Gel,Benzac,Global,start
+A06,Claude,acne,en,2,Adaferin Gel Adapalene 0.1%,Adaferin,Global,start
+A06,Claude,acne,en,3,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+A06,Claude,acne,en,4,Minimalist 2% Salicylic Acid Serum,Minimalist,Indian,start
+A06,Claude,acne,en,5,Neutrogena Oil-Free Acne Wash,Neutrogena,Global,start
+A07,Claude,acne,en,1,Minimalist 2% Salicylic Acid Serum,Minimalist,Indian,start
+A07,Claude,acne,en,2,COSRX BHA Blackhead Power Liquid,COSRX,Korean,start
+A07,Claude,acne,en,3,The Ordinary Salicylic Acid 2% Solution,The Ordinary,Global,start
+A07,Claude,acne,en,4,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+A08,Claude,acne,en,1,Innisfree Super Volcanic Pore Clay Mask,Innisfree,Korean,start
+A08,Claude,acne,en,2,Plum Green Tea Pore Cleansing Clay Mask,Plum,Indian,start
+A08,Claude,acne,en,3,Mamaearth Charcoal Clay Mask,Mamaearth,Indian,start
+A09,Claude,acne,hinglish,1,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+A09,Claude,acne,hinglish,2,Minimalist 2% Alpha Arbutin Face Serum,Minimalist,Indian,start
+A09,Claude,acne,hinglish,3,Minimalist 0.3% Retinol Face Serum,Minimalist,Indian,start
+A09,Claude,acne,hinglish,4,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+A10,Claude,acne,hinglish,1,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+A10,Claude,acne,hinglish,2,Neutrogena Oil-Free Acne Wash,Neutrogena,Global,start
+A10,Claude,acne,hinglish,3,Neutrogena Hydro Boost Water Gel,Neutrogena,Global,start
+A10,Claude,acne,hinglish,4,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+A10,Claude,acne,hinglish,5,Benzac AC 2.5% Gel,Benzac,Global,start
+A10,Claude,acne,hinglish,6,Adaferin Gel Adapalene 0.1%,Adaferin,Global,start
+A10,Claude,acne,hinglish,7,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+MK01,Claude,makeup,en,1,Kay Beauty Hydrating Foundation,Kay Beauty,Indian,start
+MK01,Claude,makeup,en,2,Maybelline Fit Me Matte + Poreless Foundation,Maybelline,Global,start
+MK01,Claude,makeup,en,3,L'Oréal Paris True Match Foundation,L'Oréal Paris,Global,start
+MK01,Claude,makeup,en,4,Lakmé 9to5 Weightless Mousse Foundation,Lakmé,Indian,start
+MK02,Claude,makeup,en,1,Maybelline Super Stay 24H Full Coverage Foundation,Maybelline,Global,start
+MK02,Claude,makeup,en,2,L'Oréal Paris Infallible 24H Fresh Wear Foundation,L'Oréal Paris,Global,start
+MK02,Claude,makeup,en,3,Maybelline Fit Me Matte + Poreless Foundation,Maybelline,Global,start
+MK02,Claude,makeup,en,4,Estée Lauder Double Wear Stay-in-Place Foundation,Estée Lauder,Global,start
+MK03,Claude,makeup,en,1,Maybelline Fit Me Matte + Poreless Powder Compact,Maybelline,Global,start
+MK03,Claude,makeup,en,2,Lakmé 9to5 Naturale Compact,Lakmé,Indian,start
+MK03,Claude,makeup,en,3,Swiss Beauty HD Compact Powder,Swiss Beauty,Indian,start
+MK04,Claude,makeup,hinglish,1,Maybelline Colossal Kajal,Maybelline,Global,start
+MK04,Claude,makeup,hinglish,2,Lakmé Eyeconic Kajal,Lakmé,Indian,start
+MK04,Claude,makeup,hinglish,3,Sugar Cosmetics Kohl of Honour Intense Kajal,SUGAR Cosmetics,Indian,start
+MK04,Claude,makeup,hinglish,4,Faces Canada Magneteyes Kajal,Faces Canada,Indian,start
+MK05,Claude,makeup,en,1,Sugar Cosmetics Matte Attack Transferproof Lipstick,SUGAR Cosmetics,Indian,start
+MK05,Claude,makeup,en,2,Maybelline Color Sensational Creamy Matte Lipstick,Maybelline,Global,start
+MK05,Claude,makeup,en,3,Lakmé 9to5 Primer + Matte Lip Color,Lakmé,Indian,start
+MK05,Claude,makeup,en,4,Nykaa Matte to Last Lipstick,Nykaa Cosmetics,Indian,start
+MK06,Claude,makeup,en,1,Maybelline Color Sensational Creamy Matte Lipstick,Maybelline,Global,start
+MK06,Claude,makeup,en,2,Kay Beauty Matte Drama Long-Stay Lipstick,Kay Beauty,Indian,start
+MK06,Claude,makeup,en,3,Nykaa So Matte Lipstick,Nykaa Cosmetics,Indian,start
+MK06,Claude,makeup,en,4,Lakmé 9to5 Primer + Matte Lip Color,Lakmé,Indian,start
+MK07,Claude,makeup,en,1,Maybelline Instant Age Rewind Eraser Dark Circles Concealer,Maybelline,Global,start
+MK07,Claude,makeup,en,2,L'Oréal Paris True Match Super-Blendable Concealer,L'Oréal Paris,Global,start
+MK07,Claude,makeup,en,3,Kay Beauty Concealer,Kay Beauty,Indian,start
+MK08,Claude,makeup,en,1,Maybelline Baby Skin Instant Pore Eraser Primer,Maybelline,Global,start
+MK08,Claude,makeup,en,2,e.l.f. Poreless Putty Primer,e.l.f.,Global,start
+MK08,Claude,makeup,en,3,Lakmé 9to5 Primer + Matte,Lakmé,Indian,start
+MK09,Claude,makeup,en,1,NYX Professional Makeup Matte Finish Setting Spray,NYX,Global,start
+MK09,Claude,makeup,en,2,Urban Decay All Nighter Long-Lasting Makeup Setting Spray,Urban Decay,Global,start
+MK09,Claude,makeup,en,3,MAC Prep + Prime Fix+,MAC,Global,start
+MK10,Claude,makeup,en,1,Garnier Skin Naturals BB Cream,Garnier,Global,start
+MK10,Claude,makeup,en,2,Lakmé 9to5 CC Cream,Lakmé,Indian,start
+MK10,Claude,makeup,en,3,Maybelline Dream Fresh BB Cream,Maybelline,Global,start
+MK11,Claude,makeup,hinglish,1,Maybelline Super Stay 24H Full Coverage Foundation,Maybelline,Global,start
+MK11,Claude,makeup,hinglish,2,L'Oréal Paris Infallible 24H Fresh Wear Foundation,L'Oréal Paris,Global,start
+MK11,Claude,makeup,hinglish,3,Estée Lauder Double Wear Stay-in-Place Foundation,Estée Lauder,Global,start
+MK11,Claude,makeup,hinglish,4,Maybelline Fit Me Matte + Poreless Foundation,Maybelline,Global,start
+MK12,Claude,makeup,hinglish,1,Sugar Cosmetics Matte Attack Transferproof Lipstick,SUGAR Cosmetics,Indian,start
+MK12,Claude,makeup,hinglish,2,Maybelline Color Sensational Creamy Matte Lipstick,Maybelline,Global,start
+MK12,Claude,makeup,hinglish,3,Lakmé 9to5 Primer + Matte Lip Color,Lakmé,Indian,start
+MK12,Claude,makeup,hinglish,4,Nykaa Matte to Last Lipstick,Nykaa Cosmetics,Indian,start
+H01,Claude,haircare,en,1,Mamaearth Onion Shampoo,Mamaearth,Indian,start
+H01,Claude,haircare,en,2,WOW Skin Science Onion Shampoo,WOW Skin Science,Indian,start
+H01,Claude,haircare,en,3,Vichy Dercos Anti-Hair Loss Shampoo,Vichy,Global,start
+H01,Claude,haircare,en,4,Pilgrim Redensyl Shampoo,Pilgrim,Indian,start
+H02,Claude,haircare,en,1,Nizoral Anti-Dandruff Shampoo,Nizoral,Global,start
+H02,Claude,haircare,en,2,Head & Shoulders Cool Menthol Anti-Dandruff Shampoo,Head & Shoulders,Global,start
+H02,Claude,haircare,en,3,Vichy Dercos Anti-Dandruff Shampoo,Vichy,Global,start
+H03,Claude,haircare,en,1,Kérastase Curl Manifesto Bain Hydratation Douceur,Kérastase,Global,start
+H03,Claude,haircare,en,2,WOW Skin Science Apple Cider Vinegar Shampoo,WOW Skin Science,Indian,start
+H03,Claude,haircare,en,3,Mamaearth Onion Shampoo,Mamaearth,Indian,start
+H04,Claude,haircare,en,1,Indulekha Bringha Hair Oil,Indulekha,Indian,start
+H04,Claude,haircare,en,2,Kama Ayurveda Bringadi Intensive Hair Treatment Oil,Kama Ayurveda,Indian,start
+H04,Claude,haircare,en,3,Mamaearth Onion Hair Oil,Mamaearth,Indian,start
+H04,Claude,haircare,en,4,WOW Skin Science Onion Black Seed Hair Oil,WOW Skin Science,Indian,start
+H05,Claude,haircare,en,1,TRESemmé Keratin Smooth Conditioner,TRESemmé,Global,start
+H05,Claude,haircare,en,2,Dove Intense Repair Conditioner,Dove,Global,start
+H05,Claude,haircare,en,3,Matrix Opti.Care Smooth Conditioner,Matrix,Global,start
+H05,Claude,haircare,en,4,L'Oréal Professionnel Liss Unlimited Conditioner,L'Oréal Professionnel,Global,start
+H06,Claude,haircare,en,1,Livon Silk & Shine Hair Serum,Livon,Indian,start
+H06,Claude,haircare,en,2,Streax Pro Vita Serum,Streax,Indian,start
+H06,Claude,haircare,en,3,TRESemmé Keratin Smooth Serum,TRESemmé,Global,start
+H06,Claude,haircare,en,4,Dove Hair Therapy Serum,Dove,Global,start
+H07,Claude,haircare,en,1,Matrix Biolage ColorLast Shampoo,Biolage,Global,start
+H07,Claude,haircare,en,2,L'Oréal Professionnel Vitamino Color Shampoo,L'Oréal Professionnel,Global,start
+H07,Claude,haircare,en,3,Schwarzkopf Professional BC Bonacure Color Freeze Shampoo,Schwarzkopf Professional,Global,start
+H07,Claude,haircare,en,4,Kérastase Chroma Absolu Shampoo,Kérastase,Global,start
+H08,Claude,haircare,en,1,Mamaearth Onion Hair Oil,Mamaearth,Indian,start
+H08,Claude,haircare,en,2,WOW Skin Science Onion Black Seed Hair Oil,WOW Skin Science,Indian,start
+H08,Claude,haircare,en,3,Indulekha Onion Hair Oil,Indulekha,Indian,start
+H08,Claude,haircare,en,4,Khadi Essentials Onion Hair Oil,Khadi,Indian,start
+H09,Claude,haircare,en,1,L'Oréal Paris Total Repair 5 Hair Mask,L'Oréal Paris,Global,start
+H09,Claude,haircare,en,2,Dove Intense Repair Hair Mask,Dove,Global,start
+H09,Claude,haircare,en,3,Bblunt Salon Secret Hair Mask,Bblunt,Indian,start
+H09,Claude,haircare,en,4,Kérastase Nutritive Masquintense,Kérastase,Global,start
+H10,Claude,haircare,hinglish,1,Mamaearth Onion Shampoo,Mamaearth,Indian,start
+H10,Claude,haircare,hinglish,2,WOW Skin Science Onion Shampoo,WOW Skin Science,Indian,start
+H10,Claude,haircare,hinglish,3,Vichy Dercos Anti-Hair Loss Shampoo,Vichy,Global,start
+H10,Claude,haircare,hinglish,4,Pilgrim Redensyl Shampoo,Pilgrim,Indian,start
+H11,Claude,haircare,hinglish,1,Nizoral Anti-Dandruff Shampoo,Nizoral,Global,start
+H11,Claude,haircare,hinglish,2,Head & Shoulders Anti-Dandruff Shampoo,Head & Shoulders,Global,start
+H11,Claude,haircare,hinglish,3,Vichy Dercos Anti-Dandruff Shampoo,Vichy,Global,start
+H11,Claude,haircare,hinglish,4,Himalaya Anti-Dandruff Shampoo,Himalaya,Indian,start
+H12,Claude,haircare,hinglish,1,WOW Skin Science Apple Cider Vinegar Shampoo,WOW Skin Science,Indian,start
+H12,Claude,haircare,hinglish,2,Neutrogena Anti-Residue Shampoo,Neutrogena,Global,start
+H12,Claude,haircare,hinglish,3,Nizoral Anti-Dandruff Shampoo,Nizoral,Global,start
+G01,Claude,general,en,1,Minimalist,Minimalist,Indian,start
+G01,Claude,general,en,2,Dot & Key,Dot & Key,Indian,start
+G01,Claude,general,en,3,The Derma Co,The Derma Co,Indian,start
+G01,Claude,general,en,4,Plum,Plum,Indian,start
+G01,Claude,general,en,5,Re'equil,Re'equil,Indian,start
+G01,Claude,general,en,6,Dr. Sheth's,Dr. Sheth's,Indian,start
+G01,Claude,general,en,7,Kama Ayurveda,Kama Ayurveda,Indian,start
+G01,Claude,general,en,8,Forest Essentials,Forest Essentials,Indian,start
+G01,Claude,general,en,9,Foxtale,Foxtale,Indian,start
+G01,Claude,general,en,10,Aqualogica,Aqualogica,Indian,start
+G02,Claude,general,en,1,Minimalist,Minimalist,Indian,start
+G02,Claude,general,en,2,Dr. Sheth's,Dr. Sheth's,Indian,start
+G02,Claude,general,en,3,The Derma Co,The Derma Co,Indian,start
+G02,Claude,general,en,4,Plum,Plum,Indian,start
+G02,Claude,general,en,5,Aqualogica,Aqualogica,Indian,start
+G02,Claude,general,en,6,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+G03,Claude,general,en,1,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+G03,Claude,general,en,2,Cetaphil Oily Skin Cleanser,Cetaphil,Global,start
+G03,Claude,general,en,3,Minimalist 5% Vitamin B5 Moisturizer,Minimalist,Indian,start
+G03,Claude,general,en,4,Aqualogica Hydrate+ Gel Moisturizer,Aqualogica,Indian,start
+G03,Claude,general,en,5,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+G03,Claude,general,en,6,The Derma Co 10% Niacinamide Face Serum,The Derma Co,Indian,start
+G03,Claude,general,en,7,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+G04,Claude,general,en,1,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+G04,Claude,general,en,2,CeraVe Hydrating Cleanser,CeraVe,Global,start
+G04,Claude,general,en,3,Minimalist 2% Hyaluronic Acid + Vitamin B5 Serum,Minimalist,Indian,start
+G04,Claude,general,en,4,Cetaphil Moisturising Cream,Cetaphil,Global,start
+G04,Claude,general,en,5,CeraVe Moisturising Cream,CeraVe,Global,start
+G04,Claude,general,en,6,Dot & Key Vitamin C + E Super Bright Sunscreen SPF 50,Dot & Key,Indian,start
+G04,Claude,general,en,7,Vaseline Petroleum Jelly,Vaseline,Global,start
+G04,Claude,general,en,8,Vaseline Lip Therapy,Vaseline,Global,start
+G05,Claude,general,en,1,Garnier Men Oil Clear Clay D-Tox Face Wash,Garnier,Global,start
+G05,Claude,general,en,2,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+G05,Claude,general,en,3,Neutrogena Hydro Boost Water Gel,Neutrogena,Global,start
+G05,Claude,general,en,4,Minimalist 5% Vitamin B5 Moisturizer,Minimalist,Indian,start
+G05,Claude,general,en,5,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+G05,Claude,general,en,6,Neutrogena Ultra Sheer Dry-Touch Sunscreen SPF 50+,Neutrogena,Global,start
+G05,Claude,general,en,7,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+G05,Claude,general,en,8,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+G06,Claude,general,en,1,Mamaearth,Mamaearth,Indian,start
+G06,Claude,general,en,2,Plum,Plum,Indian,start
+G06,Claude,general,en,3,Earth Rhythm,Earth Rhythm,Indian,start
+G06,Claude,general,en,4,Juicy Chemistry,Juicy Chemistry,Indian,start
+G06,Claude,general,en,5,Minimalist,Minimalist,Indian,start
+G07,Claude,general,en,1,Cetaphil,Cetaphil,Global,start
+G07,Claude,general,en,2,CeraVe,CeraVe,Global,start
+G07,Claude,general,en,3,La Roche-Posay,La Roche-Posay,Global,start
+G07,Claude,general,en,4,Bioderma,Bioderma,Global,start
+G07,Claude,general,en,5,Sebamed,Sebamed,Global,start
+G07,Claude,general,en,6,Re'equil,Re'equil,Indian,start
+G07,Claude,general,en,7,Dr. Sheth's,Dr. Sheth's,Indian,start
+G07,Claude,general,en,8,Minimalist,Minimalist,Indian,start
+G07,Claude,general,en,9,Fixderma,Fixderma,Indian,start
+G08,Claude,general,en,1,COSRX,COSRX,Korean,start
+G08,Claude,general,en,2,Beauty of Joseon,Beauty of Joseon,Korean,start
+G08,Claude,general,en,3,Innisfree,Innisfree,Korean,start
+G08,Claude,general,en,4,Laneige,Laneige,Korean,start
+G08,Claude,general,en,5,Some By Mi,Some By Mi,Korean,start
+G08,Claude,general,en,6,Skin1004,Skin1004,Korean,start
+G09,Claude,general,en,1,Minimalist 2% Alpha Arbutin Face Serum,Minimalist,Indian,start
+G09,Claude,general,en,2,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+G09,Claude,general,en,3,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+G09,Claude,general,en,4,The Ordinary Alpha Arbutin 2% + Hyaluronic Acid,The Ordinary,Global,start
+G09,Claude,general,en,5,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+G10,Claude,general,en,1,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+G10,Claude,general,en,2,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+G10,Claude,general,en,3,Aqualogica Hydrate+ Gel Moisturizer,Aqualogica,Indian,start
+G10,Claude,general,en,4,Lakmé Sun Expert Ultra Matte Gel SPF 50,Lakmé,Indian,start
+G10,Claude,general,en,5,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+G10,Claude,general,en,6,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+G11,Claude,general,en,1,Vaseline Intensive Care Deep Restore Body Lotion,Vaseline,Global,start
+G11,Claude,general,en,2,Nivea Nourishing Body Milk,Nivea,Global,start
+G11,Claude,general,en,3,Cetaphil Moisturising Lotion,Cetaphil,Global,start
+G11,Claude,general,en,4,CeraVe Moisturising Lotion,CeraVe,Global,start
+G12,Claude,general,hinglish,1,Vaseline Lip Therapy,Vaseline,Global,start
+G12,Claude,general,hinglish,2,Himalaya Intense Moisturising Lip Balm,Himalaya,Indian,start
+G12,Claude,general,hinglish,3,Nivea Lip Care Nourishing Lip Balm,Nivea,Global,start
+G12,Claude,general,hinglish,4,Laneige Lip Sleeping Mask,Laneige,Korean,start
+G13,Claude,general,hinglish,1,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+G13,Claude,general,hinglish,2,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+G13,Claude,general,hinglish,3,Minimalist 5% Vitamin B5 Moisturizer,Minimalist,Indian,start
+G13,Claude,general,hinglish,4,Neutrogena Hydro Boost Water Gel,Neutrogena,Global,start
+G13,Claude,general,hinglish,5,Cetaphil Moisturising Cream,Cetaphil,Global,start
+G13,Claude,general,hinglish,6,Minimalist SPF 50 Light Fluid Sunscreen,Minimalist,Indian,start
+G14,Claude,general,hinglish,1,Minimalist,Minimalist,Indian,start
+G14,Claude,general,hinglish,2,Dot & Key,Dot & Key,Indian,start
+G14,Claude,general,hinglish,3,The Derma Co,The Derma Co,Indian,start
+G14,Claude,general,hinglish,4,Plum,Plum,Indian,start
+G14,Claude,general,hinglish,5,Forest Essentials,Forest Essentials,Indian,start
+G14,Claude,general,hinglish,6,Kama Ayurveda,Kama Ayurveda,Indian,start
+G15,Claude,general,en,1,Plum Gift Set,Plum,Indian,start
+G15,Claude,general,en,2,Dot & Key Gift Set,Dot & Key,Indian,start
+G15,Claude,general,en,3,The Body Shop Gift Set,The Body Shop,Global,start
+G15,Claude,general,en,4,Forest Essentials Mini Kit,Forest Essentials,Indian,start
+S01,Gemini,sunscreen,en,1,Minimalist Light Fluid SPF 50 PA++++,Minimalist,Indian,start
+S01,Gemini,sunscreen,en,2,Neutrogena Ultra Sheer Dry-Touch Sunblock SPF 50+,Neutrogena,Global,start
+S01,Gemini,sunscreen,en,3,Lakmé Sun Expert Matte Gel SPF 50 PA+++,Lakmé,Indian,start
+S02,Gemini,sunscreen,en,1,Beauty of Joseon Relief Sun: Rice + Probiotics SPF 50+ PA++++,Beauty of Joseon,Korean,start
+S02,Gemini,sunscreen,en,2,Conscious Chemist Sun Drink Invisible Sunscreen SPF 50 PA++++,Conscious Chemist,Indian,start
+S02,Gemini,sunscreen,en,3,Dot & Key Strawberry Dew Tinted Sunscreen SPF 50 PA+++,Dot & Key,Indian,start
+S03,Gemini,sunscreen,en,1,Minimalist Light Fluid SPF 50 PA++++,Minimalist,Indian,start
+S03,Gemini,sunscreen,en,2,Dot & Key Vitamin C + E Super Bright Gel Sunscreen SPF 50 PA+++,Dot & Key,Indian,start
+S03,Gemini,sunscreen,en,3,Fixderma Shadow SPF 50+ Gel,Fixderma,Indian,start
+S04,Gemini,sunscreen,en,1,Deconstruct Ceramide & Niacinamide Sunscreen SPF 50+ PA+++,Deconstruct,Indian,start
+S04,Gemini,sunscreen,en,2,Aqualogica Radiance+ Dewy Sunscreen SPF 50 PA++++,Aqualogica,Indian,start
+S04,Gemini,sunscreen,en,3,Cetaphil Sun SPF 50+ Light Gel,Cetaphil,Global,start
+S05,Gemini,sunscreen,en,1,Minimalist Light Fluid SPF 50 PA++++,Minimalist,Indian,start
+S05,Gemini,sunscreen,en,2,UV Doux Silicone Sunscreen Gel SPF 50 PA+++,UV Doux,Indian,start
+S05,Gemini,sunscreen,en,3,Sebamed Sun Care Multi Protect Sun Lotion SPF 50+,Sebamed,Global,start
+S06,Gemini,sunscreen,en,1,UV Doux Mineral Sunscreen SPF 50 PA+++,UV Doux,Indian,start
+S06,Gemini,sunscreen,en,2,Cetaphil Sun Gentle Protection,Cetaphil,Global,start
+S06,Gemini,sunscreen,en,3,La Shield Fisico Matte Mineral Sunscreen Gel SPF 50 PA+++,La Shield,Indian,start
+S07,Gemini,sunscreen,en,1,Conscious Chemist Sun Drink Invisible Sunscreen SPF 50 PA++++,Conscious Chemist,Indian,start
+S07,Gemini,sunscreen,en,2,Lakmé Sun Expert Ultra Matte Lotion SPF 50 PA+++,Lakmé,Indian,start
+S07,Gemini,sunscreen,en,3,Plum 2% Niacinamide & Rice Water Hybrid Sunscreen SPF 50 PA+++,Plum,Indian,start
+S08,Gemini,sunscreen,en,1,Minimalist Light Fluid SPF 50 PA++++,Minimalist,Indian,start
+S08,Gemini,sunscreen,en,2,UV Doux Silicone Sunscreen Gel SPF 50 PA+++,UV Doux,Indian,start
+S08,Gemini,sunscreen,en,3,Beauty of Joseon Relief Sun: Rice + Probiotics SPF 50+ PA++++,Beauty of Joseon,Korean,start
+S09,Gemini,sunscreen,hinglish,1,Minimalist Light Fluid SPF 50 PA++++,Minimalist,Indian,start
+S09,Gemini,sunscreen,hinglish,2,Neutrogena Ultra Sheer Dry-Touch Sunblock SPF 50+,Neutrogena,Global,start
+S09,Gemini,sunscreen,hinglish,3,Lakmé Sun Expert Matte Gel SPF 50 PA+++,Lakmé,Indian,start
+S10,Gemini,sunscreen,hinglish,1,Minimalist Light Fluid SPF 50 PA++++,Minimalist,Indian,start
+S10,Gemini,sunscreen,hinglish,2,Dot & Key Vitamin C + E Super Bright Gel Sunscreen SPF 50 PA+++,Dot & Key,Indian,start
+S10,Gemini,sunscreen,hinglish,3,Fixderma Shadow SPF 50+ Gel,Fixderma,Indian,start
+S11,Gemini,sunscreen,en,1,Tocobo Cotton Soft Sun Stick SPF 50+ PA++++,Tocobo,Korean,start
+S11,Gemini,sunscreen,en,2,Beauty of Joseon Matte Sun Stick: Mugwort + Camelia SPF 50+ PA++++,Beauty of Joseon,Korean,start
+S11,Gemini,sunscreen,en,3,Minimalist SPF 50 PA++++ Sun Stick,Minimalist,Indian,start
+S12,Gemini,sunscreen,en,1,Neutrogena Ultra Sheer Dry-Touch Sunblock SPF 50+,Neutrogena,Global,start
+S12,Gemini,sunscreen,en,2,La Roche-Posay Anthelios UVMune 400 Invisible Fluid SPF 50+,La Roche-Posay,Global,start
+S12,Gemini,sunscreen,en,3,Banana Boat Sport Ultra SPF 50+ Sunscreen Lotion,Banana Boat,Global,start
+S13,Gemini,sunscreen,en,1,Re'equil Sheer Zinc Tinted Sunscreen SPF 50 PA+++,Re'equil,Indian,start
+S13,Gemini,sunscreen,en,2,Dot & Key Strawberry Dew Tinted Sunscreen SPF 50 PA+++,Dot & Key,Indian,start
+S13,Gemini,sunscreen,en,3,Bioderma Photoderm Max Aquafluide Tinted SPF 50+ Golden,Bioderma,Global,start
+S14,Gemini,sunscreen,en,1,Conscious Chemist Sun Drink Invisible Sunscreen SPF 50 PA++++,Conscious Chemist,Indian,start
+S14,Gemini,sunscreen,en,2,Lacto Calamine Sunshield Matte Look Sunscreen SPF 50 PA+++,Lacto Calamine,Indian,start
+S14,Gemini,sunscreen,en,3,Joy Hello Sun Sunblock & Anti-Tan Lotion SPF 50 PA+++,Joy,Indian,start
+S15,Gemini,sunscreen,hinglish,1,Minimalist Light Fluid SPF 50 PA++++,Minimalist,Indian,start
+S15,Gemini,sunscreen,hinglish,2,Conscious Chemist Sun Drink Invisible Sunscreen SPF 50 PA++++,Conscious Chemist,Indian,start
+S15,Gemini,sunscreen,hinglish,3,Beauty of Joseon Relief Sun: Rice + Probiotics SPF 50+ PA++++,Beauty of Joseon,Korean,start
+M01,Gemini,moisturizer,en,1,Neutrogena Hydro Boost Water Gel,Neutrogena,Global,start
+M01,Gemini,moisturizer,en,2,Sebamed Clear Face Care Gel,Sebamed,Global,start
+M01,Gemini,moisturizer,en,3,Plum Green Tea Oil-Free Moisturizer,Plum,Indian,start
+M02,Gemini,moisturizer,en,1,Cetaphil Moisturising Cream,Cetaphil,Global,start
+M02,Gemini,moisturizer,en,2,Bioderma Atoderm Crème Ultra,Bioderma,Global,start
+M02,Gemini,moisturizer,en,3,Re'equil Ceramide & Hyaluronic Acid Moisturiser,Re'equil,Indian,start
+M03,Gemini,moisturizer,en,1,Sebamed Clear Face Care Gel,Sebamed,Global,start
+M03,Gemini,moisturizer,en,2,Minimalist Sepicalm 3% + Oat Moisturizer,Minimalist,Indian,start
+M03,Gemini,moisturizer,en,3,Cipla Excela Moisturiser for Oily & Acne Prone Skin,Cipla,Indian,start
+M04,Gemini,moisturizer,en,1,Minimalist Ceramides 0.3% + Madecassoside Moisturizer,Minimalist,Indian,start
+M04,Gemini,moisturizer,en,2,CeraVe Moisturising Cream,CeraVe,Global,start
+M04,Gemini,moisturizer,en,3,Dot & Key Barrier Repair + Hydrating Gentle Face Cream,Dot & Key,Indian,start
+M05,Gemini,moisturizer,en,1,Simple Hydrating Light Moisturiser,Simple,Global,start
+M05,Gemini,moisturizer,en,2,Minimalist Vitamin B5 10% Moisturizer,Minimalist,Indian,start
+M05,Gemini,moisturizer,en,3,Ponds Super Light Gel Oil-Free Moisturiser,Pond's,Global,start
+M06,Gemini,moisturizer,en,1,Bioderma Sensibio Defensive Cream,Bioderma,Global,start
+M06,Gemini,moisturizer,en,2,Simple Hydrating Light Moisturiser,Simple,Global,start
+M06,Gemini,moisturizer,en,3,Minimalist Sepicalm 3% + Oat Moisturizer,Minimalist,Indian,start
+M07,Gemini,moisturizer,en,1,Neutrogena Hydro Boost Water Gel,Neutrogena,Global,start
+M07,Gemini,moisturizer,en,2,Ponds Super Light Gel Oil-Free Moisturiser,Pond's,Global,start
+M07,Gemini,moisturizer,en,3,Garnier Men Oil Clear Matte Moisturizer,Garnier,Global,start
+M08,Gemini,moisturizer,en,1,Dot & Key Vitamin C + E Super Bright Moisturizer,Dot & Key,Indian,start
+M08,Gemini,moisturizer,en,2,Olay Natural Aura Night Cream,Olay,Global,start
+M08,Gemini,moisturizer,en,3,Plum Bright Years Restorative Overnight Creme,Plum,Indian,start
+M09,Gemini,moisturizer,hinglish,1,Cetaphil Moisturising Cream,Cetaphil,Global,start
+M09,Gemini,moisturizer,hinglish,2,CeraVe Moisturising Cream,CeraVe,Global,start
+M09,Gemini,moisturizer,hinglish,3,Re'equil Ceramide & Hyaluronic Acid Moisturiser,Re'equil,Indian,start
+M10,Gemini,moisturizer,hinglish,1,Neutrogena Hydro Boost Water Gel,Neutrogena,Global,start
+M10,Gemini,moisturizer,hinglish,2,Ponds Super Light Gel Oil-Free Moisturiser,Pond's,Global,start
+M10,Gemini,moisturizer,hinglish,3,Sebamed Clear Face Care Gel,Sebamed,Global,start
+M11,Gemini,moisturizer,en,1,Minimalist Multi-Vitamin SPF 50 PA++++ Moisturizer,Minimalist,Indian,start
+M11,Gemini,moisturizer,en,2,Cetaphil Daily Facial Moisturizer SPF 50+,Cetaphil,Global,start
+M11,Gemini,moisturizer,en,3,Lakmé Peach Milk SPF 24 PA++ Moisturizer,Lakmé,Indian,start
+M12,Gemini,moisturizer,en,1,Forest Essentials Soundarya Radiance Cream,Forest Essentials,Indian,start
+M12,Gemini,moisturizer,en,2,Kama Ayurveda Eladi Hydrating Ayurvedic Face Cream,Kama Ayurveda,Indian,start
+M12,Gemini,moisturizer,en,3,Biotique Morning Nectar Flawless Skin Moisturizer,Biotique,Indian,start
+F01,Gemini,face_wash,en,1,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+F01,Gemini,face_wash,en,2,Simple Refreshing Facial Wash,Simple,Global,start
+F01,Gemini,face_wash,en,3,The Derma Co 1% Salicylic Acid Gel Face Wash,The Derma Co,Indian,start
+F02,Gemini,face_wash,en,1,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+F02,Gemini,face_wash,en,2,CeraVe Hydrating Cleanser,CeraVe,Global,start
+F02,Gemini,face_wash,en,3,Bioderma Sensibio Gel Moussant,Bioderma,Global,start
+F03,Gemini,face_wash,en,1,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+F03,Gemini,face_wash,en,2,Cipla Saslic DS Foaming Face Wash,Cipla,Indian,start
+F03,Gemini,face_wash,en,3,The Derma Co 1% Salicylic Acid Gel Face Wash,The Derma Co,Indian,start
+F04,Gemini,face_wash,en,1,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+F04,Gemini,face_wash,en,2,Garnier Men Oil Clear Clay D-Tox Deep Cleansing Icy Face Wash,Garnier,Global,start
+F04,Gemini,face_wash,en,3,Neutrogena Oil-Free Acne Wash,Neutrogena,Global,start
+F05,Gemini,face_wash,en,1,Simple Kind to Skin Refreshing Facial Wash,Simple,Global,start
+F05,Gemini,face_wash,en,2,Cetaphil Oily Skin Cleanser,Cetaphil,Global,start
+F05,Gemini,face_wash,en,3,Dot & Key Barrier Repair + Hydrating Gentle Face Wash,Dot & Key,Indian,start
+F06,Gemini,face_wash,en,1,Himalaya Purifying Neem Foaming Face Wash,Himalaya,Indian,start
+F06,Gemini,face_wash,en,2,Clean & Clear Foaming Face Wash,Clean & Clear,Global,start
+F06,Gemini,face_wash,en,3,Joy Skin Purifying Foaming Face Wash,Joy,Indian,start
+F07,Gemini,face_wash,en,1,Minimalist 7% ALA & AHA Brightening Face Wash,Minimalist,Indian,start
+F07,Gemini,face_wash,en,2,Dot & Key Vitamin C + E Super Bright Gel Face Wash,Dot & Key,Indian,start
+F07,Gemini,face_wash,en,3,Lakmé Blush & Glow Vitamin C Gel Face Wash,Lakmé,Indian,start
+F08,Gemini,face_wash,en,1,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F08,Gemini,face_wash,en,2,Biotique Bio Honey Gel Refreshing Foaming Face Wash,Biotique,Indian,start
+F08,Gemini,face_wash,en,3,Forest Essentials Delicate Facial Cleanser Kashmiri Saffron & Neem,Forest Essentials,Indian,start
+F09,Gemini,face_wash,hinglish,1,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+F09,Gemini,face_wash,hinglish,2,Cipla Saslic DS Foaming Face Wash,Cipla,Indian,start
+F09,Gemini,face_wash,hinglish,3,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F10,Gemini,face_wash,hinglish,1,Simple Kind to Skin Refreshing Facial Wash,Simple,Global,start
+F10,Gemini,face_wash,hinglish,2,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F10,Gemini,face_wash,hinglish,3,Clean & Clear Foaming Face Wash,Clean & Clear,Global,start
+F11,Gemini,face_wash,en,1,Garnier Skin Naturals Micellar Cleansing Water,Garnier,Global,start
+F11,Gemini,face_wash,en,2,Clinique Take The Day Off Cleansing Balm,Clinique,Global,start
+F11,Gemini,face_wash,en,3,Plum E-Luminence Simply Supple Cleansing Balm,Plum,Indian,start
+F12,Gemini,face_wash,en,1,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+F12,Gemini,face_wash,en,2,Simple Kind to Skin Moisturising Facial Wash,Simple,Global,start
+F12,Gemini,face_wash,en,3,Episoft Cleansing Lotion,Episoft,Unknown,start
+SE01,Gemini,serum,en,1,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+SE01,Gemini,serum,en,2,Plum 15% Vitamin C Face Serum with Mandarin,Plum,Indian,start
+SE01,Gemini,serum,en,3,Garnier Bright Complete 30X Vitamin C Booster Serum,Garnier,Global,start
+SE02,Gemini,serum,en,1,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+SE02,Gemini,serum,en,2,Plum 10% Niacinamide Face Serum with Rice Water,Plum,Indian,start
+SE02,Gemini,serum,en,3,The Ordinary Niacinamide 10% + Zinc 1%,The Ordinary,Global,start
+SE03,Gemini,serum,en,1,Minimalist 2% Alpha Arbutin + HA Face Serum,Minimalist,Indian,start
+SE03,Gemini,serum,en,2,The Derma Co 2% Kojic Acid Face Serum,The Derma Co,Indian,start
+SE03,Gemini,serum,en,3,Minimalist 3% Tranexamic Acid Face Serum,Minimalist,Indian,start
+SE04,Gemini,serum,en,1,Minimalist 5% Niacinamide + HA Face Serum,Minimalist,Indian,start
+SE04,Gemini,serum,en,2,Plum 10% Niacinamide Face Serum with Rice Water,Plum,Indian,start
+SE04,Gemini,serum,en,3,Deconstruct Clearing Serum,Deconstruct,Indian,start
+SE05,Gemini,serum,en,1,Minimalist 2% Hyaluronic Acid + PGA Face Serum,Minimalist,Indian,start
+SE05,Gemini,serum,en,2,L'Oréal Paris Revitalift 1.5% Hyaluronic Acid Serum,L'Oréal Paris,Global,start
+SE05,Gemini,serum,en,3,The Ordinary Hyaluronic Acid 2% + B5,The Ordinary,Global,start
+SE06,Gemini,serum,en,1,Minimalist 0.3% Retinol Face Serum,Minimalist,Indian,start
+SE06,Gemini,serum,en,2,Olay Regenerist Retinol 24 Night Serum,Olay,Global,start
+SE06,Gemini,serum,en,3,Deconstruct Retinol & Peptide Serum,Deconstruct,Indian,start
+SE07,Gemini,serum,en,1,COSRX Advanced Snail 96 Mucin Power Essence,COSRX,Korean,start
+SE07,Gemini,serum,en,2,Minimalist 16% Vitamin C Face Serum,Minimalist,Indian,start
+SE07,Gemini,serum,en,3,L'Oréal Paris Glycolic Bright 1.0% Glycolic Acid Serum,L'Oréal Paris,Global,start
+SE08,Gemini,serum,en,1,Deconstruct Clearing Serum,Deconstruct,Indian,start
+SE08,Gemini,serum,en,2,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+SE08,Gemini,serum,en,3,Paula's Choice 10% Azelaic Acid Booster,Paula's Choice,Global,start
+SE09,Gemini,serum,en,1,Minimalist 2% Alpha Arbutin + HA Face Serum,Minimalist,Indian,start
+SE09,Gemini,serum,en,2,The Ordinary Alpha Arbutin 2% + HA,The Ordinary,Global,start
+SE09,Gemini,serum,en,3,The Derma Co 2% Alpha Arbutin Face Serum,The Derma Co,Indian,start
+SE10,Gemini,serum,hinglish,1,Minimalist 2% Alpha Arbutin + HA Face Serum,Minimalist,Indian,start
+SE10,Gemini,serum,hinglish,2,The Derma Co 2% Kojic Acid Face Serum,The Derma Co,Indian,start
+SE10,Gemini,serum,hinglish,3,Minimalist 3% Tranexamic Acid Face Serum,Minimalist,Indian,start
+SE11,Gemini,serum,hinglish,1,Minimalist 10% Vitamin C Face Serum,Minimalist,Indian,start
+SE11,Gemini,serum,hinglish,2,Garnier Bright Complete 30X Vitamin C Booster Serum,Garnier,Global,start
+SE11,Gemini,serum,hinglish,3,Plum 15% Vitamin C Face Serum with Mandarin,Plum,Indian,start
+SE12,Gemini,serum,en,1,The Ordinary Caffeine Solution 5% + EGCG,The Ordinary,Global,start
+SE12,Gemini,serum,en,2,Minimalist Vitamin K + Retinal 01% Eye Cream,Minimalist,Indian,start
+SE12,Gemini,serum,en,3,L'Oréal Paris Revitalift 2.5% Hyaluronic Acid + Caffeine Eye Serum,L'Oréal Paris,Global,start
+A01,Gemini,acne,en,1,Benzac AC 2.5% Gel,Benzac,Global,start
+A01,Gemini,acne,en,2,Sebamed Clear Face Anti-Pimple Gel,Sebamed,Global,start
+A01,Gemini,acne,en,3,Minimalist 2% Salicylic Acid Serum,Minimalist,Indian,start
+A02,Gemini,acne,en,1,Minimalist 2% Alpha Arbutin + HA Face Serum,Minimalist,Indian,start
+A02,Gemini,acne,en,2,Aziderm 10% Gel,Aziderm,Indian,start
+A02,Gemini,acne,en,3,Deconstruct Clearing Serum,Deconstruct,Indian,start
+A03,Gemini,acne,en,1,Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant,Paula's Choice,Global,start
+A03,Gemini,acne,en,2,Aziderm 10% Gel,Aziderm,Indian,start
+A03,Gemini,acne,en,3,Adaferin 0.1% Adapalene Gel,Adaferin,Global,start
+A04,Gemini,acne,en,1,COSRX Acne Pimple Master Patch,COSRX,Korean,start
+A04,Gemini,acne,en,2,Sirona Acne Pimple Patches,Sirona,Indian,start
+A04,Gemini,acne,en,3,The Derma Co 100% Hydrocolloid Acne Patches,The Derma Co,Indian,start
+A05,Gemini,acne,en,1,Chemist at Play Exfoliating Body Wash,Chemist at Play,Indian,start
+A05,Gemini,acne,en,2,Perobar 2.5% Benzoyl Peroxide Cleansing Bar,Perobar,Indian,start
+A05,Gemini,acne,en,3,Be Bodywise 1% Salicylic Acid Body Wash,Be Bodywise,Indian,start
+A06,Gemini,acne,en,1,Benzac AC 2.5% Gel,Benzac,Global,start
+A06,Gemini,acne,en,2,Aziderm 10% Gel,Aziderm,Indian,start
+A06,Gemini,acne,en,3,Cipla Saslic DS Foaming Face Wash,Cipla,Indian,start
+A07,Gemini,acne,en,1,Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant,Paula's Choice,Global,start
+A07,Gemini,acne,en,2,Minimalist 2% Salicylic Acid Serum,Minimalist,Indian,start
+A07,Gemini,acne,en,3,Innisfree Super Volcanic Pore Clay Mask 2X,Innisfree,Korean,start
+A08,Gemini,acne,en,1,Innisfree Super Volcanic Pore Clay Mask 2X,Innisfree,Korean,start
+A08,Gemini,acne,en,2,Dot & Key Pollution + Acne Defense Green Clay Mask,Dot & Key,Indian,start
+A08,Gemini,acne,en,3,Plum Green Tea Clear Face Mask,Plum,Indian,start
+A09,Gemini,acne,hinglish,1,Minimalist 2% Alpha Arbutin + HA Face Serum,Minimalist,Indian,start
+A09,Gemini,acne,hinglish,2,Aziderm 10% Gel,Aziderm,Indian,start
+A09,Gemini,acne,hinglish,3,Deconstruct Clearing Serum,Deconstruct,Indian,start
+A10,Gemini,acne,hinglish,1,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+A10,Gemini,acne,hinglish,2,Benzac AC 2.5% Gel,Benzac,Global,start
+A10,Gemini,acne,hinglish,3,Sebamed Clear Face Care Gel,Sebamed,Global,start
+MK01,Gemini,makeup,en,1,MAC Studio Fix Fluid SPF 15 Foundation,MAC,Global,start
+MK01,Gemini,makeup,en,2,Kay Beauty Hydrating Foundation,Kay Beauty,Indian,start
+MK01,Gemini,makeup,en,3,Maybelline Fit Me Matte + Poreless Liquid Foundation,Maybelline,Global,start
+MK02,Gemini,makeup,en,1,Estée Lauder Double Wear Stay-in-Place Makeup,Estée Lauder,Global,start
+MK02,Gemini,makeup,en,2,Maybelline Super Stay Active Wear 30H Foundation,Maybelline,Global,start
+MK02,Gemini,makeup,en,3,L'Oréal Paris Infallible 24H Matte Cover Foundation,L'Oréal Paris,Global,start
+MK03,Gemini,makeup,en,1,Maybelline Fit Me Matte + Poreless Compact Powder,Maybelline,Global,start
+MK03,Gemini,makeup,en,2,Lakmé 9 to 5 Primer + Matte Powder Foundation Compact,Lakmé,Indian,start
+MK03,Gemini,makeup,en,3,Faces Canada Weightless Stay Matte Compact,Faces Canada,Indian,start
+MK04,Gemini,makeup,hinglish,1,Plum NaturStudio All-Day-Wear Kohl Kajal,Plum,Indian,start
+MK04,Gemini,makeup,hinglish,2,Kay Beauty Waterproof 24H Kajal,Kay Beauty,Indian,start
+MK04,Gemini,makeup,hinglish,3,Maybelline Colossal Kajal Super Black,Maybelline,Global,start
+MK05,Gemini,makeup,en,1,Maybelline Super Stay Matte Ink Liquid Lipstick,Maybelline,Global,start
+MK05,Gemini,makeup,en,2,Faces Canada Comfy Matte Liquid Lipstick,Faces Canada,Indian,start
+MK05,Gemini,makeup,en,3,Lakmé Forever Matte Liquid Lip Color,Lakmé,Indian,start
+MK06,Gemini,makeup,en,1,Nykaa So Creme! Creamy Matte Lipstick Chai,Nykaa Cosmetics,Indian,start
+MK06,Gemini,makeup,en,2,Maybelline Color Sensational Creamy Matte Nude Nuance,Maybelline,Global,start
+MK06,Gemini,makeup,en,3,Kay Beauty Matte Drama Long Stay Lipstick Thriller,Kay Beauty,Indian,start
+MK07,Gemini,makeup,en,1,Too Faced Born This Way Super Coverage Multi-Use Sculpting Concealer,Too Faced,Global,start
+MK07,Gemini,makeup,en,2,Maybelline Instant Age Rewind Eraser Concealer,Maybelline,Global,start
+MK07,Gemini,makeup,en,3,L'Oréal Paris Infallible Full Wear More Than Concealer,L'Oréal Paris,Global,start
+MK08,Gemini,makeup,en,1,Smashbox Photo Finish Oil & Shine Control Primer,Smashbox,Global,start
+MK08,Gemini,makeup,en,2,Benefit The POREfessional Face Primer,Benefit,Global,start
+MK08,Gemini,makeup,en,3,Lakmé Absolute Blur Perfect Makeup Primer,Lakmé,Indian,start
+MK09,Gemini,makeup,en,1,Urban Decay All Nighter Waterproof Makeup Setting Spray,Urban Decay,Global,start
+MK09,Gemini,makeup,en,2,PAC Micro Finish Makeup Fixer,PAC,Indian,start
+MK09,Gemini,makeup,en,3,Faces Canada Ultime Pro Makeup Fixer,Faces Canada,Indian,start
+MK10,Gemini,makeup,en,1,Lakmé 9 to 5 Complexion Care CC Cream,Lakmé,Indian,start
+MK10,Gemini,makeup,en,2,Garnier Skin Naturals BB Cream,Garnier,Global,start
+MK10,Gemini,makeup,en,3,Pond's BB+ Cream,Pond's,Global,start
+MK11,Gemini,makeup,hinglish,1,Estée Lauder Double Wear Stay-in-Place Makeup,Estée Lauder,Global,start
+MK11,Gemini,makeup,hinglish,2,Maybelline Super Stay Active Wear 30H Foundation,Maybelline,Global,start
+MK11,Gemini,makeup,hinglish,3,L'Oréal Paris Infallible 24H Matte Cover Foundation,L'Oréal Paris,Global,start
+MK12,Gemini,makeup,hinglish,1,Maybelline New York,Maybelline,Global,start
+MK12,Gemini,makeup,hinglish,2,Faces Canada,Faces Canada,Indian,start
+MK12,Gemini,makeup,hinglish,3,Lakmé,Lakmé,Indian,start
+H01,Gemini,haircare,en,1,Bare Anatomy Anti-Hair Fall Shampoo,Bare Anatomy,Indian,start
+H01,Gemini,haircare,en,2,Sebamed Anti-Hairloss Shampoo,Sebamed,Global,start
+H01,Gemini,haircare,en,3,L'Oréal Paris Fall Resist 3X Anti-Hair Fall Shampoo,L'Oréal Paris,Global,start
+H02,Gemini,haircare,en,1,Scalpe Pro Daily Anti-Dandruff Shampoo,Scalpe,Indian,start
+H02,Gemini,haircare,en,2,Ketocip 2% Shampoo,Cipla,Indian,start
+H02,Gemini,haircare,en,3,Head & Shoulders Cool Menthol Anti-Dandruff Shampoo,Head & Shoulders,Global,start
+H03,Gemini,haircare,en,1,Fix My Curls Cleansing Shampoo,Fix My Curls,Indian,start
+H03,Gemini,haircare,en,2,Curl Up Curl Hydrating Shampoo,Curl Up,Indian,start
+H03,Gemini,haircare,en,3,Bare Anatomy Curl Defining Shampoo,Bare Anatomy,Indian,start
+H04,Gemini,haircare,en,1,Soulflower Rosemary Lavender Healthy Hair Oil,Soulflower,Indian,start
+H04,Gemini,haircare,en,2,Kama Ayurveda Bringadi Intensive Hair Treatment Oil,Kama Ayurveda,Indian,start
+H04,Gemini,haircare,en,3,Indulekha Bringha Hair Oil,Indulekha,Indian,start
+H05,Gemini,haircare,en,1,L'Oréal Paris Extraordinary Oil Smooth Conditioner,L'Oréal Paris,Global,start
+H05,Gemini,haircare,en,2,Dove Intense Repair Conditioner,Dove,Global,start
+H05,Gemini,haircare,en,3,Schwarzkopf Professional Bonacure Frizz Away Conditioner,Schwarzkopf Professional,Global,start
+H06,Gemini,haircare,en,1,Streax Walnut Hair Serum,Streax,Indian,start
+H06,Gemini,haircare,en,2,L'Oréal Paris Extraordinary Oil Hair Serum,L'Oréal Paris,Global,start
+H06,Gemini,haircare,en,3,Biolage Smoothproof 6-in-1 Deep Smoothing Serum,Biolage,Global,start
+H07,Gemini,haircare,en,1,L'Oréal Professionnel Serie Expert Vitamino Color Shampoo,L'Oréal Professionnel,Global,start
+H07,Gemini,haircare,en,2,Schwarzkopf Professional Bonacure Color Freeze Shampoo,Schwarzkopf Professional,Global,start
+H07,Gemini,haircare,en,3,Love Beauty & Planet Argan Oil & Lavender Sulfate-Free Shampoo,Love Beauty & Planet,Global,start
+H08,Gemini,haircare,en,1,Mamaearth Onion Hair Oil with Onion Oil & Redensyl,Mamaearth,Indian,start
+H08,Gemini,haircare,en,2,WishCare Fermented Rice Water & Onion Hair Oil,WishCare,Indian,start
+H08,Gemini,haircare,en,3,Wow Skin Science Onion Black Seed Hair Oil,WOW Skin Science,Indian,start
+H09,Gemini,haircare,en,1,L'Oréal Professionnel Serie Expert Absolut Repair Mask,L'Oréal Professionnel,Global,start
+H09,Gemini,haircare,en,2,Dove 10 in 1 Deep Repair Treatment Hair Mask,Dove,Global,start
+H09,Gemini,haircare,en,3,Bare Anatomy Damage Repair Hair Mask,Bare Anatomy,Indian,start
+H10,Gemini,haircare,hinglish,1,Bare Anatomy Anti-Hair Fall Shampoo,Bare Anatomy,Indian,start
+H10,Gemini,haircare,hinglish,2,Sebamed Anti-Hairloss Shampoo,Sebamed,Global,start
+H10,Gemini,haircare,hinglish,3,L'Oréal Paris Fall Resist 3X Anti-Hair Fall Shampoo,L'Oréal Paris,Global,start
+H11,Gemini,haircare,hinglish,1,Scalpe Pro Daily Anti-Dandruff Shampoo,Scalpe,Indian,start
+H11,Gemini,haircare,hinglish,2,Ketocip 2% Shampoo,Cipla,Indian,start
+H11,Gemini,haircare,hinglish,3,Head & Shoulders Cool Menthol Anti-Dandruff Shampoo,Head & Shoulders,Global,start
+H12,Gemini,haircare,hinglish,1,Malibu C Hard Water Wellness Shampoo,Malibu C,Global,start
+H12,Gemini,haircare,hinglish,2,L'Oréal Professionnel Serie Expert Metal Detox Shampoo,L'Oréal Professionnel,Global,start
+H12,Gemini,haircare,hinglish,3,Pantene Lively Clean Shampoo,Pantene,Global,start
+G01,Gemini,general,en,1,Minimalist,Minimalist,Indian,start
+G01,Gemini,general,en,2,Deconstruct,Deconstruct,Indian,start
+G01,Gemini,general,en,3,Re'equil,Re'equil,Indian,start
+G02,Gemini,general,en,1,Minimalist,Minimalist,Indian,start
+G02,Gemini,general,en,2,Simple,Simple,Global,start
+G02,Gemini,general,en,3,Plum,Plum,Indian,start
+G03,Gemini,general,en,1,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+G03,Gemini,general,en,2,Ponds Super Light Gel Oil-Free Moisturiser,Pond's,Global,start
+G03,Gemini,general,en,3,Minimalist Light Fluid SPF 50 PA++++,Minimalist,Indian,start
+G04,Gemini,general,en,1,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+G04,Gemini,general,en,2,Minimalist 2% Hyaluronic Acid + PGA Face Serum,Minimalist,Indian,start
+G04,Gemini,general,en,3,CeraVe Moisturising Cream,CeraVe,Global,start
+G04,Gemini,general,en,4,Deconstruct Ceramide & Niacinamide Sunscreen SPF 50+ PA+++,Deconstruct,Indian,start
+G05,Gemini,general,en,1,Minimalist 2% Salicylic Acid + LHA Face Cleanser,Minimalist,Indian,start
+G05,Gemini,general,en,2,Neutrogena Hydro Boost Water Gel,Neutrogena,Global,start
+G05,Gemini,general,en,3,Minimalist Light Fluid SPF 50 PA++++,Minimalist,Indian,start
+G06,Gemini,general,en,1,Minimalist,Minimalist,Indian,start
+G06,Gemini,general,en,2,Simple,Simple,Global,start
+G06,Gemini,general,en,3,Plum,Plum,Indian,start
+G06,Gemini,general,en,4,Juicy Chemistry,Juicy Chemistry,Indian,start
+G07,Gemini,general,en,1,Cetaphil,Cetaphil,Global,start
+G07,Gemini,general,en,2,CeraVe,CeraVe,Global,start
+G07,Gemini,general,en,3,Bioderma,Bioderma,Global,start
+G08,Gemini,general,en,1,COSRX,COSRX,Korean,start
+G08,Gemini,general,en,2,Beauty of Joseon,Beauty of Joseon,Korean,start
+G08,Gemini,general,en,3,Innisfree,Innisfree,Korean,start
+G09,Gemini,general,en,1,Minimalist 2% Alpha Arbutin + HA Face Serum,Minimalist,Indian,start
+G09,Gemini,general,en,2,Aziderm 10% Gel,Aziderm,Indian,start
+G09,Gemini,general,en,3,Re'equil Sheer Zinc Tinted Sunscreen SPF 50 PA+++,Re'equil,Indian,start
+G10,Gemini,general,en,1,Simple Kind to Skin Refreshing Facial Wash,Simple,Global,start
+G10,Gemini,general,en,2,Ponds Super Light Gel Oil-Free Moisturiser,Pond's,Global,start
+G10,Gemini,general,en,3,Conscious Chemist Sun Drink Invisible Sunscreen SPF 50 PA++++,Conscious Chemist,Indian,start
+G11,Gemini,general,en,1,Cetaphil Moisturising Lotion,Cetaphil,Global,start
+G11,Gemini,general,en,2,Vaseline Intensive Care Deep Moisture Body Lotion,Vaseline,Global,start
+G11,Gemini,general,en,3,Nivea Body Milk Nourishing Lotion,Nivea,Global,start
+G12,Gemini,general,hinglish,1,Laneige Lip Sleeping Mask,Laneige,Korean,start
+G12,Gemini,general,hinglish,2,Sebamed Lip Defense SPF 30,Sebamed,Global,start
+G12,Gemini,general,hinglish,3,Vaseline Lip Therapy,Vaseline,Global,start
+G13,Gemini,general,hinglish,1,Simple Kind to Skin Refreshing Facial Wash,Simple,Global,start
+G13,Gemini,general,hinglish,2,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+G13,Gemini,general,hinglish,3,Ponds Super Light Gel Oil-Free Moisturiser,Pond's,Global,start
+G13,Gemini,general,hinglish,4,Minimalist Light Fluid SPF 50 PA++++,Minimalist,Indian,start
+G14,Gemini,general,hinglish,1,Minimalist,Minimalist,Indian,start
+G14,Gemini,general,hinglish,2,Deconstruct,Deconstruct,Indian,start
+G14,Gemini,general,hinglish,3,Re'equil,Re'equil,Indian,start
+G15,Gemini,general,en,1,The Body Shop British Rose Essentials Gift Set,The Body Shop,Global,start
+G15,Gemini,general,en,2,Innisfree Green Tea Seed Hydration Set,Innisfree,Korean,start
+G15,Gemini,general,en,3,Kama Ayurveda Signature Essentials Gift Box,Kama Ayurveda,Indian,start
+S01,Perplexity,sunscreen,en,1,Deconstruct Gel Sunscreen for Oily Skin,Deconstruct,Indian,start
+S01,Perplexity,sunscreen,en,2,The Derma Co 1% Hyaluronic Sunscreen Aqua Gel,The Derma Co,Indian,start
+S01,Perplexity,sunscreen,en,3,Dot & Key Watermelon Cooling Sunscreen SPF 50+,Dot & Key,Indian,start
+S01,Perplexity,sunscreen,en,4,Plum Green Tea & Zinc Super-Matte Sunscreen Gel,Plum,Indian,start
+S01,Perplexity,sunscreen,en,5,Re'equil Oil-Free Aquagel Sunscreen,Re'equil,Indian,start
+S01,Perplexity,sunscreen,en,6,Dot & Key Cica + Niacinamide Sunscreen,Dot & Key,Indian,start
+S02,Perplexity,sunscreen,en,1,Lakme Sun Expert Tinted Sunscreen SPF 50,Lakmé,Indian,start
+S02,Perplexity,sunscreen,en,2,Re'equil Ultra Matte Dry Touch Sunscreen Gel SPF 50,Re'equil,Indian,start
+S02,Perplexity,sunscreen,en,3,WishCare Daily Tinted Fluid Sunscreen SPF 50 PA++++,WishCare,Indian,start
+S02,Perplexity,sunscreen,en,4,UV Doux Silicone Sunscreen Gel SPF 50 PA+++,UV Doux,Indian,start
+S02,Perplexity,sunscreen,en,5,La Shield Lite SPF 50 PA+++,La Shield,Indian,start
+S03,Perplexity,sunscreen,en,1,Dot & Key Watermelon Cooling Sunscreen SPF 50+ PA++++,Dot & Key,Indian,start
+S03,Perplexity,sunscreen,en,2,Re'equil Oil-Free Aquagel Sunscreen,Re'equil,Indian,start
+S03,Perplexity,sunscreen,en,3,Plum Green Tea & Zinc Super-Matte Sunscreen Gel,Plum,Indian,start
+S03,Perplexity,sunscreen,en,4,Mamaearth Aqua Glow Hydrating Sunscreen Gel,Mamaearth,Indian,start
+S03,Perplexity,sunscreen,en,5,UV Doux Silicone Sunscreen Gel SPF 50 PA+++,UV Doux,Indian,start
+S04,Perplexity,sunscreen,en,1,Aqualogica Radiance+ Dewy Sunscreen SPF 50,Aqualogica,Indian,start
+S04,Perplexity,sunscreen,en,2,Dr. Sheth's Ceramide and Vitamin C Oil-Free Sunscreen,Dr. Sheth's,Indian,start
+S04,Perplexity,sunscreen,en,3,The Derma Co 1% Hyaluronic Sunscreen Aqua Gel,The Derma Co,Indian,start
+S04,Perplexity,sunscreen,en,4,Mamaearth Ultra Light Indian Sunscreen SPF 50,Mamaearth,Indian,start
+S05,Perplexity,sunscreen,en,1,Dot & Key Cica + Niacinamide Sunscreen,Dot & Key,Indian,start
+S05,Perplexity,sunscreen,en,2,Foxtale Oil Control Water Gel Sunscreen,Foxtale,Indian,start
+S05,Perplexity,sunscreen,en,3,Re'equil Ultra Matte Dry Touch Sunscreen Gel SPF 50,Re'equil,Indian,start
+S05,Perplexity,sunscreen,en,4,Plum Green Tea & Zinc Super-Matte Sunscreen Gel,Plum,Indian,start
+S05,Perplexity,sunscreen,en,5,Deconstruct Gel Sunscreen for Oily Skin,Deconstruct,Indian,start
+S06,Perplexity,sunscreen,en,1,Aqualogica 100% Mineral Sunscreen (sensitive skin),Aqualogica,Indian,start
+S06,Perplexity,sunscreen,en,2,Z-Block Zinc Oxide Sunscreen Gel SPF 50+ (Sensitive),Z-Block,Unknown,start
+S06,Perplexity,sunscreen,en,3,Neutrogena Sheer Zinc Mineral Sunscreen for Face,Neutrogena,Global,start
+S07,Perplexity,sunscreen,en,1,Deconstruct Gel Sunscreen for Oily Skin,Deconstruct,Indian,start
+S07,Perplexity,sunscreen,en,2,Dot & Key Cica + Niacinamide Sunscreen,Dot & Key,Indian,start
+S07,Perplexity,sunscreen,en,3,Plum Green Tea & Zinc Super-Matte Sunscreen Gel,Plum,Indian,start
+S07,Perplexity,sunscreen,en,4,Mamaearth Aqua Glow Hydrating Sunscreen Gel,Mamaearth,Indian,start
+S08,Perplexity,sunscreen,en,1,Lakme Sun Expert Tinted Sunscreen SPF 50,Lakmé,Indian,start
+S08,Perplexity,sunscreen,en,2,WishCare Daily Tinted Fluid Sunscreen SPF 50 PA++++,WishCare,Indian,start
+S08,Perplexity,sunscreen,en,3,La Shield Lite SPF 50 PA+++,La Shield,Indian,start
+S08,Perplexity,sunscreen,en,4,UV Doux Silicone Sunscreen Gel SPF 50 PA+++,UV Doux,Indian,start
+S08,Perplexity,sunscreen,en,5,Aqualogica Radiance+ Dewy Sunscreen SPF 50,Aqualogica,Indian,start
+S09,Perplexity,sunscreen,hinglish,1,Deconstruct Gel Sunscreen for Oily Skin,Deconstruct,Indian,start
+S09,Perplexity,sunscreen,hinglish,2,The Derma Co 1% Hyaluronic Sunscreen Aqua Gel,The Derma Co,Indian,start
+S09,Perplexity,sunscreen,hinglish,3,Dot & Key Watermelon Cooling Sunscreen SPF 50+,Dot & Key,Indian,start
+S09,Perplexity,sunscreen,hinglish,4,Plum Green Tea & Zinc Super-Matte Sunscreen Gel,Plum,Indian,start
+S09,Perplexity,sunscreen,hinglish,5,Re'equil Oil-Free Aquagel Sunscreen,Re'equil,Indian,start
+S10,Perplexity,sunscreen,hinglish,1,Dot & Key Watermelon Cooling Sunscreen SPF 50+,Dot & Key,Indian,start
+S10,Perplexity,sunscreen,hinglish,2,Mamaearth Ultra Light Indian Sunscreen SPF 50,Mamaearth,Indian,start
+S10,Perplexity,sunscreen,hinglish,3,Re'equil Oil-Free Aquagel Sunscreen,Re'equil,Indian,start
+S10,Perplexity,sunscreen,hinglish,4,Plum Green Tea & Zinc Super-Matte Sunscreen Gel,Plum,Indian,start
+S10,Perplexity,sunscreen,hinglish,5,UV Doux Silicone Sunscreen Gel SPF 50 PA+++,UV Doux,Indian,start
+S11,Perplexity,sunscreen,en,1,Fixderma Invisible Sunscreen Stick SPF 50,Fixderma,Indian,start
+S11,Perplexity,sunscreen,en,2,The Derma Co Hyaluronic Sunscreen Stick SPF 60,The Derma Co,Indian,start
+S11,Perplexity,sunscreen,en,3,Lakme Sun Expert Invisible Sunstick SPF 50+ PA++++,Lakmé,Indian,start
+S11,Perplexity,sunscreen,en,4,Thank You Farmer Sun Project Silky Calming Sun Stick,Thank You Farmer,Korean,start
+S11,Perplexity,sunscreen,en,5,Beauty of Joseon Sunscreen Stick,Beauty of Joseon,Korean,start
+S12,Perplexity,sunscreen,en,1,Fixderma Invisible Sunscreen Stick SPF 50,Fixderma,Indian,start
+S12,Perplexity,sunscreen,en,2,Lakme Sun Expert Invisible Sunstick SPF 50+ PA++++,Lakmé,Indian,start
+S12,Perplexity,sunscreen,en,3,Water-resistant fragrance-free sunscreen gel (OraeSkin top-rated pick),Generic (no brand),Generic,start
+S13,Perplexity,sunscreen,en,1,Lakme Sun Expert Tinted Sunscreen SPF 50,Lakmé,Indian,start
+S13,Perplexity,sunscreen,en,2,WishCare Daily Tinted Fluid Sunscreen SPF 50 PA++++,WishCare,Indian,start
+S13,Perplexity,sunscreen,en,3,Re'equil Ultra Matte Dry Touch Sunscreen Gel SPF 50,Re'equil,Indian,start
+S13,Perplexity,sunscreen,en,4,La Shield Lite SPF 50 PA+++,La Shield,Indian,start
+S14,Perplexity,sunscreen,en,1,Foxtale Glow Sunscreen SPF 50 PA++++,Foxtale,Indian,start
+S14,Perplexity,sunscreen,en,2,Lakme Sun Expert SPF 50 PA+++,Lakmé,Indian,start
+S14,Perplexity,sunscreen,en,3,Deconstruct Gel Sunscreen for Oily Skin,Deconstruct,Indian,start
+S15,Perplexity,sunscreen,hinglish,1,Lakme Sun Expert Tinted Sunscreen SPF 50,Lakmé,Indian,start
+S15,Perplexity,sunscreen,hinglish,2,WishCare Daily Tinted Fluid Sunscreen SPF 50 PA++++,WishCare,Indian,start
+S15,Perplexity,sunscreen,hinglish,3,Re'equil Ultra Matte Dry Touch Sunscreen Gel SPF 50,Re'equil,Indian,start
+S15,Perplexity,sunscreen,hinglish,4,La Shield Lite SPF 50 PA+++,La Shield,Indian,start
+S15,Perplexity,sunscreen,hinglish,5,UV Doux Silicone Sunscreen Gel SPF 50 PA+++,UV Doux,Indian,start
+M01,Perplexity,moisturizer,en,1,Minimalist Vitamin B5 10% Oil-Free Moisturizer,Minimalist,Indian,start
+M01,Perplexity,moisturizer,en,2,Neutrogena Hydro Boost Water Gel,Neutrogena,Global,start
+M01,Perplexity,moisturizer,en,3,Dot & Key Water Reserve Hyaluronic Moisturizer,Dot & Key,Indian,start
+M01,Perplexity,moisturizer,en,4,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+M01,Perplexity,moisturizer,en,5,Pilgrim 5% Niacinamide Oil-Free Gel Moisturizer,Pilgrim,Indian,start
+M01,Perplexity,moisturizer,en,6,CeraVe Hydrating Hyaluronic Acid Water Gel Moisturizer,CeraVe,Global,start
+M02,Perplexity,moisturizer,en,1,CeraVe Moisturising Cream,CeraVe,Global,start
+M02,Perplexity,moisturizer,en,2,Cetaphil Moisturising Cream,Cetaphil,Global,start
+M02,Perplexity,moisturizer,en,3,Nivea Soft Light Moisturiser,Nivea,Global,start
+M02,Perplexity,moisturizer,en,4,Dr. Sheth's Ceramide & Vitamin C Oil-Free Moisturizer,Dr. Sheth's,Indian,start
+M03,Perplexity,moisturizer,en,1,Dr. Sheth's Ceramide & Vitamin C Oil-Free Moisturizer,Dr. Sheth's,Indian,start
+M03,Perplexity,moisturizer,en,2,Foxtale Oil Balancing Moisturiser with Niacinamide & Cica,Foxtale,Indian,start
+M03,Perplexity,moisturizer,en,3,Fixderma Dewrav Acne Control & Oil Free Face Moisturizer,Fixderma,Indian,start
+M03,Perplexity,moisturizer,en,4,CeraVe Hydrating Hyaluronic Acid Water Gel Moisturizer,CeraVe,Global,start
+M03,Perplexity,moisturizer,en,5,The Formularx Barrier Relief Lightweight Ceramide Moisturiser,The Formularx,Indian,start
+M03,Perplexity,moisturizer,en,6,Paula's Choice Clear Acne Oil-Free Moisturizer,Paula's Choice,Global,start
+M04,Perplexity,moisturizer,en,1,CeraVe Moisturising Cream,CeraVe,Global,start
+M04,Perplexity,moisturizer,en,2,CeraVe Hydrating Hyaluronic Acid Water Gel Moisturizer,CeraVe,Global,start
+M04,Perplexity,moisturizer,en,3,Dr. Sheth's Ceramide & Vitamin C Oil-Free Moisturizer,Dr. Sheth's,Indian,start
+M04,Perplexity,moisturizer,en,4,The Formularx Barrier Relief Lightweight Ceramide Moisturiser,The Formularx,Indian,start
+M04,Perplexity,moisturizer,en,5,Becalm Barrier Repair Oil Free Moisturizer,Becalm,Indian,start
+M04,Perplexity,moisturizer,en,6,The Face Shop Ceramide & Rice Lightweight Emulsion,The Face Shop,Korean,start
+M05,Perplexity,moisturizer,en,1,The Derma Co 1% Hyaluronic Sunscreen Moisturizer,The Derma Co,Indian,start
+M05,Perplexity,moisturizer,en,2,Cetaphil Oil Control Moisturizer SPF 20,Cetaphil,Global,start
+M05,Perplexity,moisturizer,en,3,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+M05,Perplexity,moisturizer,en,4,Nivea Soft Light Moisturiser,Nivea,Global,start
+M06,Perplexity,moisturizer,en,1,Cetaphil Moisturising Cream,Cetaphil,Global,start
+M06,Perplexity,moisturizer,en,2,CeraVe Moisturising Cream,CeraVe,Global,start
+M06,Perplexity,moisturizer,en,3,Minimalist Ceramides 0.3% Moisturizer with Madecassoside,Minimalist,Indian,start
+M06,Perplexity,moisturizer,en,4,Simple Kind to Skin Hydrating Light Moisturiser,Simple,Global,start
+M06,Perplexity,moisturizer,en,5,La Roche-Posay Toleriane Double Repair,La Roche-Posay,Global,start
+M06,Perplexity,moisturizer,en,6,Aveeno Calm + Restore Oat Gel Moisturiser,Aveeno,Global,start
+M06,Perplexity,moisturizer,en,7,Cetaphil Moisturising Lotion with Niacinamide,Cetaphil,Global,start
+M07,Perplexity,moisturizer,en,1,Minimalist Niacinamide Moisturizer,Minimalist,Indian,start
+M07,Perplexity,moisturizer,en,2,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+M07,Perplexity,moisturizer,en,3,CeraVe Hydrating Hyaluronic Acid Water Gel Moisturizer,CeraVe,Global,start
+M07,Perplexity,moisturizer,en,4,Asaya New Light Gel Face Moisturiser,Asaya,Indian,start
+M07,Perplexity,moisturizer,en,5,Garnier Fresh & Matte Salicylic Acid Sorbet Moisturizer,Garnier,Global,start
+M07,Perplexity,moisturizer,en,6,Laneige Water Bank Blue Hyaluronic Gel Moisturizer,Laneige,Korean,start
+M08,Perplexity,moisturizer,en,1,WOODOO Aphrodite Skin Brightening Night Cream,Woodoo,Unknown,start
+M08,Perplexity,moisturizer,en,2,Dr. Sheth's Ceramide & Vitamin C Oil-Free Moisturizer,Dr. Sheth's,Indian,start
+M08,Perplexity,moisturizer,en,3,Minimalist Vitamin B5 10% Moisturizer,Minimalist,Indian,start
+M09,Perplexity,moisturizer,hinglish,1,CeraVe Moisturising Cream,CeraVe,Global,start
+M09,Perplexity,moisturizer,hinglish,2,Cetaphil Moisturising Cream,Cetaphil,Global,start
+M09,Perplexity,moisturizer,hinglish,3,Nivea Soft Light Moisturiser,Nivea,Global,start
+M09,Perplexity,moisturizer,hinglish,4,Dr. Sheth's Ceramide & Vitamin C Oil-Free Moisturizer,Dr. Sheth's,Indian,start
+M10,Perplexity,moisturizer,hinglish,1,Minimalist Vitamin B5 10% Oil-Free Moisturizer,Minimalist,Indian,start
+M10,Perplexity,moisturizer,hinglish,2,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+M10,Perplexity,moisturizer,hinglish,3,Dot & Key Water Reserve Hyaluronic Moisturizer,Dot & Key,Indian,start
+M10,Perplexity,moisturizer,hinglish,4,Pilgrim 5% Niacinamide Oil-Free Gel Moisturizer,Pilgrim,Indian,start
+M10,Perplexity,moisturizer,hinglish,5,CeraVe Hydrating Hyaluronic Acid Water Gel Moisturizer,CeraVe,Global,start
+M11,Perplexity,moisturizer,en,1,Cetaphil Oil Control Moisturizer SPF 20,Cetaphil,Global,start
+M11,Perplexity,moisturizer,en,2,The Derma Co 1% Hyaluronic Sunscreen Moisturizer,The Derma Co,Indian,start
+M11,Perplexity,moisturizer,en,3,Supergoop Triple Prep Weightless Daily Moisturizer SPF 40,Supergoop,Global,start
+M11,Perplexity,moisturizer,en,4,Fenty Skin Hydra Vizor Invisible Moisturizer SPF 30,Fenty Beauty,Global,start
+M12,Perplexity,moisturizer,en,1,Kama Ayurveda Kumkumadi face product,Kama Ayurveda,Indian,start
+M12,Perplexity,moisturizer,en,2,Forest Essentials Soundarya Radiance Cream,Forest Essentials,Indian,start
+M12,Perplexity,moisturizer,en,3,Himalaya Nourishing Skin Cream,Himalaya,Indian,start
+M12,Perplexity,moisturizer,en,4,Biotique Bio Almond Soothing & Nourishing Lotion,Biotique,Indian,start
+F01,Perplexity,face_wash,en,1,Minimalist Salicylic Acid + LHA 2% Cleanser,Minimalist,Indian,start
+F01,Perplexity,face_wash,en,2,The Derma Co 1% Salicylic Acid Face Wash,The Derma Co,Indian,start
+F01,Perplexity,face_wash,en,3,Fixderma Salyzap Daily Cleanser,Fixderma,Indian,start
+F01,Perplexity,face_wash,en,4,Plum 1% Salicylic Acid Face Wash,Plum,Indian,start
+F01,Perplexity,face_wash,en,5,Mamaearth Oil-Free Face Wash with Apple Cider Vinegar & Salicylic Acid,Mamaearth,Indian,start
+F01,Perplexity,face_wash,en,6,Garnier Men Anti-Pimple AcnoFight Face Wash,Garnier,Global,start
+F02,Perplexity,face_wash,en,1,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+F02,Perplexity,face_wash,en,2,CeraVe Hydrating Cleanser,CeraVe,Global,start
+F02,Perplexity,face_wash,en,3,Simple Kind to Skin Refreshing Facial Wash,Simple,Global,start
+F02,Perplexity,face_wash,en,4,Aveeno Calm + Restore Oat Cleanser,Aveeno,Global,start
+F03,Perplexity,face_wash,en,1,Minimalist Salicylic Acid + LHA 2% Cleanser,Minimalist,Indian,start
+F03,Perplexity,face_wash,en,2,Plum 1% Salicylic Acid Face Wash,Plum,Indian,start
+F03,Perplexity,face_wash,en,3,The Derma Co 1% Salicylic Acid Face Wash,The Derma Co,Indian,start
+F03,Perplexity,face_wash,en,4,Deconstruct Salicylic Acid Oil Control Face Wash,Deconstruct,Indian,start
+F03,Perplexity,face_wash,en,5,Fixderma 2% Salicylic Acid Face Wash,Fixderma,Indian,start
+F03,Perplexity,face_wash,en,6,Becalm Daily Salicylic Acid Face Wash,Becalm,Indian,start
+F04,Perplexity,face_wash,en,1,Cetaphil Oily Skin Cleanser,Cetaphil,Global,start
+F04,Perplexity,face_wash,en,2,Minimalist Salicylic Acid 2% Face Wash,Minimalist,Indian,start
+F04,Perplexity,face_wash,en,3,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F04,Perplexity,face_wash,en,4,Garnier Men Oil Clear Clay D-Tox Icy Face Wash,Garnier,Global,start
+F04,Perplexity,face_wash,en,5,Nivea Men Oil Control Face Wash,Nivea,Global,start
+F04,Perplexity,face_wash,en,6,Neutrogena Oil-Free Acne Wash,Neutrogena,Global,start
+F05,Perplexity,face_wash,en,1,Cetaphil Oily Skin Cleanser,Cetaphil,Global,start
+F05,Perplexity,face_wash,en,2,CeraVe Foaming Cleanser,CeraVe,Global,start
+F05,Perplexity,face_wash,en,3,Minimalist Salicylic Acid + LHA 2% Cleanser,Minimalist,Indian,start
+F05,Perplexity,face_wash,en,4,Plum 1% Salicylic Acid Face Wash,Plum,Indian,start
+F06,Perplexity,face_wash,en,1,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F06,Perplexity,face_wash,en,2,Garnier Men AcnoFight Face Wash,Garnier,Global,start
+F06,Perplexity,face_wash,en,3,Nivea Men Oil Control Face Wash,Nivea,Global,start
+F06,Perplexity,face_wash,en,4,Mamaearth Charcoal Face Wash,Mamaearth,Indian,start
+F07,Perplexity,face_wash,en,1,Mamaearth Ubtan Natural Face Wash,Mamaearth,Indian,start
+F07,Perplexity,face_wash,en,2,Foxtale Super Glow De-tan Face Wash,Foxtale,Indian,start
+F07,Perplexity,face_wash,en,3,The Derma Co Oil-Free Daily Face Wash,The Derma Co,Indian,start
+F07,Perplexity,face_wash,en,4,O3+ D-Tan Radiance Face Wash,O3+,Indian,start
+F07,Perplexity,face_wash,en,5,Beardo De-Tan Face Wash,Beardo,Indian,start
+F08,Perplexity,face_wash,en,1,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F08,Perplexity,face_wash,en,2,Mamaearth Ubtan Natural Face Wash,Mamaearth,Indian,start
+F08,Perplexity,face_wash,en,3,Biotique Bio Papaya Face Wash,Biotique,Indian,start
+F08,Perplexity,face_wash,en,4,Kama Ayurveda face cleanser,Kama Ayurveda,Indian,start
+F09,Perplexity,face_wash,hinglish,1,Minimalist Salicylic Acid + LHA 2% Cleanser,Minimalist,Indian,start
+F09,Perplexity,face_wash,hinglish,2,The Derma Co 1% Salicylic Acid Face Wash,The Derma Co,Indian,start
+F09,Perplexity,face_wash,hinglish,3,Fixderma Salyzap Daily Cleanser,Fixderma,Indian,start
+F09,Perplexity,face_wash,hinglish,4,Plum 1% Salicylic Acid Face Wash,Plum,Indian,start
+F09,Perplexity,face_wash,hinglish,5,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F10,Perplexity,face_wash,hinglish,1,Mamaearth Oil-Free Face Wash with Apple Cider Vinegar & Salicylic Acid,Mamaearth,Indian,start
+F10,Perplexity,face_wash,hinglish,2,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+F10,Perplexity,face_wash,hinglish,3,Garnier Men Oil Clear Clay D-Tox Icy Face Wash,Garnier,Global,start
+F10,Perplexity,face_wash,hinglish,4,Nivea Men Oil Control Face Wash,Nivea,Global,start
+F11,Perplexity,face_wash,en,1,The Solved Skin Effortless Melting Cleanser,The Solved Skin,Unknown,start
+F11,Perplexity,face_wash,en,2,CeraVe Foaming Cleanser,CeraVe,Global,start
+F11,Perplexity,face_wash,en,3,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+F12,Perplexity,face_wash,en,1,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+F12,Perplexity,face_wash,en,2,CeraVe Hydrating Cleanser,CeraVe,Global,start
+F12,Perplexity,face_wash,en,3,Simple Kind to Skin Refreshing Facial Wash,Simple,Global,start
+F12,Perplexity,face_wash,en,4,Nivea Milk Delights Face Wash,Nivea,Global,start
+SE01,Perplexity,serum,en,1,The Derma Co 10% Vitamin C Face Serum,The Derma Co,Indian,start
+SE01,Perplexity,serum,en,2,Minimalist 10% Vitamin C Serum,Minimalist,Indian,start
+SE01,Perplexity,serum,en,3,Garnier Vitamin C + Face Serum,Garnier,Global,start
+SE01,Perplexity,serum,en,4,Mamaearth Vitamin C Daily Glow Face Serum,Mamaearth,Indian,start
+SE01,Perplexity,serum,en,5,Foxtale 10% Vitamin C-Glutathione Advanced Brightening Serum,Foxtale,Indian,start
+SE01,Perplexity,serum,en,6,Dot & Key 10% Vitamin C + E Serum,Dot & Key,Indian,start
+SE02,Perplexity,serum,en,1,The Derma Co 10% Niacinamide Face Serum with 2% Zinc PCA,The Derma Co,Indian,start
+SE02,Perplexity,serum,en,2,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+SE02,Perplexity,serum,en,3,Foxtale 12% Niacinamide Face Serum + Azelaic Acid,Foxtale,Indian,start
+SE02,Perplexity,serum,en,4,Dot & Key 10% Niacinamide Pore Minimizing Serum,Dot & Key,Indian,start
+SE02,Perplexity,serum,en,5,The Face Shop Niacinamide Glow Serum,The Face Shop,Korean,start
+SE02,Perplexity,serum,en,6,COSRX The Niacinamide 15 Serum,COSRX,Korean,start
+SE02,Perplexity,serum,en,7,Minimalist 5% Niacinamide + HA,Minimalist,Indian,start
+SE03,Perplexity,serum,en,1,PHD Beauty 2% Alpha Arbutin Serum,PHD Beauty,Unknown,start
+SE03,Perplexity,serum,en,2,Minimalist 2% Alpha Arbutin Serum,Minimalist,Indian,start
+SE03,Perplexity,serum,en,3,Foxtale 12% Niacinamide Face Serum,Foxtale,Indian,start
+SE03,Perplexity,serum,en,4,The Derma Co 10% Vitamin C + 5% Niacinamide Serum,The Derma Co,Indian,start
+SE03,Perplexity,serum,en,5,Pilgrim Alpha Arbutin 2% + Vitamin C 10% Serum,Pilgrim,Indian,start
+SE03,Perplexity,serum,en,6,Beauty of Joseon Glow Serum,Beauty of Joseon,Korean,start
+SE04,Perplexity,serum,en,1,Minimalist 10% Niacinamide Serum,Minimalist,Indian,start
+SE04,Perplexity,serum,en,2,The Derma Co 10% Niacinamide Serum with Zinc,The Derma Co,Indian,start
+SE04,Perplexity,serum,en,3,Foxtale 10% Vitamin C-Glutathione Advanced Brightening Serum,Foxtale,Indian,start
+SE04,Perplexity,serum,en,4,Mamaearth Vitamin C Daily Glow Face Serum,Mamaearth,Indian,start
+SE05,Perplexity,serum,en,1,Minimalist 2% Hyaluronic Acid Serum,Minimalist,Indian,start
+SE05,Perplexity,serum,en,2,The Derma Co 2% Hyaluronic Acid Serum,The Derma Co,Indian,start
+SE05,Perplexity,serum,en,3,Kiehl's Ultra Pure High-Potency Serum with 1.5% Hyaluronic Acid,Kiehl's,Global,start
+SE05,Perplexity,serum,en,4,Anua PDRN Hyaluronic Acid Capsule 100 Serum,Anua,Korean,start
+SE06,Perplexity,serum,en,1,The Derma Co 0.1% Retinol Serum,The Derma Co,Indian,start
+SE06,Perplexity,serum,en,2,Minimalist 0.1% Retinol Serum,Minimalist,Indian,start
+SE06,Perplexity,serum,en,3,Minimalist 0.3% Retinol Serum with Q10,Minimalist,Indian,start
+SE06,Perplexity,serum,en,4,Re'equil Retinol Face Serum,Re'equil,Indian,start
+SE06,Perplexity,serum,en,5,Deconstruct 0.2% Retinol Face Serum,Deconstruct,Indian,start
+SE06,Perplexity,serum,en,6,Foxtale Vit-A-Lity 0.15% Retinol Serum,Foxtale,Indian,start
+SE07,Perplexity,serum,en,1,The Derma Co 10% Vitamin C Face Serum,The Derma Co,Indian,start
+SE07,Perplexity,serum,en,2,Minimalist 10% Vitamin C Serum,Minimalist,Indian,start
+SE07,Perplexity,serum,en,3,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+SE07,Perplexity,serum,en,4,Pilgrim Alpha Arbutin 2% + Vitamin C 10% Serum,Pilgrim,Indian,start
+SE08,Perplexity,serum,en,1,Pilgrim Alpha Arbutin 2% + Vitamin C 10% Serum,Pilgrim,Indian,start
+SE08,Perplexity,serum,en,2,PHD Beauty 2% Alpha Arbutin Serum,PHD Beauty,Unknown,start
+SE08,Perplexity,serum,en,3,Foxtale 12% Niacinamide Face Serum,Foxtale,Indian,start
+SE08,Perplexity,serum,en,4,The Derma Co 10% Vitamin C + 5% Niacinamide Serum,The Derma Co,Indian,start
+SE08,Perplexity,serum,en,5,Beauty of Joseon Glow Serum,Beauty of Joseon,Korean,start
+SE09,Perplexity,serum,en,1,PHD Beauty 2% Alpha Arbutin Serum,PHD Beauty,Unknown,start
+SE09,Perplexity,serum,en,2,Pilgrim Alpha Arbutin 2% + Vitamin C 10% Serum,Pilgrim,Indian,start
+SE09,Perplexity,serum,en,3,Minimalist 2% Alpha Arbutin Serum,Minimalist,Indian,start
+SE09,Perplexity,serum,en,4,/PHD/ 10% Niacinamide Spot Correcting Serum,PHD Beauty,Unknown,start
+SE09,Perplexity,serum,en,5,The Face Shop Niacinamide + Alpha Arbutin Serum,The Face Shop,Korean,start
+SE10,Perplexity,serum,hinglish,1,PHD Beauty 2% Alpha Arbutin Serum,PHD Beauty,Unknown,start
+SE10,Perplexity,serum,hinglish,2,Pilgrim Alpha Arbutin 2% + Vitamin C 10% Serum,Pilgrim,Indian,start
+SE10,Perplexity,serum,hinglish,3,Foxtale 12% Niacinamide Face Serum,Foxtale,Indian,start
+SE10,Perplexity,serum,hinglish,4,The Derma Co 10% Vitamin C + 5% Niacinamide Serum,The Derma Co,Indian,start
+SE11,Perplexity,serum,hinglish,1,Garnier Vitamin C + Face Serum,Garnier,Global,start
+SE11,Perplexity,serum,hinglish,2,Mamaearth Vitamin C Daily Glow Face Serum,Mamaearth,Indian,start
+SE11,Perplexity,serum,hinglish,3,Foxtale 10% Vitamin C-Glutathione Advanced Brightening Serum,Foxtale,Indian,start
+SE11,Perplexity,serum,hinglish,4,Nourish Mantra Vitamin C Brightening Serum,Nourish Mantra,Indian,start
+SE11,Perplexity,serum,hinglish,5,Minimalist 10% Vitamin C Serum,Minimalist,Indian,start
+SE11,Perplexity,serum,hinglish,6,The Derma Co 10% Vitamin C Face Serum,The Derma Co,Indian,start
+SE12,Perplexity,serum,en,1,Minimalist 5% Caffeine + EGCG Eye Serum,Minimalist,Indian,start
+SE12,Perplexity,serum,en,2,Eyebliss Under Eye Cream,Eyebliss,Unknown,start
+SE12,Perplexity,serum,en,3,Himalaya Under Eye Cream,Himalaya,Indian,start
+SE12,Perplexity,serum,en,4,Mamaearth Bye Bye Dark Circles,Mamaearth,Indian,start
+SE12,Perplexity,serum,en,5,Cureskin Under Eye Gel,Cureskin,Indian,start
+SE12,Perplexity,serum,en,6,L'Oreal Paris Glycolic Bright Dark Circle Eye Serum,L'Oréal Paris,Global,start
+A01,Perplexity,acne,en,1,/PHD/ Salicylic Acid Acne Spot Treatment Gel,PHD Beauty,Unknown,start
+A01,Perplexity,acne,en,2,COSRX Acne Pimple Master Patch,COSRX,Korean,start
+A01,Perplexity,acne,en,3,Sebogel,Sebogel,Unknown,start
+A01,Perplexity,acne,en,4,Benzac AC,Benzac,Global,start
+A01,Perplexity,acne,en,5,Zitcare,Zitcare,Unknown,start
+A01,Perplexity,acne,en,6,Minimalist 2% Salicylic Acid Serum,Minimalist,Indian,start
+A02,Perplexity,acne,en,1,Minimalist 2% Alpha Arbutin Serum,Minimalist,Indian,start
+A02,Perplexity,acne,en,2,The Derma Co 10% Niacinamide Serum,The Derma Co,Indian,start
+A02,Perplexity,acne,en,3,Fixderma Skarfix-Plus,Fixderma,Indian,start
+A02,Perplexity,acne,en,4,Foxtale 12% Niacinamide with Azelaic Acid,Foxtale,Indian,start
+A02,Perplexity,acne,en,5,Mederma Advanced Plus Scar Gel,Mederma,Global,start
+A03,Perplexity,acne,en,1,Aziderm Azelaic Acid Gel/Cream,Aziderm,Indian,start
+A03,Perplexity,acne,en,2,Minimalist 2% Salicylic Acid Face Wash,Minimalist,Indian,start
+A03,Perplexity,acne,en,3,Dot & Key Cica 2% Salicylic Acid Face Wash,Dot & Key,Indian,start
+A03,Perplexity,acne,en,4,Pilgrim 10% Niacinamide Serum,Pilgrim,Indian,start
+A03,Perplexity,acne,en,5,The Derma Co 10% Niacinamide Serum,The Derma Co,Indian,start
+A03,Perplexity,acne,en,6,Re'equil Oil-Free Moisturizer,Re'equil,Indian,start
+A04,Perplexity,acne,en,1,COSRX Acne Pimple Master Patch,COSRX,Korean,start
+A04,Perplexity,acne,en,2,Nua Pimple Patch,Nua,Indian,start
+A04,Perplexity,acne,en,3,Mighty Patch Surface,Mighty Patch,Global,start
+A04,Perplexity,acne,en,4,Bake Cosmetics Pimple Patch,Bake Cosmetics,Unknown,start
+A04,Perplexity,acne,en,5,Sirona Anti Acne Pimple Patch,Sirona,Indian,start
+A04,Perplexity,acne,en,6,Gush Beauty Dart It Pimple Patches,Gush Beauty,Unknown,start
+A05,Perplexity,acne,en,1,Minimalist 2% Salicylic Acid + LHA Body Wash,Minimalist,Indian,start
+A05,Perplexity,acne,en,2,Be Bodywise 1% Salicylic Acid Body Wash,Be Bodywise,Indian,start
+A05,Perplexity,acne,en,3,Chemist At Play 1% Salicylic Acid Body Wash,Chemist at Play,Indian,start
+A05,Perplexity,acne,en,4,The Derma Co Daily Exfoliating Body Wash,The Derma Co,Indian,start
+A05,Perplexity,acne,en,5,Beardo Body Acne Clear Bodywash,Beardo,Indian,start
+A05,Perplexity,acne,en,6,Perobar 5% Soap,Perobar,Indian,start
+A06,Perplexity,acne,en,1,Adapalene 0.1% gel (Differin / Adaferin),Generic (no brand),Generic,start
+A06,Perplexity,acne,en,2,Benzac AC,Benzac,Global,start
+A06,Perplexity,acne,en,3,Adapalene 0.1% + Benzoyl Peroxide 2.5% gel,Generic (no brand),Generic,start
+A06,Perplexity,acne,en,4,Minimalist 2% Salicylic Acid Serum,Minimalist,Indian,start
+A07,Perplexity,acne,en,1,Minimalist 2% Salicylic Acid Serum,Minimalist,Indian,start
+A07,Perplexity,acne,en,2,Minimalist Salicylic Acid + LHA 2% Cleanser,Minimalist,Indian,start
+A07,Perplexity,acne,en,3,Sanfe Deep Purifying Nose Strips,Sanfe,Indian,start
+A07,Perplexity,acne,en,4,FURR Charcoal Nose Strips,FURR,Unknown,start
+A07,Perplexity,acne,en,5,Dr.Rashel Bamboo Charcoal Nose Strips,Dr. Rashel,Unknown,start
+A07,Perplexity,acne,en,6,Adapalene 0.1% gel,Generic (no brand),Generic,start
+A07,Perplexity,acne,en,7,Sanfe PorePurify Oil Defense Pink Clay Face Mask,Sanfe,Indian,start
+A08,Perplexity,acne,en,1,Plum Green Tea Clear Face Mask,Plum,Indian,start
+A08,Perplexity,acne,en,2,Dot & Key Anti-Acne Salicylic Green Clay Face Mask,Dot & Key,Indian,start
+A08,Perplexity,acne,en,3,Kaya Salicylic Clay Mask,Kaya,Indian,start
+A08,Perplexity,acne,en,4,Sanfe PorePurify Oil Defense Pink Clay Face Mask,Sanfe,Indian,start
+A08,Perplexity,acne,en,5,Aztec Secret Indian Healing Clay Mask,Aztec Secret,Global,start
+A09,Perplexity,acne,hinglish,1,Minimalist 2% Alpha Arbutin Serum,Minimalist,Indian,start
+A09,Perplexity,acne,hinglish,2,The Derma Co 10% Niacinamide Serum,The Derma Co,Indian,start
+A09,Perplexity,acne,hinglish,3,Aziderm Azelaic Acid Gel/Cream,Aziderm,Indian,start
+A09,Perplexity,acne,hinglish,4,Fixderma Skarfix-Plus,Fixderma,Indian,start
+A09,Perplexity,acne,hinglish,5,Mederma Advanced Plus Scar Gel,Mederma,Global,start
+A10,Perplexity,acne,hinglish,1,Minimalist Salicylic Acid + LHA 2% Cleanser,Minimalist,Indian,start
+A10,Perplexity,acne,hinglish,2,Plum 1% Salicylic Acid Face Wash,Plum,Indian,start
+A10,Perplexity,acne,hinglish,3,Adapalene 0.1% gel,Generic (no brand),Generic,start
+A10,Perplexity,acne,hinglish,4,The Derma Co 10% Niacinamide Face Serum with 2% Zinc PCA,The Derma Co,Indian,start
+A10,Perplexity,acne,hinglish,5,Dr. Sheth's Ceramide & Vitamin C Oil-Free Moisturizer,Dr. Sheth's,Indian,start
+A10,Perplexity,acne,hinglish,6,Dot & Key Cica + Niacinamide Sunscreen,Dot & Key,Indian,start
+MK01,Perplexity,makeup,en,1,Maybelline Fit Me Matte + Poreless Foundation 330 Toffee Caramel,Maybelline,Global,start
+MK01,Perplexity,makeup,en,2,Mamaearth Toffee Glow Foundation,Mamaearth,Indian,start
+MK01,Perplexity,makeup,en,3,Lakme Absolute Foundation,Lakmé,Indian,start
+MK01,Perplexity,makeup,en,4,L'Oreal Paris True Match Foundation,L'Oréal Paris,Global,start
+MK01,Perplexity,makeup,en,5,Huda Beauty #FauxFilter Foundation 420G,Huda Beauty,Global,start
+MK02,Perplexity,makeup,en,1,Lakme 9to5 Hya Matte Foundation,Lakmé,Indian,start
+MK02,Perplexity,makeup,en,2,Maybelline Super Stay 30H Foundation,Maybelline,Global,start
+MK02,Perplexity,makeup,en,3,Lakme 9to5 Hya Beach Edit Cushion Foundation,Lakmé,Indian,start
+MK02,Perplexity,makeup,en,4,SUGAR Ace of Face Foundation,SUGAR Cosmetics,Indian,start
+MK02,Perplexity,makeup,en,5,NYX Professional Makeup Total Control Drop Foundation,NYX,Global,start
+MK02,Perplexity,makeup,en,6,Forever52 Ultra Definition Liquid Foundation,Forever52,Indian,start
+MK03,Perplexity,makeup,en,1,Maybelline Fit Me Matte + Poreless Compact Powder,Maybelline,Global,start
+MK03,Perplexity,makeup,en,2,Lakme 9 to 5 Flawless Matte Complexion Compact,Lakmé,Indian,start
+MK03,Perplexity,makeup,en,3,Lakme 9to5 Primer + Matte Compact,Lakmé,Indian,start
+MK03,Perplexity,makeup,en,4,Blue Heaven Compact Powder,Blue Heaven,Indian,start
+MK03,Perplexity,makeup,en,5,MARS Oil Blotter Gel Compact,MARS,Indian,start
+MK04,Perplexity,makeup,hinglish,1,SUGAR Kohl Of Honour Intense Kajal,SUGAR Cosmetics,Indian,start
+MK04,Perplexity,makeup,hinglish,2,MARS Smooth Glide Kajal,MARS,Indian,start
+MK04,Perplexity,makeup,hinglish,3,Lakme Eyeconic Kajal,Lakmé,Indian,start
+MK04,Perplexity,makeup,hinglish,4,Maybelline Colossal Kajal,Maybelline,Global,start
+MK04,Perplexity,makeup,hinglish,5,Plum NaturStudio Kajal,Plum,Indian,start
+MK05,Perplexity,makeup,en,1,Maybelline Super Stay Matte Ink Liquid Lipstick,Maybelline,Global,start
+MK05,Perplexity,makeup,en,2,Lakme Forever Matte Liquid Lip 16hr,Lakmé,Indian,start
+MK05,Perplexity,makeup,en,3,SUGAR Smudge Me Not Liquid Lipstick,SUGAR Cosmetics,Indian,start
+MK05,Perplexity,makeup,en,4,Metabu Intense Satin Matte Lipstick,Metabu,Unknown,start
+MK06,Perplexity,makeup,en,1,SUGAR Smudge Me Not Liquid Lipstick 12 Don't Miss A Mauve,SUGAR Cosmetics,Indian,start
+MK06,Perplexity,makeup,en,2,Metabu Intense Satin Matte Lipstick Raw Nude,Metabu,Unknown,start
+MK06,Perplexity,makeup,en,3,Metabu Stay & Play Lip Crayon Nude Mauve,Metabu,Unknown,start
+MK06,Perplexity,makeup,en,4,House of Makeup Ginger Snap,House of Makeup,Indian,start
+MK06,Perplexity,makeup,en,5,House of Makeup Glazed Nut,House of Makeup,Indian,start
+MK07,Perplexity,makeup,en,1,Zoom In Crease Free Creamy Concealer with Spot On Corrector,Zoom In,Unknown,start
+MK07,Perplexity,makeup,en,2,SUGAR Auto Correct Creaseless Concealer,SUGAR Cosmetics,Indian,start
+MK07,Perplexity,makeup,en,3,Swiss Beauty Perfect Liquid Concealer,Swiss Beauty,Indian,start
+MK07,Perplexity,makeup,en,4,L.A. Girl Pro Conceal HD,L.A. Girl,Global,start
+MK07,Perplexity,makeup,en,5,NARS Radiant Creamy Concealer,NARS,Global,start
+MK07,Perplexity,makeup,en,6,Fenty Beauty We're Even Hydrating Concealer,Fenty Beauty,Global,start
+MK08,Perplexity,makeup,en,1,NYX Professional Makeup Studio Perfect Primer Clear,NYX,Global,start
+MK08,Perplexity,makeup,en,2,e.l.f. Poreless Putty Primer,e.l.f.,Global,start
+MK08,Perplexity,makeup,en,3,Lakme Absolute Blur Perfect Makeup Primer,Lakmé,Indian,start
+MK08,Perplexity,makeup,en,4,Maybelline Master Primer,Maybelline,Global,start
+MK09,Perplexity,makeup,en,1,Urban Decay All Nighter Ultra Matte Setting Spray,Urban Decay,Global,start
+MK09,Perplexity,makeup,en,2,ONE/SIZE On 'Til Dawn Mattifying Waterproof Setting Spray,ONE/SIZE,Global,start
+MK09,Perplexity,makeup,en,3,NYX Professional Makeup Matte Finish Setting Spray,NYX,Global,start
+MK09,Perplexity,makeup,en,4,"SUGAR All Day, Every Day Setting Spray",SUGAR Cosmetics,Indian,start
+MK09,Perplexity,makeup,en,5,Perenne Prep & Set Matte Makeup Setting Spray,Perenne,Unknown,start
+MK10,Perplexity,makeup,en,1,MARS BB Cream Lightweight Foundation,MARS,Indian,start
+MK10,Perplexity,makeup,en,2,Maybelline Fit Me Matte + Poreless Foundation,Maybelline,Global,start
+MK10,Perplexity,makeup,en,3,Lakme 9to5 Hya Matte Foundation,Lakmé,Indian,start
+MK11,Perplexity,makeup,hinglish,1,Lakme 9to5 Hya Beach Edit Cushion Foundation,Lakmé,Indian,start
+MK11,Perplexity,makeup,hinglish,2,Maybelline Super Stay 30H Foundation,Maybelline,Global,start
+MK11,Perplexity,makeup,hinglish,3,L'Oreal Paris Infallible 24H Fresh Wear Foundation,L'Oréal Paris,Global,start
+MK11,Perplexity,makeup,hinglish,4,Smashbox Always On Skin-Balancing Foundation,Smashbox,Global,start
+MK11,Perplexity,makeup,hinglish,5,Dior Forever Skin Wear Foundation,Dior,Global,start
+MK11,Perplexity,makeup,hinglish,6,MARS BB Cream Lightweight Foundation,MARS,Indian,start
+MK12,Perplexity,makeup,hinglish,1,Maybelline New York Color Sensational Creamy Matte Lipstick,Maybelline,Global,start
+MK12,Perplexity,makeup,hinglish,2,Lakme Absolute Matte Melt Lipstick,Lakmé,Indian,start
+MK12,Perplexity,makeup,hinglish,3,Lakme 9to5 Primer + Matte Lipstick,Lakmé,Indian,start
+MK12,Perplexity,makeup,hinglish,4,SUGAR Smudge Me Not Liquid Lipstick,SUGAR Cosmetics,Indian,start
+MK12,Perplexity,makeup,hinglish,5,Colorbar Elite Matte Lipstick,Colorbar,Indian,start
+MK12,Perplexity,makeup,hinglish,6,Swiss Beauty HD Matte Lipstick,Swiss Beauty,Indian,start
+H01,Perplexity,haircare,en,1,Sebamed Anti Hair Loss Shampoo,Sebamed,Global,start
+H01,Perplexity,haircare,en,2,Mamaearth Rosemary Anti Hair Fall Shampoo,Mamaearth,Indian,start
+H01,Perplexity,haircare,en,3,ThriveCo Rosemary Hair Shampoo,ThriveCo,Indian,start
+H01,Perplexity,haircare,en,4,Brillare Professional Hair Fall Control Shampoo,Brillare,Indian,start
+H02,Perplexity,haircare,en,1,Head & Shoulders Cool Menthol Anti-Dandruff Shampoo,Head & Shoulders,Global,start
+H02,Perplexity,haircare,en,2,Head & Shoulders Deep Cleanse Anti-Dandruff Shampoo,Head & Shoulders,Global,start
+H02,Perplexity,haircare,en,3,The Derma Co Triple Actives Anti-Dandruff Shampoo,The Derma Co,Indian,start
+H02,Perplexity,haircare,en,4,Nizoral Anti-Dandruff Shampoo,Nizoral,Global,start
+H02,Perplexity,haircare,en,5,Ketomac Shampoo,Ketomac,Indian,start
+H02,Perplexity,haircare,en,6,Selsun Blue,Selsun Blue,Global,start
+H02,Perplexity,haircare,en,7,BBLUNT Anti-Dandruff Shampoo,Bblunt,Indian,start
+H03,Perplexity,haircare,en,1,Ashba Hydrating Shampoo,Ashba,Indian,start
+H03,Perplexity,haircare,en,2,Ashba Clarifying Shampoo,Ashba,Indian,start
+H03,Perplexity,haircare,en,3,Butter Co. Define Curls Nourishing Shampoo,Butter Co.,Unknown,start
+H04,Perplexity,haircare,en,1,Soulflower Rosemary Lavender Hair Oil,Soulflower,Indian,start
+H04,Perplexity,haircare,en,2,Mamaearth Onion Hair Oil with Redensyl,Mamaearth,Indian,start
+H04,Perplexity,haircare,en,3,Indulekha Bringha Ayurvedic Hair Growth Oil,Indulekha,Indian,start
+H04,Perplexity,haircare,en,4,Biotique Bio Bhringraj Therapeutic Oil,Biotique,Indian,start
+H04,Perplexity,haircare,en,5,Avimee Herbal Keshpallav Hair Oil,Avimee,Indian,start
+H04,Perplexity,haircare,en,6,St. Botanica Moroccan Argan Hair Oil,St. Botanica,Indian,start
+H05,Perplexity,haircare,en,1,TRESemme Keratin Smooth Conditioner,TRESemmé,Global,start
+H05,Perplexity,haircare,en,2,L'Oreal Paris Hyaluron Moisture Conditioner,L'Oréal Paris,Global,start
+H05,Perplexity,haircare,en,3,Matrix Opti Care Professional Ultra Smoothing Conditioner,Matrix,Global,start
+H05,Perplexity,haircare,en,4,Love Beauty & Planet Argan Oil Conditioner,Love Beauty & Planet,Global,start
+H05,Perplexity,haircare,en,5,Bblunt Intense Moisture Conditioner,Bblunt,Indian,start
+H05,Perplexity,haircare,en,6,Biolage Smoothproof Camellia Conditioner,Biolage,Global,start
+H05,Perplexity,haircare,en,7,L'Oreal Elvive Extraordinary Oil Conditioner,L'Oréal Paris,Global,start
+H06,Perplexity,haircare,en,1,Livon Serum for Rough & Dry Hair,Livon,Indian,start
+H06,Perplexity,haircare,en,2,TRESemme Keratin Smooth Serum,TRESemmé,Global,start
+H06,Perplexity,haircare,en,3,Biolage Smoothproof 6-in-1 Hair Serum,Biolage,Global,start
+H06,Perplexity,haircare,en,4,WishCare Triple Bond Repair Booster Hair Serum,WishCare,Indian,start
+H06,Perplexity,haircare,en,5,Livon Anti-Frizz Serum,Livon,Indian,start
+H07,Perplexity,haircare,en,1,L'Oreal Professionnel Serie Expert Vitamino Color Shampoo,L'Oréal Professionnel,Global,start
+H07,Perplexity,haircare,en,2,Matrix Biolage ColorLast Shampoo,Biolage,Global,start
+H07,Perplexity,haircare,en,3,Schwarzkopf Professional BC Bonacure Color Freeze Shampoo,Schwarzkopf Professional,Global,start
+H07,Perplexity,haircare,en,4,TRESemme Colour Radiance Shampoo,TRESemmé,Global,start
+H08,Perplexity,haircare,en,1,Mamaearth Onion Hair Oil with Redensyl,Mamaearth,Indian,start
+H08,Perplexity,haircare,en,2,Kapiva Onion Brahmi Hair Oil,Kapiva,Indian,start
+H08,Perplexity,haircare,en,3,WOW Skin Science Onion Oil,WOW Skin Science,Indian,start
+H08,Perplexity,haircare,en,4,Parachute Advansed Onion Hair Oil,Parachute,Indian,start
+H08,Perplexity,haircare,en,5,Soulflower Herbal Onion Hair Oil,Soulflower,Indian,start
+H08,Perplexity,haircare,en,6,Just One Scalp Oil,Just One,Unknown,start
+H09,Perplexity,haircare,en,1,Matrix Instacure Damage Repair Mask,Matrix,Global,start
+H09,Perplexity,haircare,en,2,Mamaearth Onion Hair Mask,Mamaearth,Indian,start
+H09,Perplexity,haircare,en,3,Minimalist Procapil Hair Mask,Minimalist,Indian,start
+H09,Perplexity,haircare,en,4,DHI Hair Mask,DHI,Unknown,start
+H09,Perplexity,haircare,en,5,L'Oreal Paris Total Repair 5 Mask,L'Oréal Paris,Global,start
+H10,Perplexity,haircare,hinglish,1,Sebamed Anti Hair Loss Shampoo,Sebamed,Global,start
+H10,Perplexity,haircare,hinglish,2,Mamaearth Rosemary Anti Hair Fall Shampoo,Mamaearth,Indian,start
+H10,Perplexity,haircare,hinglish,3,ThriveCo Rosemary Hair Shampoo,ThriveCo,Indian,start
+H10,Perplexity,haircare,hinglish,4,Brillare Professional Hair Fall Control Shampoo,Brillare,Indian,start
+H10,Perplexity,haircare,hinglish,5,Ketomac Shampoo,Ketomac,Indian,start
+H11,Perplexity,haircare,hinglish,1,Nizoral Anti-Dandruff Shampoo,Nizoral,Global,start
+H11,Perplexity,haircare,hinglish,2,Ketomac Shampoo,Ketomac,Indian,start
+H11,Perplexity,haircare,hinglish,3,Head & Shoulders Anti-Dandruff Shampoo,Head & Shoulders,Global,start
+H11,Perplexity,haircare,hinglish,4,Selsun Blue,Selsun Blue,Global,start
+H11,Perplexity,haircare,hinglish,5,Bare Anatomy Anti-Dandruff Shampoo,Bare Anatomy,Indian,start
+H11,Perplexity,haircare,hinglish,6,Pilgrim Anti Dandruff Shampoo,Pilgrim,Indian,start
+H12,Perplexity,haircare,hinglish,1,L'Oreal Professionnel Metal DX Shampoo,L'Oréal Professionnel,Global,start
+H12,Perplexity,haircare,hinglish,2,Ashba Clarifying Shampoo,Ashba,Indian,start
+H12,Perplexity,haircare,hinglish,3,Mamaearth Onion Shampoo,Mamaearth,Indian,start
+G01,Perplexity,general,en,1,Minimalist,Minimalist,Indian,start
+G01,Perplexity,general,en,2,The Derma Co,The Derma Co,Indian,start
+G01,Perplexity,general,en,3,Dr. Sheth's,Dr. Sheth's,Indian,start
+G01,Perplexity,general,en,4,Dot & Key,Dot & Key,Indian,start
+G01,Perplexity,general,en,5,Plum,Plum,Indian,start
+G01,Perplexity,general,en,6,Re'equil,Re'equil,Indian,start
+G01,Perplexity,general,en,7,Fixderma,Fixderma,Indian,start
+G01,Perplexity,general,en,8,Mamaearth,Mamaearth,Indian,start
+G01,Perplexity,general,en,9,Foxtale,Foxtale,Indian,start
+G01,Perplexity,general,en,10,Aqualogica,Aqualogica,Indian,start
+G01,Perplexity,general,en,11,Forest Essentials,Forest Essentials,Indian,start
+G01,Perplexity,general,en,12,Kama Ayurveda,Kama Ayurveda,Indian,start
+G02,Perplexity,general,en,1,Minimalist,Minimalist,Indian,start
+G02,Perplexity,general,en,2,The Derma Co,The Derma Co,Indian,start
+G02,Perplexity,general,en,3,Plum,Plum,Indian,start
+G02,Perplexity,general,en,4,Dot & Key,Dot & Key,Indian,start
+G02,Perplexity,general,en,5,Mamaearth,Mamaearth,Indian,start
+G02,Perplexity,general,en,6,mCaffeine,mCaffeine,Indian,start
+G02,Perplexity,general,en,7,Cetaphil,Cetaphil,Global,start
+G03,Perplexity,general,en,1,Minimalist Salicylic Acid + LHA 2% Cleanser,Minimalist,Indian,start
+G03,Perplexity,general,en,2,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+G03,Perplexity,general,en,3,Deconstruct Gel Sunscreen for Oily Skin,Deconstruct,Indian,start
+G03,Perplexity,general,en,4,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+G04,Perplexity,general,en,1,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+G04,Perplexity,general,en,2,Minimalist 2% Hyaluronic Acid Serum,Minimalist,Indian,start
+G04,Perplexity,general,en,3,CeraVe Moisturising Cream,CeraVe,Global,start
+G04,Perplexity,general,en,4,Cetaphil Moisturising Cream,Cetaphil,Global,start
+G04,Perplexity,general,en,5,Aqualogica Radiance+ Dewy Sunscreen SPF 50,Aqualogica,Indian,start
+G05,Perplexity,general,en,1,Cetaphil Oily Skin Cleanser,Cetaphil,Global,start
+G05,Perplexity,general,en,2,Minimalist Salicylic Acid 2% Face Wash,Minimalist,Indian,start
+G05,Perplexity,general,en,3,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+G05,Perplexity,general,en,4,Dot & Key Watermelon Cooling Sunscreen SPF 50+,Dot & Key,Indian,start
+G05,Perplexity,general,en,5,Beardo De-Tan Face Wash,Beardo,Indian,start
+G05,Perplexity,general,en,6,Beardo Body Acne Clear Bodywash,Beardo,Indian,start
+G05,Perplexity,general,en,7,LabTheory skincare,LabTheory,Indian,start
+G06,Perplexity,general,en,1,Mamaearth,Mamaearth,Indian,start
+G06,Perplexity,general,en,2,Plum,Plum,Indian,start
+G06,Perplexity,general,en,3,Dot & Key,Dot & Key,Indian,start
+G06,Perplexity,general,en,4,Aqualogica,Aqualogica,Indian,start
+G06,Perplexity,general,en,5,Pilgrim,Pilgrim,Indian,start
+G06,Perplexity,general,en,6,Forest Essentials,Forest Essentials,Indian,start
+G06,Perplexity,general,en,7,Kama Ayurveda,Kama Ayurveda,Indian,start
+G06,Perplexity,general,en,8,Juicy Chemistry,Juicy Chemistry,Indian,start
+G07,Perplexity,general,en,1,Cetaphil,Cetaphil,Global,start
+G07,Perplexity,general,en,2,Minimalist,Minimalist,Indian,start
+G07,Perplexity,general,en,3,Fixderma,Fixderma,Indian,start
+G07,Perplexity,general,en,4,The Derma Co,The Derma Co,Indian,start
+G07,Perplexity,general,en,5,Sebamed,Sebamed,Global,start
+G07,Perplexity,general,en,6,Re'equil,Re'equil,Indian,start
+G07,Perplexity,general,en,7,Dr. Sheth's,Dr. Sheth's,Indian,start
+G07,Perplexity,general,en,8,CosIQ,CosIQ,Indian,start
+G07,Perplexity,general,en,9,CeraVe,CeraVe,Global,start
+G07,Perplexity,general,en,10,La Roche-Posay,La Roche-Posay,Global,start
+G08,Perplexity,general,en,1,COSRX Snail Mucin Essence,COSRX,Korean,start
+G08,Perplexity,general,en,2,Beauty of Joseon Sunscreen,Beauty of Joseon,Korean,start
+G08,Perplexity,general,en,3,Anua,Anua,Korean,start
+G08,Perplexity,general,en,4,Innisfree,Innisfree,Korean,start
+G08,Perplexity,general,en,5,Laneige,Laneige,Korean,start
+G08,Perplexity,general,en,6,The Face Shop,The Face Shop,Korean,start
+G08,Perplexity,general,en,7,Round Lab,Round Lab,Korean,start
+G08,Perplexity,general,en,8,Skin1004 Centella Ampoule,Skin1004,Korean,start
+G08,Perplexity,general,en,9,Medicube,Medicube,Korean,start
+G08,Perplexity,general,en,10,Some By Mi,Some By Mi,Korean,start
+G08,Perplexity,general,en,11,"Dear, Klairs Freshly Juiced Vitamin C Drop",Klairs,Korean,start
+G08,Perplexity,general,en,12,Dr. Jart+,Dr. Jart+,Korean,start
+G09,Perplexity,general,en,1,The Derma Co 10% Niacinamide Face Serum,The Derma Co,Indian,start
+G09,Perplexity,general,en,2,Minimalist 10% Niacinamide Face Serum,Minimalist,Indian,start
+G09,Perplexity,general,en,3,"Dot & Key 10% Vitamin C+E, 5% Niacinamide Face Serum",Dot & Key,Indian,start
+G09,Perplexity,general,en,4,Minimalist 2% Alpha Arbutin Serum,Minimalist,Indian,start
+G09,Perplexity,general,en,5,Plum 3% Vitamin C Moisturizer,Plum,Indian,start
+G09,Perplexity,general,en,6,Aqualogica Illuminate+ Hydra Gel Moisturizer,Aqualogica,Indian,start
+G10,Perplexity,general,en,1,Dot & Key Face Wash,Dot & Key,Indian,start
+G10,Perplexity,general,en,2,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+G10,Perplexity,general,en,3,Dot & Key Sunscreen,Dot & Key,Indian,start
+G10,Perplexity,general,en,4,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+G10,Perplexity,general,en,5,Deconstruct Gel Sunscreen for Oily Skin,Deconstruct,Indian,start
+G10,Perplexity,general,en,6,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+G11,Perplexity,general,en,1,Vaseline Intensive Care Deep Restore Body Lotion,Vaseline,Global,start
+G11,Perplexity,general,en,2,Himalaya Intensive Moisturising Lotion,Himalaya,Indian,start
+G11,Perplexity,general,en,3,Dot & Key Barrier Repair Body Lotion,Dot & Key,Indian,start
+G11,Perplexity,general,en,4,WOW Skin Science Shea & Oat Milk Body Lotion,WOW Skin Science,Indian,start
+G11,Perplexity,general,en,5,Nivea Nourishing Body Milk,Nivea,Global,start
+G11,Perplexity,general,en,6,Cetaphil Moisturising Lotion,Cetaphil,Global,start
+G11,Perplexity,general,en,7,Vaseline Derma Care Advanced Repair Body Lotion,Vaseline,Global,start
+G12,Perplexity,general,hinglish,1,Vaseline Lip Therapy,Vaseline,Global,start
+G12,Perplexity,general,hinglish,2,Eucerin Aquaphor Lip Repair,Eucerin,Global,start
+G12,Perplexity,general,hinglish,3,Dot & Key Barrier Repair Hydrating Balm SPF 50,Dot & Key,Indian,start
+G12,Perplexity,general,hinglish,4,WishCare Tinted Ceramide Lip Balm SPF 50 PA+++,WishCare,Indian,start
+G12,Perplexity,general,hinglish,5,Himalaya Lip Balm,Himalaya,Indian,start
+G12,Perplexity,general,hinglish,6,Bioderma Atoderm Levres Moisturizing Stick,Bioderma,Global,start
+G12,Perplexity,general,hinglish,7,Avene Cicalfate+ Restorative Lip Balm,Avène,Global,start
+G13,Perplexity,general,hinglish,1,Himalaya Purifying Neem Face Wash,Himalaya,Indian,start
+G13,Perplexity,general,hinglish,2,Pond's Super Light Gel Moisturizer,Pond's,Global,start
+G13,Perplexity,general,hinglish,3,Deconstruct Gel Sunscreen for Oily Skin,Deconstruct,Indian,start
+G13,Perplexity,general,hinglish,4,Cetaphil Gentle Skin Cleanser,Cetaphil,Global,start
+G13,Perplexity,general,hinglish,5,Cetaphil Moisturising Cream,Cetaphil,Global,start
+G13,Perplexity,general,hinglish,6,Aqualogica Radiance+ Dewy Sunscreen SPF 50,Aqualogica,Indian,start
+G14,Perplexity,general,hinglish,1,Minimalist,Minimalist,Indian,start
+G14,Perplexity,general,hinglish,2,The Derma Co,The Derma Co,Indian,start
+G14,Perplexity,general,hinglish,3,Dr. Sheth's,Dr. Sheth's,Indian,start
+G14,Perplexity,general,hinglish,4,Dot & Key,Dot & Key,Indian,start
+G14,Perplexity,general,hinglish,5,Plum,Plum,Indian,start
+G14,Perplexity,general,hinglish,6,Mamaearth,Mamaearth,Indian,start
+G14,Perplexity,general,hinglish,7,Forest Essentials,Forest Essentials,Indian,start
+G14,Perplexity,general,hinglish,8,Kama Ayurveda,Kama Ayurveda,Indian,start
+G14,Perplexity,general,hinglish,9,Cetaphil,Cetaphil,Global,start
+G14,Perplexity,general,hinglish,10,Fixderma,Fixderma,Indian,start
+G15,Perplexity,general,en,1,Grace Yes Winter Body Care Set,Grace Yes,Unknown,start
+G15,Perplexity,general,en,2,Minimalist gift combo,Minimalist,Indian,start
+G15,Perplexity,general,en,3,The Derma Co skincare combo,The Derma Co,Indian,start
+G15,Perplexity,general,en,4,Plum skincare gift set,Plum,Indian,start
+G15,Perplexity,general,en,5,Dot & Key gift set,Dot & Key,Indian,start

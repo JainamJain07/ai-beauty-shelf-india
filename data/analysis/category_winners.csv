@@ -1,0 +1,41 @@
+category,rank,brand,origin,mention_%,first_pick_%
+acne,1,Minimalist,Indian,70.0,42.5
+acne,2,Benzac,Global,30.0,12.5
+acne,3,The Derma Co,Indian,27.5,0.0
+acne,4,Deconstruct,Indian,17.5,0.0
+acne,5,COSRX,Korean,15.0,7.5
+face_wash,1,Minimalist,Indian,39.6,29.2
+face_wash,2,Cetaphil,Global,33.3,16.7
+face_wash,3,Himalaya,Indian,33.3,14.6
+face_wash,4,Garnier,Global,29.2,10.4
+face_wash,5,Simple,Global,22.9,8.3
+general,1,Minimalist,Indian,63.3,38.3
+general,2,Cetaphil,Global,45.0,18.3
+general,3,Plum,Indian,31.7,5.0
+general,4,Dot & Key,Indian,26.7,1.7
+general,5,Re'equil,Indian,26.7,0.0
+haircare,1,Mamaearth,Indian,29.2,12.5
+haircare,2,L'Oréal Paris,Global,25.0,8.3
+haircare,3,Dove,Global,22.9,6.2
+haircare,4,L'Oréal Professionnel,Global,18.8,12.5
+haircare,5,Head & Shoulders,Global,16.7,4.2
+makeup,1,Maybelline,Global,77.1,43.8
+makeup,2,Lakmé,Indian,56.2,12.5
+makeup,3,L'Oréal Paris,Global,22.9,2.1
+makeup,4,SUGAR Cosmetics,Indian,20.8,8.3
+makeup,5,Kay Beauty,Indian,16.7,2.1
+moisturizer,1,Minimalist,Indian,45.8,14.6
+moisturizer,2,Cetaphil,Global,33.3,18.8
+moisturizer,3,CeraVe,Global,31.2,8.3
+moisturizer,4,Dr. Sheth's,Indian,25.0,4.2
+moisturizer,5,Pond's,Global,22.9,4.2
+serum,1,Minimalist,Indian,91.7,60.4
+serum,2,The Derma Co,Indian,50.0,10.4
+serum,3,Plum,Indian,29.2,2.1
+serum,4,The Ordinary,Global,27.1,2.1
+serum,5,Deconstruct,Indian,22.9,4.2
+sunscreen,1,Re'equil,Indian,36.7,8.3
+sunscreen,2,Lakmé,Indian,30.0,11.7
+sunscreen,3,Minimalist,Indian,28.3,21.7
+sunscreen,4,Dot & Key,Indian,28.3,8.3
+sunscreen,5,Deconstruct,Indian,21.7,11.7

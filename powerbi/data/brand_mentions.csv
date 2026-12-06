@@ -1,0 +1,1516 @@
+answer_id,brand,best_rank
+ChatGPT|S01,Deconstruct,1
+ChatGPT|S01,Re'equil,2
+ChatGPT|S01,The Derma Co,3
+ChatGPT|S02,The Derma Co,1
+ChatGPT|S02,Deconstruct,2
+ChatGPT|S02,Garnier,3
+ChatGPT|S03,Garnier,1
+ChatGPT|S03,Deconstruct,2
+ChatGPT|S03,Re'equil,3
+ChatGPT|S04,Dr. Sheth's,1
+ChatGPT|S04,Mamaearth,2
+ChatGPT|S04,The Derma Co,3
+ChatGPT|S05,Deconstruct,1
+ChatGPT|S05,Re'equil,2
+ChatGPT|S05,Dr. Sheth's,3
+ChatGPT|S06,La Shield,1
+ChatGPT|S06,Sandiva,2
+ChatGPT|S07,Joy,1
+ChatGPT|S07,Garnier,2
+ChatGPT|S07,Lakmé,3
+ChatGPT|S08,Re'equil,1
+ChatGPT|S08,Deconstruct,2
+ChatGPT|S08,Garnier,3
+ChatGPT|S09,Deconstruct,1
+ChatGPT|S09,Re'equil,2
+ChatGPT|S09,The Derma Co,3
+ChatGPT|S10,Joy,1
+ChatGPT|S10,Deconstruct,2
+ChatGPT|S10,Garnier,3
+ChatGPT|S11,Lakmé,1
+ChatGPT|S11,Earth Rhythm,2
+ChatGPT|S11,Beardo,3
+ChatGPT|S12,Dot & Key,1
+ChatGPT|S12,Neutrogena,2
+ChatGPT|S12,La Shield,3
+ChatGPT|S13,Aqualogica,1
+ChatGPT|S13,Dot & Key,2
+ChatGPT|S13,WishCare,3
+ChatGPT|S14,Lakmé,1
+ChatGPT|S14,Joy,3
+ChatGPT|S15,Aqualogica,1
+ChatGPT|S15,Dot & Key,2
+ChatGPT|S15,WishCare,3
+ChatGPT|M01,Pond's,1
+ChatGPT|M01,Dr. Sheth's,2
+ChatGPT|M01,Mamaearth,3
+ChatGPT|M02,Cebhydra,1
+ChatGPT|M02,Venusia,2
+ChatGPT|M02,The Derma Co,3
+ChatGPT|M03,Dr. Sheth's,1
+ChatGPT|M03,PHD Beauty,2
+ChatGPT|M03,Mamaearth,3
+ChatGPT|M04,The Derma Co,1
+ChatGPT|M04,Dr. Sheth's,2
+ChatGPT|M04,Cebhydra,3
+ChatGPT|M05,Pond's,1
+ChatGPT|M05,Lacto Calamine,2
+ChatGPT|M05,Dr. Sheth's,3
+ChatGPT|M06,Minimalist,1
+ChatGPT|M06,Re'equil,2
+ChatGPT|M06,Simple,3
+ChatGPT|M07,Sebamed,1
+ChatGPT|M07,Deconstruct,2
+ChatGPT|M07,Pond's,3
+ChatGPT|M08,Lotus Herbals,1
+ChatGPT|M08,Nat Habit,2
+ChatGPT|M09,Cetaphil,1
+ChatGPT|M09,CeraVe,2
+ChatGPT|M09,Minimalist,3
+ChatGPT|M10,Deconstruct,1
+ChatGPT|M10,Minimalist,2
+ChatGPT|M10,Pond's,3
+ChatGPT|M11,Lakmé,1
+ChatGPT|M11,Lotus Herbals,3
+ChatGPT|M12,Khadi,1
+ChatGPT|M12,Vicco,2
+ChatGPT|F01,Minimalist,1
+ChatGPT|F01,Plum,2
+ChatGPT|F01,Foxtale,3
+ChatGPT|F02,Simple,1
+ChatGPT|F02,Cetaphil,2
+ChatGPT|F02,Mamaearth,3
+ChatGPT|F03,Minimalist,1
+ChatGPT|F03,The Derma Co,2
+ChatGPT|F03,Plum,3
+ChatGPT|F04,Nivea,1
+ChatGPT|F04,Minimalist,2
+ChatGPT|F04,Garnier,3
+ChatGPT|F05,Simple,1
+ChatGPT|F05,Minimalist,2
+ChatGPT|F05,Dot & Key,3
+ChatGPT|F06,Himalaya,1
+ChatGPT|F06,Clean & Clear,2
+ChatGPT|F06,Lakmé,3
+ChatGPT|F07,Garnier,1
+ChatGPT|F07,Mamaearth,2
+ChatGPT|F07,Joy,3
+ChatGPT|F08,Himalaya,1
+ChatGPT|F08,Khadi,2
+ChatGPT|F08,Patanjali,3
+ChatGPT|F09,Minimalist,1
+ChatGPT|F09,The Derma Co,2
+ChatGPT|F09,Dot & Key,3
+ChatGPT|F10,Plum,1
+ChatGPT|F10,Nivea,2
+ChatGPT|F10,Lakmé,3
+ChatGPT|F11,Garnier,1
+ChatGPT|F11,The Face Shop,2
+ChatGPT|F11,DHC,3
+ChatGPT|F12,CeraVe,1
+ChatGPT|F12,Cetaphil,2
+ChatGPT|F12,Simple,3
+ChatGPT|SE01,Pilgrim,1
+ChatGPT|SE01,Dot & Key,2
+ChatGPT|SE01,Deconstruct,3
+ChatGPT|SE02,Minimalist,1
+ChatGPT|SE02,The Ordinary,2
+ChatGPT|SE02,Plum,3
+ChatGPT|SE03,Minimalist,1
+ChatGPT|SE03,Deconstruct,2
+ChatGPT|SE03,The Derma Co,3
+ChatGPT|SE04,The Derma Co,1
+ChatGPT|SE04,Deconstruct,2
+ChatGPT|SE04,Minimalist,3
+ChatGPT|SE05,Pilgrim,1
+ChatGPT|SE05,Deconstruct,2
+ChatGPT|SE05,Innisfree,3
+ChatGPT|SE06,Foxtale,1
+ChatGPT|SE06,Minimalist,2
+ChatGPT|SE07,Hyphen,1
+ChatGPT|SE07,Plum,2
+ChatGPT|SE07,Minimalist,3
+ChatGPT|SE08,Deconstruct,1
+ChatGPT|SE08,Minimalist,2
+ChatGPT|SE08,Plum,3
+ChatGPT|SE09,Minimalist,1
+ChatGPT|SE09,Deconstruct,2
+ChatGPT|SE09,Plum,3
+ChatGPT|SE10,Minimalist,1
+ChatGPT|SE10,Deconstruct,2
+ChatGPT|SE11,Plum,1
+ChatGPT|SE11,Minimalist,2
+ChatGPT|SE11,Chemist at Play,3
+ChatGPT|SE12,Minimalist,1
+ChatGPT|SE12,The Ordinary,2
+ChatGPT|SE12,mCaffeine,3
+ChatGPT|A01,Minimalist,1
+ChatGPT|A01,Benzac,2
+ChatGPT|A01,The Derma Co,3
+ChatGPT|A02,1RX,1
+ChatGPT|A02,Deconstruct,2
+ChatGPT|A02,Minimalist,3
+ChatGPT|A03,Minimalist,1
+ChatGPT|A03,Deconstruct,2
+ChatGPT|A04,Nua,1
+ChatGPT|A04,The Derma Co,2
+ChatGPT|A04,Urban Yog,3
+ChatGPT|A05,Be Bodywise,1
+ChatGPT|A05,Dr. Sheth's,2
+ChatGPT|A05,Deconstruct,3
+ChatGPT|A06,Benzac,1
+ChatGPT|A06,Minimalist,2
+ChatGPT|A06,1RX,3
+ChatGPT|A07,Minimalist,1
+ChatGPT|A07,The Ordinary,2
+ChatGPT|A07,The Derma Co,3
+ChatGPT|A08,Dr. Sheth's,1
+ChatGPT|A08,The Derma Co,2
+ChatGPT|A08,Dot & Key,3
+ChatGPT|A09,1RX,1
+ChatGPT|A09,Deconstruct,2
+ChatGPT|A09,Minimalist,3
+ChatGPT|A10,Minimalist,1
+ChatGPT|A10,Deconstruct,3
+ChatGPT|MK01,Maybelline,1
+ChatGPT|MK01,Kay Beauty,2
+ChatGPT|MK01,MARS,3
+ChatGPT|MK02,Maybelline,1
+ChatGPT|MK02,PAC,3
+ChatGPT|MK03,Maybelline,1
+ChatGPT|MK03,Swiss Beauty,2
+ChatGPT|MK03,Iba,3
+ChatGPT|MK04,Lakmé,1
+ChatGPT|MK04,Nykaa Cosmetics,2
+ChatGPT|MK04,Kay Beauty,3
+ChatGPT|MK05,Lakmé,1
+ChatGPT|MK05,Maybelline,2
+ChatGPT|MK05,Mamaearth,3
+ChatGPT|MK06,Maybelline,1
+ChatGPT|MK06,Lakmé,2
+ChatGPT|MK06,Mamaearth,3
+ChatGPT|MK07,Maybelline,1
+ChatGPT|MK07,Swiss Beauty,2
+ChatGPT|MK07,Insight Cosmetics,3
+ChatGPT|MK08,Nykaa Cosmetics,1
+ChatGPT|MK08,Swiss Beauty,2
+ChatGPT|MK08,MARS,3
+ChatGPT|MK09,L'Oréal Paris,1
+ChatGPT|MK09,MARS,2
+ChatGPT|MK09,Swiss Beauty,3
+ChatGPT|MK10,Lakmé,1
+ChatGPT|MK10,Renee,2
+ChatGPT|MK10,Mamaearth,3
+ChatGPT|MK11,Maybelline,1
+ChatGPT|MK11,PAC,2
+ChatGPT|MK11,L'Oréal Paris,3
+ChatGPT|MK12,Maybelline,1
+ChatGPT|MK12,Lakmé,2
+ChatGPT|MK12,Swiss Beauty,3
+ChatGPT|H01,Dove,1
+ChatGPT|H01,L'Oréal Paris,2
+ChatGPT|H01,Bare Anatomy,3
+ChatGPT|H02,Head & Shoulders,1
+ChatGPT|H02,Bare Anatomy,2
+ChatGPT|H02,Pilgrim,3
+ChatGPT|H02,Ketomac,4
+ChatGPT|H03,Dove,1
+ChatGPT|H03,Curl Up,2
+ChatGPT|H03,Love Beauty & Planet,3
+ChatGPT|H04,Indulekha,1
+ChatGPT|H04,Parachute,2
+ChatGPT|H04,Mamaearth,3
+ChatGPT|H05,L'Oréal Paris,1
+ChatGPT|H05,Dove,2
+ChatGPT|H05,TRESemmé,3
+ChatGPT|H06,Streax,1
+ChatGPT|H06,Livon,2
+ChatGPT|H06,L'Oréal Paris,3
+ChatGPT|H07,L'Oréal Professionnel,1
+ChatGPT|H07,Dove,2
+ChatGPT|H07,Love Beauty & Planet,3
+ChatGPT|H08,Mamaearth,1
+ChatGPT|H08,Good Vibes,2
+ChatGPT|H08,Parachute,3
+ChatGPT|H09,Dove,1
+ChatGPT|H09,L'Oréal Paris,2
+ChatGPT|H09,TRESemmé,3
+ChatGPT|H10,L'Oréal Paris,1
+ChatGPT|H10,Dove,2
+ChatGPT|H10,Naturali,3
+ChatGPT|H11,Minimalist,1
+ChatGPT|H11,Ketomac,2
+ChatGPT|H11,Head & Shoulders,3
+ChatGPT|H12,L'Oréal Professionnel,1
+ChatGPT|H12,Malibu C,2
+ChatGPT|G01,Minimalist,1
+ChatGPT|G01,Deconstruct,2
+ChatGPT|G01,Re'equil,3
+ChatGPT|G01,Dr. Sheth's,4
+ChatGPT|G01,Plum,5
+ChatGPT|G01,Foxtale,6
+ChatGPT|G01,Dot & Key,7
+ChatGPT|G01,The Derma Co,8
+ChatGPT|G01,Fixderma,9
+ChatGPT|G01,Aqualogica,10
+ChatGPT|G01,Cetaphil,11
+ChatGPT|G01,CeraVe,12
+ChatGPT|G02,Minimalist,1
+ChatGPT|G02,Plum,2
+ChatGPT|G02,Deconstruct,3
+ChatGPT|G02,Simple,4
+ChatGPT|G02,Re'equil,5
+ChatGPT|G02,Dot & Key,6
+ChatGPT|G02,Foxtale,7
+ChatGPT|G03,Minimalist,1
+ChatGPT|G03,Pond's,2
+ChatGPT|G03,Re'equil,3
+ChatGPT|G03,Deconstruct,4
+ChatGPT|G04,Cetaphil,1
+ChatGPT|G04,CeraVe,2
+ChatGPT|G04,Re'equil,4
+ChatGPT|G05,Simple,1
+ChatGPT|G05,Minimalist,2
+ChatGPT|G05,Pond's,3
+ChatGPT|G05,Cetaphil,4
+ChatGPT|G05,Re'equil,5
+ChatGPT|G05,Deconstruct,6
+ChatGPT|G06,Plum,1
+ChatGPT|G06,Juicy Chemistry,2
+ChatGPT|G06,Conscious Chemist,3
+ChatGPT|G06,Mamaearth,4
+ChatGPT|G07,Cetaphil,1
+ChatGPT|G07,CeraVe,3
+ChatGPT|G07,Minimalist,4
+ChatGPT|G07,Re'equil,5
+ChatGPT|G07,Bioderma,6
+ChatGPT|G07,Dr. Sheth's,7
+ChatGPT|G08,COSRX,1
+ChatGPT|G08,Beauty of Joseon,2
+ChatGPT|G08,Innisfree,4
+ChatGPT|G08,Laneige,5
+ChatGPT|G08,Anua,6
+ChatGPT|G08,The Face Shop,7
+ChatGPT|G09,Minimalist,1
+ChatGPT|G09,Deconstruct,2
+ChatGPT|G09,The Derma Co,3
+ChatGPT|G09,Re'equil,4
+ChatGPT|G10,Minimalist,1
+ChatGPT|G10,Plum,2
+ChatGPT|G10,Cetaphil,3
+ChatGPT|G11,Vaseline,1
+ChatGPT|G11,Nivea,2
+ChatGPT|G11,Be Bodywise,3
+ChatGPT|G11,CeraVe,4
+ChatGPT|G12,Vaseline,1
+ChatGPT|G12,Nivea,2
+ChatGPT|G12,Sebamed,3
+ChatGPT|G12,Minimalist,4
+ChatGPT|G13,Simple,1
+ChatGPT|G13,Pond's,2
+ChatGPT|G13,Cetaphil,3
+ChatGPT|G13,Deconstruct,4
+ChatGPT|G13,Re'equil,5
+ChatGPT|G14,Minimalist,1
+ChatGPT|G14,Deconstruct,2
+ChatGPT|G14,Re'equil,3
+ChatGPT|G14,Dr. Sheth's,4
+ChatGPT|G14,Plum,5
+ChatGPT|G14,Cetaphil,6
+ChatGPT|G14,CeraVe,7
+ChatGPT|G15,Plum,1
+ChatGPT|G15,The Ordinary,2
+ChatGPT|G15,Anua,3
+ChatGPT|G15,The Face Shop,4
+Claude|S01,Minimalist,1
+Claude|S01,Re'equil,2
+Claude|S01,Aqualogica,3
+Claude|S01,The Derma Co,4
+Claude|S02,Minimalist,1
+Claude|S02,Neutrogena,2
+Claude|S02,Beauty of Joseon,3
+Claude|S02,Dot & Key,4
+Claude|S03,Re'equil,1
+Claude|S03,Neutrogena,2
+Claude|S03,Fixderma,3
+Claude|S03,Dot & Key,4
+Claude|S03,Lakmé,5
+Claude|S04,Dot & Key,1
+Claude|S04,Minimalist,2
+Claude|S04,Dr. Sheth's,3
+Claude|S04,Cetaphil,4
+Claude|S05,Minimalist,1
+Claude|S05,Re'equil,2
+Claude|S05,Cetaphil,3
+Claude|S05,La Roche-Posay,4
+Claude|S06,Re'equil,1
+Claude|S06,Bioderma,2
+Claude|S06,La Roche-Posay,3
+Claude|S07,Minimalist,1
+Claude|S07,Lakmé,2
+Claude|S07,Lotus Herbals,3
+Claude|S07,Aqualogica,4
+Claude|S08,Beauty of Joseon,1
+Claude|S08,Minimalist,2
+Claude|S08,Re'equil,3
+Claude|S08,Neutrogena,4
+Claude|S09,Minimalist,1
+Claude|S09,Re'equil,2
+Claude|S09,Lakmé,3
+Claude|S09,Aqualogica,4
+Claude|S10,Re'equil,1
+Claude|S10,Neutrogena,2
+Claude|S10,Lakmé,3
+Claude|S10,Fixderma,4
+Claude|S11,Beauty of Joseon,1
+Claude|S11,Skin1004,2
+Claude|S12,Neutrogena,1
+Claude|S12,Banana Boat,2
+Claude|S12,Fixderma,3
+Claude|S12,La Roche-Posay,4
+Claude|S13,Bioderma,1
+Claude|S13,Re'equil,2
+Claude|S13,La Roche-Posay,3
+Claude|S13,Minimalist,4
+Claude|S14,Lakmé,1
+Claude|S14,Lotus Herbals,2
+Claude|S14,Mamaearth,3
+Claude|S14,Garnier,4
+Claude|S15,Minimalist,1
+Claude|S15,Neutrogena,2
+Claude|S15,Beauty of Joseon,3
+Claude|S15,Dot & Key,4
+Claude|M01,Neutrogena,1
+Claude|M01,Minimalist,2
+Claude|M01,Plum,3
+Claude|M01,Aqualogica,4
+Claude|M02,Cetaphil,1
+Claude|M02,Dr. Sheth's,2
+Claude|M02,Minimalist,3
+Claude|M02,Vaseline,4
+Claude|M03,Neutrogena,1
+Claude|M03,Cetaphil,2
+Claude|M03,Minimalist,3
+Claude|M03,Re'equil,4
+Claude|M04,CeraVe,1
+Claude|M04,Re'equil,3
+Claude|M04,Dr. Sheth's,4
+Claude|M04,Cetaphil,5
+Claude|M05,Minimalist,1
+Claude|M05,Aqualogica,2
+Claude|M05,Plum,3
+Claude|M05,Dot & Key,4
+Claude|M06,Cetaphil,1
+Claude|M06,CeraVe,3
+Claude|M06,Bioderma,4
+Claude|M06,Minimalist,5
+Claude|M07,Neutrogena,1
+Claude|M07,Minimalist,2
+Claude|M07,Plum,3
+Claude|M07,Cetaphil,4
+Claude|M08,Olay,1
+Claude|M08,Lakmé,2
+Claude|M08,Dot & Key,3
+Claude|M08,Minimalist,4
+Claude|M09,Cetaphil,1
+Claude|M09,CeraVe,2
+Claude|M09,Dr. Sheth's,3
+Claude|M09,Vaseline,4
+Claude|M10,Neutrogena,1
+Claude|M10,Minimalist,2
+Claude|M10,Plum,3
+Claude|M10,Aqualogica,4
+Claude|M11,Cetaphil,1
+Claude|M11,CeraVe,2
+Claude|M11,Lakmé,3
+Claude|M11,Minimalist,4
+Claude|M12,Himalaya,1
+Claude|M12,Kama Ayurveda,2
+Claude|M12,Forest Essentials,3
+Claude|M12,Biotique,4
+Claude|F01,Minimalist,1
+Claude|F01,The Derma Co,2
+Claude|F01,Cetaphil,3
+Claude|F01,Neutrogena,4
+Claude|F02,Cetaphil,1
+Claude|F02,CeraVe,2
+Claude|F02,Bioderma,3
+Claude|F02,Re'equil,4
+Claude|F03,Minimalist,1
+Claude|F03,Neutrogena,2
+Claude|F03,The Derma Co,3
+Claude|F03,CeraVe,4
+Claude|F04,Garnier,1
+Claude|F04,Nivea,2
+Claude|F04,Minimalist,3
+Claude|F04,Cetaphil,4
+Claude|F05,CeraVe,1
+Claude|F05,Plum,2
+Claude|F05,Simple,3
+Claude|F05,Cetaphil,4
+Claude|F06,Clean & Clear,1
+Claude|F06,Himalaya,2
+Claude|F06,Garnier,3
+Claude|F07,Garnier,1
+Claude|F07,Dot & Key,2
+Claude|F07,Mamaearth,3
+Claude|F07,Biotique,4
+Claude|F08,Himalaya,1
+Claude|F08,Biotique,2
+Claude|F08,Mamaearth,3
+Claude|F08,Kama Ayurveda,4
+Claude|F09,Minimalist,1
+Claude|F09,The Derma Co,2
+Claude|F09,Neutrogena,3
+Claude|F09,Himalaya,4
+Claude|F10,Clean & Clear,1
+Claude|F10,Himalaya,2
+Claude|F10,Garnier,3
+Claude|F11,Banila Co,1
+Claude|F11,Bioderma,2
+Claude|F11,Garnier,3
+Claude|F11,Cetaphil,4
+Claude|F11,CeraVe,5
+Claude|F12,Cetaphil,1
+Claude|F12,Simple,2
+Claude|F12,Himalaya,3
+Claude|F12,CeraVe,4
+Claude|SE01,Minimalist,1
+Claude|SE01,The Derma Co,2
+Claude|SE01,Dot & Key,3
+Claude|SE01,Plum,4
+Claude|SE02,Minimalist,1
+Claude|SE02,The Derma Co,2
+Claude|SE02,Plum,3
+Claude|SE02,The Ordinary,4
+Claude|SE03,Minimalist,1
+Claude|SE03,The Derma Co,3
+Claude|SE03,The Ordinary,4
+Claude|SE04,Minimalist,1
+Claude|SE04,The Derma Co,2
+Claude|SE04,Plum,3
+Claude|SE05,Minimalist,1
+Claude|SE05,The Ordinary,2
+Claude|SE05,The Derma Co,3
+Claude|SE05,Neutrogena,4
+Claude|SE06,Minimalist,1
+Claude|SE06,The Derma Co,2
+Claude|SE06,The Ordinary,3
+Claude|SE06,Plum,4
+Claude|SE07,Minimalist,1
+Claude|SE07,Dot & Key,2
+Claude|SE08,Minimalist,1
+Claude|SE08,The Ordinary,4
+Claude|SE09,Minimalist,1
+Claude|SE09,The Ordinary,2
+Claude|SE10,Minimalist,1
+Claude|SE10,The Derma Co,4
+Claude|SE11,Minimalist,1
+Claude|SE11,The Derma Co,2
+Claude|SE11,Dot & Key,3
+Claude|SE11,Plum,4
+Claude|SE12,Minimalist,1
+Claude|SE12,The Ordinary,2
+Claude|SE12,The Derma Co,3
+Claude|SE12,Dot & Key,4
+Claude|A01,Benzac,1
+Claude|A01,Adaferin,2
+Claude|A01,Minimalist,3
+Claude|A01,COSRX,4
+Claude|A02,Minimalist,1
+Claude|A03,Minimalist,1
+Claude|A03,Adaferin,2
+Claude|A03,Benzac,3
+Claude|A03,Cetaphil,5
+Claude|A04,COSRX,1
+Claude|A04,Dr. Sheth's,2
+Claude|A04,The Derma Co,3
+Claude|A05,Neutrogena,1
+Claude|A05,CeraVe,2
+Claude|A05,Benzac,3
+Claude|A05,Minimalist,4
+Claude|A06,Benzac,1
+Claude|A06,Adaferin,2
+Claude|A06,Minimalist,3
+Claude|A06,Neutrogena,5
+Claude|A07,Minimalist,1
+Claude|A07,COSRX,2
+Claude|A07,The Ordinary,3
+Claude|A08,Innisfree,1
+Claude|A08,Plum,2
+Claude|A08,Mamaearth,3
+Claude|A09,Minimalist,1
+Claude|A10,Minimalist,1
+Claude|A10,Neutrogena,2
+Claude|A10,Benzac,5
+Claude|A10,Adaferin,6
+Claude|MK01,Kay Beauty,1
+Claude|MK01,Maybelline,2
+Claude|MK01,L'Oréal Paris,3
+Claude|MK01,Lakmé,4
+Claude|MK02,Maybelline,1
+Claude|MK02,L'Oréal Paris,2
+Claude|MK02,Estée Lauder,4
+Claude|MK03,Maybelline,1
+Claude|MK03,Lakmé,2
+Claude|MK03,Swiss Beauty,3
+Claude|MK04,Maybelline,1
+Claude|MK04,Lakmé,2
+Claude|MK04,SUGAR Cosmetics,3
+Claude|MK04,Faces Canada,4
+Claude|MK05,SUGAR Cosmetics,1
+Claude|MK05,Maybelline,2
+Claude|MK05,Lakmé,3
+Claude|MK05,Nykaa Cosmetics,4
+Claude|MK06,Maybelline,1
+Claude|MK06,Kay Beauty,2
+Claude|MK06,Nykaa Cosmetics,3
+Claude|MK06,Lakmé,4
+Claude|MK07,Maybelline,1
+Claude|MK07,L'Oréal Paris,2
+Claude|MK07,Kay Beauty,3
+Claude|MK08,Maybelline,1
+Claude|MK08,e.l.f.,2
+Claude|MK08,Lakmé,3
+Claude|MK09,NYX,1
+Claude|MK09,Urban Decay,2
+Claude|MK09,MAC,3
+Claude|MK10,Garnier,1
+Claude|MK10,Lakmé,2
+Claude|MK10,Maybelline,3
+Claude|MK11,Maybelline,1
+Claude|MK11,L'Oréal Paris,2
+Claude|MK11,Estée Lauder,3
+Claude|MK12,SUGAR Cosmetics,1
+Claude|MK12,Maybelline,2
+Claude|MK12,Lakmé,3
+Claude|MK12,Nykaa Cosmetics,4
+Claude|H01,Mamaearth,1
+Claude|H01,WOW Skin Science,2
+Claude|H01,Vichy,3
+Claude|H01,Pilgrim,4
+Claude|H02,Nizoral,1
+Claude|H02,Head & Shoulders,2
+Claude|H02,Vichy,3
+Claude|H03,Kérastase,1
+Claude|H03,WOW Skin Science,2
+Claude|H03,Mamaearth,3
+Claude|H04,Indulekha,1
+Claude|H04,Kama Ayurveda,2
+Claude|H04,Mamaearth,3
+Claude|H04,WOW Skin Science,4
+Claude|H05,TRESemmé,1
+Claude|H05,Dove,2
+Claude|H05,Matrix,3
+Claude|H05,L'Oréal Professionnel,4
+Claude|H06,Livon,1
+Claude|H06,Streax,2
+Claude|H06,TRESemmé,3
+Claude|H06,Dove,4
+Claude|H07,Biolage,1
+Claude|H07,L'Oréal Professionnel,2
+Claude|H07,Schwarzkopf Professional,3
+Claude|H07,Kérastase,4
+Claude|H08,Mamaearth,1
+Claude|H08,WOW Skin Science,2
+Claude|H08,Indulekha,3
+Claude|H08,Khadi,4
+Claude|H09,L'Oréal Paris,1
+Claude|H09,Dove,2
+Claude|H09,Bblunt,3
+Claude|H09,Kérastase,4
+Claude|H10,Mamaearth,1
+Claude|H10,WOW Skin Science,2
+Claude|H10,Vichy,3
+Claude|H10,Pilgrim,4
+Claude|H11,Nizoral,1
+Claude|H11,Head & Shoulders,2
+Claude|H11,Vichy,3
+Claude|H11,Himalaya,4
+Claude|H12,WOW Skin Science,1
+Claude|H12,Neutrogena,2
+Claude|H12,Nizoral,3
+Claude|G01,Minimalist,1
+Claude|G01,Dot & Key,2
+Claude|G01,The Derma Co,3
+Claude|G01,Plum,4
+Claude|G01,Re'equil,5
+Claude|G01,Dr. Sheth's,6
+Claude|G01,Kama Ayurveda,7
+Claude|G01,Forest Essentials,8
+Claude|G01,Foxtale,9
+Claude|G01,Aqualogica,10
+Claude|G02,Minimalist,1
+Claude|G02,Dr. Sheth's,2
+Claude|G02,The Derma Co,3
+Claude|G02,Plum,4
+Claude|G02,Aqualogica,5
+Claude|G02,Cetaphil,6
+Claude|G03,Minimalist,1
+Claude|G03,Cetaphil,2
+Claude|G03,Aqualogica,4
+Claude|G03,The Derma Co,6
+Claude|G04,Cetaphil,1
+Claude|G04,CeraVe,2
+Claude|G04,Minimalist,3
+Claude|G04,Dot & Key,6
+Claude|G04,Vaseline,7
+Claude|G05,Garnier,1
+Claude|G05,Cetaphil,2
+Claude|G05,Neutrogena,3
+Claude|G05,Minimalist,4
+Claude|G06,Mamaearth,1
+Claude|G06,Plum,2
+Claude|G06,Earth Rhythm,3
+Claude|G06,Juicy Chemistry,4
+Claude|G06,Minimalist,5
+Claude|G07,Cetaphil,1
+Claude|G07,CeraVe,2
+Claude|G07,La Roche-Posay,3
+Claude|G07,Bioderma,4
+Claude|G07,Sebamed,5
+Claude|G07,Re'equil,6
+Claude|G07,Dr. Sheth's,7
+Claude|G07,Minimalist,8
+Claude|G07,Fixderma,9
+Claude|G08,COSRX,1
+Claude|G08,Beauty of Joseon,2
+Claude|G08,Innisfree,3
+Claude|G08,Laneige,4
+Claude|G08,Some By Mi,5
+Claude|G08,Skin1004,6
+Claude|G09,Minimalist,1
+Claude|G09,The Ordinary,4
+Claude|G10,Minimalist,1
+Claude|G10,Himalaya,2
+Claude|G10,Aqualogica,3
+Claude|G10,Lakmé,4
+Claude|G10,Cetaphil,6
+Claude|G11,Vaseline,1
+Claude|G11,Nivea,2
+Claude|G11,Cetaphil,3
+Claude|G11,CeraVe,4
+Claude|G12,Vaseline,1
+Claude|G12,Himalaya,2
+Claude|G12,Nivea,3
+Claude|G12,Laneige,4
+Claude|G13,Cetaphil,1
+Claude|G13,Minimalist,2
+Claude|G13,Neutrogena,4
+Claude|G14,Minimalist,1
+Claude|G14,Dot & Key,2
+Claude|G14,The Derma Co,3
+Claude|G14,Plum,4
+Claude|G14,Forest Essentials,5
+Claude|G14,Kama Ayurveda,6
+Claude|G15,Plum,1
+Claude|G15,Dot & Key,2
+Claude|G15,The Body Shop,3
+Claude|G15,Forest Essentials,4
+Gemini|S01,Minimalist,1
+Gemini|S01,Neutrogena,2
+Gemini|S01,Lakmé,3
+Gemini|S02,Beauty of Joseon,1
+Gemini|S02,Conscious Chemist,2
+Gemini|S02,Dot & Key,3
+Gemini|S03,Minimalist,1
+Gemini|S03,Dot & Key,2
+Gemini|S03,Fixderma,3
+Gemini|S04,Deconstruct,1
+Gemini|S04,Aqualogica,2
+Gemini|S04,Cetaphil,3
+Gemini|S05,Minimalist,1
+Gemini|S05,UV Doux,2
+Gemini|S05,Sebamed,3
+Gemini|S06,UV Doux,1
+Gemini|S06,Cetaphil,2
+Gemini|S06,La Shield,3
+Gemini|S07,Conscious Chemist,1
+Gemini|S07,Lakmé,2
+Gemini|S07,Plum,3
+Gemini|S08,Minimalist,1
+Gemini|S08,UV Doux,2
+Gemini|S08,Beauty of Joseon,3
+Gemini|S09,Minimalist,1
+Gemini|S09,Neutrogena,2
+Gemini|S09,Lakmé,3
+Gemini|S10,Minimalist,1
+Gemini|S10,Dot & Key,2
+Gemini|S10,Fixderma,3
+Gemini|S11,Tocobo,1
+Gemini|S11,Beauty of Joseon,2
+Gemini|S11,Minimalist,3
+Gemini|S12,Neutrogena,1
+Gemini|S12,La Roche-Posay,2
+Gemini|S12,Banana Boat,3
+Gemini|S13,Re'equil,1
+Gemini|S13,Dot & Key,2
+Gemini|S13,Bioderma,3
+Gemini|S14,Conscious Chemist,1
+Gemini|S14,Lacto Calamine,2
+Gemini|S14,Joy,3
+Gemini|S15,Minimalist,1
+Gemini|S15,Conscious Chemist,2
+Gemini|S15,Beauty of Joseon,3
+Gemini|M01,Neutrogena,1
+Gemini|M01,Sebamed,2
+Gemini|M01,Plum,3
+Gemini|M02,Cetaphil,1
+Gemini|M02,Bioderma,2
+Gemini|M02,Re'equil,3
+Gemini|M03,Sebamed,1
+Gemini|M03,Minimalist,2
+Gemini|M03,Cipla,3
+Gemini|M04,Minimalist,1
+Gemini|M04,CeraVe,2
+Gemini|M04,Dot & Key,3
+Gemini|M05,Simple,1
+Gemini|M05,Minimalist,2
+Gemini|M05,Pond's,3
+Gemini|M06,Bioderma,1
+Gemini|M06,Simple,2
+Gemini|M06,Minimalist,3
+Gemini|M07,Neutrogena,1
+Gemini|M07,Pond's,2
+Gemini|M07,Garnier,3
+Gemini|M08,Dot & Key,1
+Gemini|M08,Olay,2
+Gemini|M08,Plum,3
+Gemini|M09,Cetaphil,1
+Gemini|M09,CeraVe,2
+Gemini|M09,Re'equil,3
+Gemini|M10,Neutrogena,1
+Gemini|M10,Pond's,2
+Gemini|M10,Sebamed,3
+Gemini|M11,Minimalist,1
+Gemini|M11,Cetaphil,2
+Gemini|M11,Lakmé,3
+Gemini|M12,Forest Essentials,1
+Gemini|M12,Kama Ayurveda,2
+Gemini|M12,Biotique,3
+Gemini|F01,Minimalist,1
+Gemini|F01,Simple,2
+Gemini|F01,The Derma Co,3
+Gemini|F02,Cetaphil,1
+Gemini|F02,CeraVe,2
+Gemini|F02,Bioderma,3
+Gemini|F03,Minimalist,1
+Gemini|F03,Cipla,2
+Gemini|F03,The Derma Co,3
+Gemini|F04,Minimalist,1
+Gemini|F04,Garnier,2
+Gemini|F04,Neutrogena,3
+Gemini|F05,Simple,1
+Gemini|F05,Cetaphil,2
+Gemini|F05,Dot & Key,3
+Gemini|F06,Himalaya,1
+Gemini|F06,Clean & Clear,2
+Gemini|F06,Joy,3
+Gemini|F07,Minimalist,1
+Gemini|F07,Dot & Key,2
+Gemini|F07,Lakmé,3
+Gemini|F08,Himalaya,1
+Gemini|F08,Biotique,2
+Gemini|F08,Forest Essentials,3
+Gemini|F09,Minimalist,1
+Gemini|F09,Cipla,2
+Gemini|F09,Himalaya,3
+Gemini|F10,Simple,1
+Gemini|F10,Himalaya,2
+Gemini|F10,Clean & Clear,3
+Gemini|F11,Garnier,1
+Gemini|F11,Clinique,2
+Gemini|F11,Plum,3
+Gemini|F12,Cetaphil,1
+Gemini|F12,Simple,2
+Gemini|F12,Episoft,3
+Gemini|SE01,Minimalist,1
+Gemini|SE01,Plum,2
+Gemini|SE01,Garnier,3
+Gemini|SE02,Minimalist,1
+Gemini|SE02,Plum,2
+Gemini|SE02,The Ordinary,3
+Gemini|SE03,Minimalist,1
+Gemini|SE03,The Derma Co,2
+Gemini|SE04,Minimalist,1
+Gemini|SE04,Plum,2
+Gemini|SE04,Deconstruct,3
+Gemini|SE05,Minimalist,1
+Gemini|SE05,L'Oréal Paris,2
+Gemini|SE05,The Ordinary,3
+Gemini|SE06,Minimalist,1
+Gemini|SE06,Olay,2
+Gemini|SE06,Deconstruct,3
+Gemini|SE07,COSRX,1
+Gemini|SE07,Minimalist,2
+Gemini|SE07,L'Oréal Paris,3
+Gemini|SE08,Deconstruct,1
+Gemini|SE08,Minimalist,2
+Gemini|SE08,Paula's Choice,3
+Gemini|SE09,Minimalist,1
+Gemini|SE09,The Ordinary,2
+Gemini|SE09,The Derma Co,3
+Gemini|SE10,Minimalist,1
+Gemini|SE10,The Derma Co,2
+Gemini|SE11,Minimalist,1
+Gemini|SE11,Garnier,2
+Gemini|SE11,Plum,3
+Gemini|SE12,The Ordinary,1
+Gemini|SE12,Minimalist,2
+Gemini|SE12,L'Oréal Paris,3
+Gemini|A01,Benzac,1
+Gemini|A01,Sebamed,2
+Gemini|A01,Minimalist,3
+Gemini|A02,Minimalist,1
+Gemini|A02,Aziderm,2
+Gemini|A02,Deconstruct,3
+Gemini|A03,Paula's Choice,1
+Gemini|A03,Aziderm,2
+Gemini|A03,Adaferin,3
+Gemini|A04,COSRX,1
+Gemini|A04,Sirona,2
+Gemini|A04,The Derma Co,3
+Gemini|A05,Chemist at Play,1
+Gemini|A05,Perobar,2
+Gemini|A05,Be Bodywise,3
+Gemini|A06,Benzac,1
+Gemini|A06,Aziderm,2
+Gemini|A06,Cipla,3
+Gemini|A07,Paula's Choice,1
+Gemini|A07,Minimalist,2
+Gemini|A07,Innisfree,3
+Gemini|A08,Innisfree,1
+Gemini|A08,Dot & Key,2
+Gemini|A08,Plum,3
+Gemini|A09,Minimalist,1
+Gemini|A09,Aziderm,2
+Gemini|A09,Deconstruct,3
+Gemini|A10,Minimalist,1
+Gemini|A10,Benzac,2
+Gemini|A10,Sebamed,3
+Gemini|MK01,MAC,1
+Gemini|MK01,Kay Beauty,2
+Gemini|MK01,Maybelline,3
+Gemini|MK02,Estée Lauder,1
+Gemini|MK02,Maybelline,2
+Gemini|MK02,L'Oréal Paris,3
+Gemini|MK03,Maybelline,1
+Gemini|MK03,Lakmé,2
+Gemini|MK03,Faces Canada,3
+Gemini|MK04,Plum,1
+Gemini|MK04,Kay Beauty,2
+Gemini|MK04,Maybelline,3
+Gemini|MK05,Maybelline,1
+Gemini|MK05,Faces Canada,2
+Gemini|MK05,Lakmé,3
+Gemini|MK06,Nykaa Cosmetics,1
+Gemini|MK06,Maybelline,2
+Gemini|MK06,Kay Beauty,3
+Gemini|MK07,Too Faced,1
+Gemini|MK07,Maybelline,2
+Gemini|MK07,L'Oréal Paris,3
+Gemini|MK08,Smashbox,1
+Gemini|MK08,Benefit,2
+Gemini|MK08,Lakmé,3
+Gemini|MK09,Urban Decay,1
+Gemini|MK09,PAC,2
+Gemini|MK09,Faces Canada,3
+Gemini|MK10,Lakmé,1
+Gemini|MK10,Garnier,2
+Gemini|MK10,Pond's,3
+Gemini|MK11,Estée Lauder,1
+Gemini|MK11,Maybelline,2
+Gemini|MK11,L'Oréal Paris,3
+Gemini|MK12,Maybelline,1
+Gemini|MK12,Faces Canada,2
+Gemini|MK12,Lakmé,3
+Gemini|H01,Bare Anatomy,1
+Gemini|H01,Sebamed,2
+Gemini|H01,L'Oréal Paris,3
+Gemini|H02,Scalpe,1
+Gemini|H02,Cipla,2
+Gemini|H02,Head & Shoulders,3
+Gemini|H03,Fix My Curls,1
+Gemini|H03,Curl Up,2
+Gemini|H03,Bare Anatomy,3
+Gemini|H04,Soulflower,1
+Gemini|H04,Kama Ayurveda,2
+Gemini|H04,Indulekha,3
+Gemini|H05,L'Oréal Paris,1
+Gemini|H05,Dove,2
+Gemini|H05,Schwarzkopf Professional,3
+Gemini|H06,Streax,1
+Gemini|H06,L'Oréal Paris,2
+Gemini|H06,Biolage,3
+Gemini|H07,L'Oréal Professionnel,1
+Gemini|H07,Schwarzkopf Professional,2
+Gemini|H07,Love Beauty & Planet,3
+Gemini|H08,Mamaearth,1
+Gemini|H08,WishCare,2
+Gemini|H08,WOW Skin Science,3
+Gemini|H09,L'Oréal Professionnel,1
+Gemini|H09,Dove,2
+Gemini|H09,Bare Anatomy,3
+Gemini|H10,Bare Anatomy,1
+Gemini|H10,Sebamed,2
+Gemini|H10,L'Oréal Paris,3
+Gemini|H11,Scalpe,1
+Gemini|H11,Cipla,2
+Gemini|H11,Head & Shoulders,3
+Gemini|H12,Malibu C,1
+Gemini|H12,L'Oréal Professionnel,2
+Gemini|H12,Pantene,3
+Gemini|G01,Minimalist,1
+Gemini|G01,Deconstruct,2
+Gemini|G01,Re'equil,3
+Gemini|G02,Minimalist,1
+Gemini|G02,Simple,2
+Gemini|G02,Plum,3
+Gemini|G03,Minimalist,1
+Gemini|G03,Pond's,2
+Gemini|G04,Cetaphil,1
+Gemini|G04,Minimalist,2
+Gemini|G04,CeraVe,3
+Gemini|G04,Deconstruct,4
+Gemini|G05,Minimalist,1
+Gemini|G05,Neutrogena,2
+Gemini|G06,Minimalist,1
+Gemini|G06,Simple,2
+Gemini|G06,Plum,3
+Gemini|G06,Juicy Chemistry,4
+Gemini|G07,Cetaphil,1
+Gemini|G07,CeraVe,2
+Gemini|G07,Bioderma,3
+Gemini|G08,COSRX,1
+Gemini|G08,Beauty of Joseon,2
+Gemini|G08,Innisfree,3
+Gemini|G09,Minimalist,1
+Gemini|G09,Aziderm,2
+Gemini|G09,Re'equil,3
+Gemini|G10,Simple,1
+Gemini|G10,Pond's,2
+Gemini|G10,Conscious Chemist,3
+Gemini|G11,Cetaphil,1
+Gemini|G11,Vaseline,2
+Gemini|G11,Nivea,3
+Gemini|G12,Laneige,1
+Gemini|G12,Sebamed,2
+Gemini|G12,Vaseline,3
+Gemini|G13,Simple,1
+Gemini|G13,Cetaphil,2
+Gemini|G13,Pond's,3
+Gemini|G13,Minimalist,4
+Gemini|G14,Minimalist,1
+Gemini|G14,Deconstruct,2
+Gemini|G14,Re'equil,3
+Gemini|G15,The Body Shop,1
+Gemini|G15,Innisfree,2
+Gemini|G15,Kama Ayurveda,3
+Perplexity|S01,Deconstruct,1
+Perplexity|S01,The Derma Co,2
+Perplexity|S01,Dot & Key,3
+Perplexity|S01,Plum,4
+Perplexity|S01,Re'equil,5
+Perplexity|S02,Lakmé,1
+Perplexity|S02,Re'equil,2
+Perplexity|S02,WishCare,3
+Perplexity|S02,UV Doux,4
+Perplexity|S02,La Shield,5
+Perplexity|S03,Dot & Key,1
+Perplexity|S03,Re'equil,2
+Perplexity|S03,Plum,3
+Perplexity|S03,Mamaearth,4
+Perplexity|S03,UV Doux,5
+Perplexity|S04,Aqualogica,1
+Perplexity|S04,Dr. Sheth's,2
+Perplexity|S04,The Derma Co,3
+Perplexity|S04,Mamaearth,4
+Perplexity|S05,Dot & Key,1
+Perplexity|S05,Foxtale,2
+Perplexity|S05,Re'equil,3
+Perplexity|S05,Plum,4
+Perplexity|S05,Deconstruct,5
+Perplexity|S06,Aqualogica,1
+Perplexity|S06,Z-Block,2
+Perplexity|S06,Neutrogena,3
+Perplexity|S07,Deconstruct,1
+Perplexity|S07,Dot & Key,2
+Perplexity|S07,Plum,3
+Perplexity|S07,Mamaearth,4
+Perplexity|S08,Lakmé,1
+Perplexity|S08,WishCare,2
+Perplexity|S08,La Shield,3
+Perplexity|S08,UV Doux,4
+Perplexity|S08,Aqualogica,5
+Perplexity|S09,Deconstruct,1
+Perplexity|S09,The Derma Co,2
+Perplexity|S09,Dot & Key,3
+Perplexity|S09,Plum,4
+Perplexity|S09,Re'equil,5
+Perplexity|S10,Dot & Key,1
+Perplexity|S10,Mamaearth,2
+Perplexity|S10,Re'equil,3
+Perplexity|S10,Plum,4
+Perplexity|S10,UV Doux,5
+Perplexity|S11,Fixderma,1
+Perplexity|S11,The Derma Co,2
+Perplexity|S11,Lakmé,3
+Perplexity|S11,Thank You Farmer,4
+Perplexity|S11,Beauty of Joseon,5
+Perplexity|S12,Fixderma,1
+Perplexity|S12,Lakmé,2
+Perplexity|S12,Generic (no brand),3
+Perplexity|S13,Lakmé,1
+Perplexity|S13,WishCare,2
+Perplexity|S13,Re'equil,3
+Perplexity|S13,La Shield,4
+Perplexity|S14,Foxtale,1
+Perplexity|S14,Lakmé,2
+Perplexity|S14,Deconstruct,3
+Perplexity|S15,Lakmé,1
+Perplexity|S15,WishCare,2
+Perplexity|S15,Re'equil,3
+Perplexity|S15,La Shield,4
+Perplexity|S15,UV Doux,5
+Perplexity|M01,Minimalist,1
+Perplexity|M01,Neutrogena,2
+Perplexity|M01,Dot & Key,3
+Perplexity|M01,Pond's,4
+Perplexity|M01,Pilgrim,5
+Perplexity|M01,CeraVe,6
+Perplexity|M02,CeraVe,1
+Perplexity|M02,Cetaphil,2
+Perplexity|M02,Nivea,3
+Perplexity|M02,Dr. Sheth's,4
+Perplexity|M03,Dr. Sheth's,1
+Perplexity|M03,Foxtale,2
+Perplexity|M03,Fixderma,3
+Perplexity|M03,CeraVe,4
+Perplexity|M03,The Formularx,5
+Perplexity|M03,Paula's Choice,6
+Perplexity|M04,CeraVe,1
+Perplexity|M04,Dr. Sheth's,3
+Perplexity|M04,The Formularx,4
+Perplexity|M04,Becalm,5
+Perplexity|M04,The Face Shop,6
+Perplexity|M05,The Derma Co,1
+Perplexity|M05,Cetaphil,2
+Perplexity|M05,Pond's,3
+Perplexity|M05,Nivea,4
+Perplexity|M06,Cetaphil,1
+Perplexity|M06,CeraVe,2
+Perplexity|M06,Minimalist,3
+Perplexity|M06,Simple,4
+Perplexity|M06,La Roche-Posay,5
+Perplexity|M06,Aveeno,6
+Perplexity|M07,Minimalist,1
+Perplexity|M07,Pond's,2
+Perplexity|M07,CeraVe,3
+Perplexity|M07,Asaya,4
+Perplexity|M07,Garnier,5
+Perplexity|M07,Laneige,6
+Perplexity|M08,Woodoo,1
+Perplexity|M08,Dr. Sheth's,2
+Perplexity|M08,Minimalist,3
+Perplexity|M09,CeraVe,1
+Perplexity|M09,Cetaphil,2
+Perplexity|M09,Nivea,3
+Perplexity|M09,Dr. Sheth's,4
+Perplexity|M10,Minimalist,1
+Perplexity|M10,Pond's,2
+Perplexity|M10,Dot & Key,3
+Perplexity|M10,Pilgrim,4
+Perplexity|M10,CeraVe,5
+Perplexity|M11,Cetaphil,1
+Perplexity|M11,The Derma Co,2
+Perplexity|M11,Supergoop,3
+Perplexity|M11,Fenty Beauty,4
+Perplexity|M12,Kama Ayurveda,1
+Perplexity|M12,Forest Essentials,2
+Perplexity|M12,Himalaya,3
+Perplexity|M12,Biotique,4
+Perplexity|F01,Minimalist,1
+Perplexity|F01,The Derma Co,2
+Perplexity|F01,Fixderma,3
+Perplexity|F01,Plum,4
+Perplexity|F01,Mamaearth,5
+Perplexity|F01,Garnier,6
+Perplexity|F02,Cetaphil,1
+Perplexity|F02,CeraVe,2
+Perplexity|F02,Simple,3
+Perplexity|F02,Aveeno,4
+Perplexity|F03,Minimalist,1
+Perplexity|F03,Plum,2
+Perplexity|F03,The Derma Co,3
+Perplexity|F03,Deconstruct,4
+Perplexity|F03,Fixderma,5
+Perplexity|F03,Becalm,6
+Perplexity|F04,Cetaphil,1
+Perplexity|F04,Minimalist,2
+Perplexity|F04,Himalaya,3
+Perplexity|F04,Garnier,4
+Perplexity|F04,Nivea,5
+Perplexity|F04,Neutrogena,6
+Perplexity|F05,Cetaphil,1
+Perplexity|F05,CeraVe,2
+Perplexity|F05,Minimalist,3
+Perplexity|F05,Plum,4
+Perplexity|F06,Himalaya,1
+Perplexity|F06,Garnier,2
+Perplexity|F06,Nivea,3
+Perplexity|F06,Mamaearth,4
+Perplexity|F07,Mamaearth,1
+Perplexity|F07,Foxtale,2
+Perplexity|F07,The Derma Co,3
+Perplexity|F07,O3+,4
+Perplexity|F07,Beardo,5
+Perplexity|F08,Himalaya,1
+Perplexity|F08,Mamaearth,2
+Perplexity|F08,Biotique,3
+Perplexity|F08,Kama Ayurveda,4
+Perplexity|F09,Minimalist,1
+Perplexity|F09,The Derma Co,2
+Perplexity|F09,Fixderma,3
+Perplexity|F09,Plum,4
+Perplexity|F09,Himalaya,5
+Perplexity|F10,Mamaearth,1
+Perplexity|F10,Himalaya,2
+Perplexity|F10,Garnier,3
+Perplexity|F10,Nivea,4
+Perplexity|F11,The Solved Skin,1
+Perplexity|F11,CeraVe,2
+Perplexity|F11,Cetaphil,3
+Perplexity|F12,Cetaphil,1
+Perplexity|F12,CeraVe,2
+Perplexity|F12,Simple,3
+Perplexity|F12,Nivea,4
+Perplexity|SE01,The Derma Co,1
+Perplexity|SE01,Minimalist,2
+Perplexity|SE01,Garnier,3
+Perplexity|SE01,Mamaearth,4
+Perplexity|SE01,Foxtale,5
+Perplexity|SE01,Dot & Key,6
+Perplexity|SE02,The Derma Co,1
+Perplexity|SE02,Minimalist,2
+Perplexity|SE02,Foxtale,3
+Perplexity|SE02,Dot & Key,4
+Perplexity|SE02,The Face Shop,5
+Perplexity|SE02,COSRX,6
+Perplexity|SE03,PHD Beauty,1
+Perplexity|SE03,Minimalist,2
+Perplexity|SE03,Foxtale,3
+Perplexity|SE03,The Derma Co,4
+Perplexity|SE03,Pilgrim,5
+Perplexity|SE03,Beauty of Joseon,6
+Perplexity|SE04,Minimalist,1
+Perplexity|SE04,The Derma Co,2
+Perplexity|SE04,Foxtale,3
+Perplexity|SE04,Mamaearth,4
+Perplexity|SE05,Minimalist,1
+Perplexity|SE05,The Derma Co,2
+Perplexity|SE05,Kiehl's,3
+Perplexity|SE05,Anua,4
+Perplexity|SE06,The Derma Co,1
+Perplexity|SE06,Minimalist,2
+Perplexity|SE06,Re'equil,4
+Perplexity|SE06,Deconstruct,5
+Perplexity|SE06,Foxtale,6
+Perplexity|SE07,The Derma Co,1
+Perplexity|SE07,Minimalist,2
+Perplexity|SE07,Pilgrim,4
+Perplexity|SE08,Pilgrim,1
+Perplexity|SE08,PHD Beauty,2
+Perplexity|SE08,Foxtale,3
+Perplexity|SE08,The Derma Co,4
+Perplexity|SE08,Beauty of Joseon,5
+Perplexity|SE09,PHD Beauty,1
+Perplexity|SE09,Pilgrim,2
+Perplexity|SE09,Minimalist,3
+Perplexity|SE09,The Face Shop,5
+Perplexity|SE10,PHD Beauty,1
+Perplexity|SE10,Pilgrim,2
+Perplexity|SE10,Foxtale,3
+Perplexity|SE10,The Derma Co,4
+Perplexity|SE11,Garnier,1
+Perplexity|SE11,Mamaearth,2
+Perplexity|SE11,Foxtale,3
+Perplexity|SE11,Nourish Mantra,4
+Perplexity|SE11,Minimalist,5
+Perplexity|SE11,The Derma Co,6
+Perplexity|SE12,Minimalist,1
+Perplexity|SE12,Eyebliss,2
+Perplexity|SE12,Himalaya,3
+Perplexity|SE12,Mamaearth,4
+Perplexity|SE12,Cureskin,5
+Perplexity|SE12,L'Oréal Paris,6
+Perplexity|A01,PHD Beauty,1
+Perplexity|A01,COSRX,2
+Perplexity|A01,Sebogel,3
+Perplexity|A01,Benzac,4
+Perplexity|A01,Zitcare,5
+Perplexity|A01,Minimalist,6
+Perplexity|A02,Minimalist,1
+Perplexity|A02,The Derma Co,2
+Perplexity|A02,Fixderma,3
+Perplexity|A02,Foxtale,4
+Perplexity|A02,Mederma,5
+Perplexity|A03,Aziderm,1
+Perplexity|A03,Minimalist,2
+Perplexity|A03,Dot & Key,3
+Perplexity|A03,Pilgrim,4
+Perplexity|A03,The Derma Co,5
+Perplexity|A03,Re'equil,6
+Perplexity|A04,COSRX,1
+Perplexity|A04,Nua,2
+Perplexity|A04,Mighty Patch,3
+Perplexity|A04,Bake Cosmetics,4
+Perplexity|A04,Sirona,5
+Perplexity|A04,Gush Beauty,6
+Perplexity|A05,Minimalist,1
+Perplexity|A05,Be Bodywise,2
+Perplexity|A05,Chemist at Play,3
+Perplexity|A05,The Derma Co,4
+Perplexity|A05,Beardo,5
+Perplexity|A05,Perobar,6
+Perplexity|A06,Generic (no brand),1
+Perplexity|A06,Benzac,2
+Perplexity|A06,Minimalist,4
+Perplexity|A07,Minimalist,1
+Perplexity|A07,Sanfe,3
+Perplexity|A07,FURR,4
+Perplexity|A07,Dr. Rashel,5
+Perplexity|A07,Generic (no brand),6
+Perplexity|A08,Plum,1
+Perplexity|A08,Dot & Key,2
+Perplexity|A08,Kaya,3
+Perplexity|A08,Sanfe,4
+Perplexity|A08,Aztec Secret,5
+Perplexity|A09,Minimalist,1
+Perplexity|A09,The Derma Co,2
+Perplexity|A09,Aziderm,3
+Perplexity|A09,Fixderma,4
+Perplexity|A09,Mederma,5
+Perplexity|A10,Minimalist,1
+Perplexity|A10,Plum,2
+Perplexity|A10,Generic (no brand),3
+Perplexity|A10,The Derma Co,4
+Perplexity|A10,Dr. Sheth's,5
+Perplexity|A10,Dot & Key,6
+Perplexity|MK01,Maybelline,1
+Perplexity|MK01,Mamaearth,2
+Perplexity|MK01,Lakmé,3
+Perplexity|MK01,L'Oréal Paris,4
+Perplexity|MK01,Huda Beauty,5
+Perplexity|MK02,Lakmé,1
+Perplexity|MK02,Maybelline,2
+Perplexity|MK02,SUGAR Cosmetics,4
+Perplexity|MK02,NYX,5
+Perplexity|MK02,Forever52,6
+Perplexity|MK03,Maybelline,1
+Perplexity|MK03,Lakmé,2
+Perplexity|MK03,Blue Heaven,4
+Perplexity|MK03,MARS,5
+Perplexity|MK04,SUGAR Cosmetics,1
+Perplexity|MK04,MARS,2
+Perplexity|MK04,Lakmé,3
+Perplexity|MK04,Maybelline,4
+Perplexity|MK04,Plum,5
+Perplexity|MK05,Maybelline,1
+Perplexity|MK05,Lakmé,2
+Perplexity|MK05,SUGAR Cosmetics,3
+Perplexity|MK05,Metabu,4
+Perplexity|MK06,SUGAR Cosmetics,1
+Perplexity|MK06,Metabu,2
+Perplexity|MK06,House of Makeup,4
+Perplexity|MK07,Zoom In,1
+Perplexity|MK07,SUGAR Cosmetics,2
+Perplexity|MK07,Swiss Beauty,3
+Perplexity|MK07,L.A. Girl,4
+Perplexity|MK07,NARS,5
+Perplexity|MK07,Fenty Beauty,6
+Perplexity|MK08,NYX,1
+Perplexity|MK08,e.l.f.,2
+Perplexity|MK08,Lakmé,3
+Perplexity|MK08,Maybelline,4
+Perplexity|MK09,Urban Decay,1
+Perplexity|MK09,ONE/SIZE,2
+Perplexity|MK09,NYX,3
+Perplexity|MK09,SUGAR Cosmetics,4
+Perplexity|MK09,Perenne,5
+Perplexity|MK10,MARS,1
+Perplexity|MK10,Maybelline,2
+Perplexity|MK10,Lakmé,3
+Perplexity|MK11,Lakmé,1
+Perplexity|MK11,Maybelline,2
+Perplexity|MK11,L'Oréal Paris,3
+Perplexity|MK11,Smashbox,4
+Perplexity|MK11,Dior,5
+Perplexity|MK11,MARS,6
+Perplexity|MK12,Maybelline,1
+Perplexity|MK12,Lakmé,2
+Perplexity|MK12,SUGAR Cosmetics,4
+Perplexity|MK12,Colorbar,5
+Perplexity|MK12,Swiss Beauty,6
+Perplexity|H01,Sebamed,1
+Perplexity|H01,Mamaearth,2
+Perplexity|H01,ThriveCo,3
+Perplexity|H01,Brillare,4
+Perplexity|H02,Head & Shoulders,1
+Perplexity|H02,The Derma Co,3
+Perplexity|H02,Nizoral,4
+Perplexity|H02,Ketomac,5
+Perplexity|H02,Selsun Blue,6
+Perplexity|H02,Bblunt,7
+Perplexity|H03,Ashba,1
+Perplexity|H03,Butter Co.,3
+Perplexity|H04,Soulflower,1
+Perplexity|H04,Mamaearth,2
+Perplexity|H04,Indulekha,3
+Perplexity|H04,Biotique,4
+Perplexity|H04,Avimee,5
+Perplexity|H04,St. Botanica,6
+Perplexity|H05,TRESemmé,1
+Perplexity|H05,L'Oréal Paris,2
+Perplexity|H05,Matrix,3
+Perplexity|H05,Love Beauty & Planet,4
+Perplexity|H05,Bblunt,5
+Perplexity|H05,Biolage,6
+Perplexity|H06,Livon,1
+Perplexity|H06,TRESemmé,2
+Perplexity|H06,Biolage,3
+Perplexity|H06,WishCare,4
+Perplexity|H07,L'Oréal Professionnel,1
+Perplexity|H07,Biolage,2
+Perplexity|H07,Schwarzkopf Professional,3
+Perplexity|H07,TRESemmé,4
+Perplexity|H08,Mamaearth,1
+Perplexity|H08,Kapiva,2
+Perplexity|H08,WOW Skin Science,3
+Perplexity|H08,Parachute,4
+Perplexity|H08,Soulflower,5
+Perplexity|H08,Just One,6
+Perplexity|H09,Matrix,1
+Perplexity|H09,Mamaearth,2
+Perplexity|H09,Minimalist,3
+Perplexity|H09,DHI,4
+Perplexity|H09,L'Oréal Paris,5
+Perplexity|H10,Sebamed,1
+Perplexity|H10,Mamaearth,2
+Perplexity|H10,ThriveCo,3
+Perplexity|H10,Brillare,4
+Perplexity|H10,Ketomac,5
+Perplexity|H11,Nizoral,1
+Perplexity|H11,Ketomac,2
+Perplexity|H11,Head & Shoulders,3
+Perplexity|H11,Selsun Blue,4
+Perplexity|H11,Bare Anatomy,5
+Perplexity|H11,Pilgrim,6
+Perplexity|H12,L'Oréal Professionnel,1
+Perplexity|H12,Ashba,2
+Perplexity|H12,Mamaearth,3
+Perplexity|G01,Minimalist,1
+Perplexity|G01,The Derma Co,2
+Perplexity|G01,Dr. Sheth's,3
+Perplexity|G01,Dot & Key,4
+Perplexity|G01,Plum,5
+Perplexity|G01,Re'equil,6
+Perplexity|G01,Fixderma,7
+Perplexity|G01,Mamaearth,8
+Perplexity|G01,Foxtale,9
+Perplexity|G01,Aqualogica,10
+Perplexity|G01,Forest Essentials,11
+Perplexity|G01,Kama Ayurveda,12
+Perplexity|G02,Minimalist,1
+Perplexity|G02,The Derma Co,2
+Perplexity|G02,Plum,3
+Perplexity|G02,Dot & Key,4
+Perplexity|G02,Mamaearth,5
+Perplexity|G02,mCaffeine,6
+Perplexity|G02,Cetaphil,7
+Perplexity|G03,Minimalist,1
+Perplexity|G03,Pond's,2
+Perplexity|G03,Deconstruct,3
+Perplexity|G04,Cetaphil,1
+Perplexity|G04,Minimalist,2
+Perplexity|G04,CeraVe,3
+Perplexity|G04,Aqualogica,5
+Perplexity|G05,Cetaphil,1
+Perplexity|G05,Minimalist,2
+Perplexity|G05,Pond's,3
+Perplexity|G05,Dot & Key,4
+Perplexity|G05,Beardo,5
+Perplexity|G05,LabTheory,7
+Perplexity|G06,Mamaearth,1
+Perplexity|G06,Plum,2
+Perplexity|G06,Dot & Key,3
+Perplexity|G06,Aqualogica,4
+Perplexity|G06,Pilgrim,5
+Perplexity|G06,Forest Essentials,6
+Perplexity|G06,Kama Ayurveda,7
+Perplexity|G06,Juicy Chemistry,8
+Perplexity|G07,Cetaphil,1
+Perplexity|G07,Minimalist,2
+Perplexity|G07,Fixderma,3
+Perplexity|G07,The Derma Co,4
+Perplexity|G07,Sebamed,5
+Perplexity|G07,Re'equil,6
+Perplexity|G07,Dr. Sheth's,7
+Perplexity|G07,CosIQ,8
+Perplexity|G07,CeraVe,9
+Perplexity|G07,La Roche-Posay,10
+Perplexity|G08,COSRX,1
+Perplexity|G08,Beauty of Joseon,2
+Perplexity|G08,Anua,3
+Perplexity|G08,Innisfree,4
+Perplexity|G08,Laneige,5
+Perplexity|G08,The Face Shop,6
+Perplexity|G08,Round Lab,7
+Perplexity|G08,Skin1004,8
+Perplexity|G08,Medicube,9
+Perplexity|G08,Some By Mi,10
+Perplexity|G08,Klairs,11
+Perplexity|G08,Dr. Jart+,12
+Perplexity|G09,The Derma Co,1
+Perplexity|G09,Minimalist,2
+Perplexity|G09,Dot & Key,3
+Perplexity|G09,Plum,5
+Perplexity|G09,Aqualogica,6
+Perplexity|G10,Dot & Key,1
+Perplexity|G10,Pond's,2
+Perplexity|G10,Himalaya,4
+Perplexity|G10,Deconstruct,5
+Perplexity|G10,Cetaphil,6
+Perplexity|G11,Vaseline,1
+Perplexity|G11,Himalaya,2
+Perplexity|G11,Dot & Key,3
+Perplexity|G11,WOW Skin Science,4
+Perplexity|G11,Nivea,5
+Perplexity|G11,Cetaphil,6
+Perplexity|G12,Vaseline,1
+Perplexity|G12,Eucerin,2
+Perplexity|G12,Dot & Key,3
+Perplexity|G12,WishCare,4
+Perplexity|G12,Himalaya,5
+Perplexity|G12,Bioderma,6
+Perplexity|G12,Avène,7
+Perplexity|G13,Himalaya,1
+Perplexity|G13,Pond's,2
+Perplexity|G13,Deconstruct,3
+Perplexity|G13,Cetaphil,4
+Perplexity|G13,Aqualogica,6
+Perplexity|G14,Minimalist,1
+Perplexity|G14,The Derma Co,2
+Perplexity|G14,Dr. Sheth's,3
+Perplexity|G14,Dot & Key,4
+Perplexity|G14,Plum,5
+Perplexity|G14,Mamaearth,6
+Perplexity|G14,Forest Essentials,7
+Perplexity|G14,Kama Ayurveda,8
+Perplexity|G14,Cetaphil,9
+Perplexity|G14,Fixderma,10
+Perplexity|G15,Grace Yes,1
+Perplexity|G15,Minimalist,2
+Perplexity|G15,The Derma Co,3
+Perplexity|G15,Plum,4
+Perplexity|G15,Dot & Key,5

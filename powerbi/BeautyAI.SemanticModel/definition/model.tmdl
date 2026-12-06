@@ -1,0 +1,19 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["DataFolder", "questions", "apps", "brands", "answers", "brand_mentions", "citations", "app_pairs"]
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table questions
+ref table apps
+ref table brands
+ref table answers
+ref table brand_mentions
+ref table citations
+ref table app_pairs

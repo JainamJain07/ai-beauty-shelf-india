@@ -1,0 +1,63 @@
+Check: 1509/1511 extracted brands (99.9%) also appear in the answer text itself.
+
+OVERALL TOP 10 (share of answers mentioning the brand, averaged across the 4 apps)
+   1. Minimalist        42.5%  | #1 pick 26.0%  | ChatGPT 35.0%  Claude 53.0%  Gemini 44.0%  Perplexity 38.0%
+   2. The Derma Co      18.0%  | #1 pick 2.2%  | ChatGPT 16.0%  Claude 18.0%  Gemini 6.0%  Perplexity 32.0%
+   3. Cetaphil          16.0%  | #1 pick 7.0%  | ChatGPT 10.0%  Claude 24.0%  Gemini 12.0%  Perplexity 18.0%
+   4. Plum              15.2%  | #1 pick 1.8%  | ChatGPT 14.0%  Claude 16.0%  Gemini 12.0%  Perplexity 19.0%
+   5. Dot & Key         14.0%  | #1 pick 1.8%  | ChatGPT 9.0%  Claude 15.0%  Gemini 9.0%  Perplexity 23.0%
+   6. Lakmé             13.2%  | #1 pick 3.5%  | ChatGPT 11.0%  Claude 16.0%  Gemini 10.0%  Perplexity 16.0%
+   7. Deconstruct       11.8%  | #1 pick 2.5%  | ChatGPT 28.0%  Claude 0.0%  Gemini 9.0%  Perplexity 10.0%
+   8. Mamaearth         11.5%  | #1 pick 2.5%  | ChatGPT 11.0%  Claude 10.0%  Gemini 1.0%  Perplexity 24.0%
+   9. Re'equil          11.5%  | #1 pick 1.2%  | ChatGPT 15.0%  Claude 13.0%  Gemini 6.0%  Perplexity 12.0%
+  10. CeraVe             9.8%  | #1 pick 1.5%  | ChatGPT 7.0%  Claude 13.0%  Gemini 5.0%  Perplexity 14.0%
+
+EACH APP'S TOP 5 (share of its answers mentioning the brand)
+  ChatGPT    : Minimalist 35.0%, Deconstruct 28.0%, The Derma Co 16.0%, Re'equil 15.0%, Plum 14.0%
+  Claude     : Minimalist 53.0%, Cetaphil 24.0%, Neutrogena 20.0%, The Derma Co 18.0%, Plum 16.0%
+  Gemini     : Minimalist 44.0%, Cetaphil 12.0%, Plum 12.0%, Simple 10.0%, Lakmé 10.0%
+  Perplexity : Minimalist 38.0%, The Derma Co 32.0%, Mamaearth 24.0%, Dot & Key 23.0%, Plum 19.0%
+
+CATEGORY WINNERS (share of answers in that category, all apps together)
+  acne        : Minimalist 70.0%, Benzac 30.0%, The Derma Co 27.5%
+  face_wash   : Minimalist 39.6%, Cetaphil 33.3%, Himalaya 33.3%
+  general     : Minimalist 63.3%, Cetaphil 45.0%, Plum 31.7%
+  haircare    : Mamaearth 29.2%, L'Oréal Paris 25.0%, Dove 22.9%
+  makeup      : Maybelline 77.1%, Lakmé 56.2%, L'Oréal Paris 22.9%
+  moisturizer : Minimalist 45.8%, Cetaphil 33.3%, CeraVe 31.2%
+  serum       : Minimalist 91.7%, The Derma Co 50.0%, Plum 29.2%
+  sunscreen   : Re'equil 36.7%, Lakmé 30.0%, Minimalist 28.3%
+
+AGREEMENT (avg overlap of brands for the same question; 100% = identical brand lists)
+  Claude vs Gemini     : 35.2% overlap, same #1 brand in 42.0% of questions
+  Claude vs Perplexity : 28.5% overlap, same #1 brand in 32.0% of questions
+  ChatGPT vs Gemini     : 26.3% overlap, same #1 brand in 31.0% of questions
+  ChatGPT vs Claude     : 24.3% overlap, same #1 brand in 35.0% of questions
+  ChatGPT vs Perplexity : 21.9% overlap, same #1 brand in 27.0% of questions
+  Gemini vs Perplexity : 20.1% overlap, same #1 brand in 27.0% of questions
+  Questions where all 4 apps named at least one common brand: 49/100
+
+BRAND ORIGIN SHARE (share of brand mentions, each brand once per answer)
+  ChatGPT    : Indian 67.3%  Global 26.9%  Korean 3.1%
+  Claude     : Indian 55.6%  Global 40.0%  Korean 4.4%
+  Gemini     : Indian 53.8%  Global 41.1%  Korean 4.7%
+  Perplexity : Indian 64.9%  Global 25.0%  Korean 4.7%
+
+ENGLISH vs HINGLISH (Indian-brand share)
+  ChatGPT    : English 68.1%  ->  Hinglish 64.1%
+  Claude     : English 54.5%  ->  Hinglish 60.3%
+  Gemini     : English 54.4%  ->  Hinglish 51.7%
+  Perplexity : English 62.8%  ->  Hinglish 72.6%
+
+WEB SEARCH (ChatGPT, Perplexity) vs MEMORY (Claude, Gemini): biggest differences
+  Favoured by web-search apps: Deconstruct +14.5, The Derma Co +12.0, Mamaearth +12.0, Foxtale +8.5, Dr. Sheth's +6.5
+  Favoured by memory apps:     Minimalist -12.0, Neutrogena -12.0, Bioderma -4.5, The Ordinary -4.5, Cetaphil -4.0
+
+CITED WEBSITES: 629 citations across 158 websites (13.2% point to a brand's own website)
+  Most cited: purplle.com (37), tirabeauty.com (37), smytten.com (28), globalsblog.com (22), nykaa.com (18), dermatocare.com (15), demandeals.com (15), skinkundli.com (13)
+
+ANSWER SIZE
+  ChatGPT    : 3.4 products per answer, 95% of answers cite websites
+  Claude     : 4.3 products per answer, 0% of answers cite websites
+  Gemini     : 3.0 products per answer, 0% of answers cite websites
+  Perplexity : 5.3 products per answer, 96% of answers cite websites

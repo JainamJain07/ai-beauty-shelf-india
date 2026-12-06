@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "summary_v06",
+  "position": {
+    "x": 656,
+    "y": 82,
+    "z": 6000,
+    "height": 92,
+    "width": 200,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "brand_mentions"
+                    }
+                  },
+                  "Property": "Leader Mention Rate"
+                }
+              },
+              "queryRef": "brand_mentions.Leader Mention Rate",
+              "displayName": "Leader's mention rate"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

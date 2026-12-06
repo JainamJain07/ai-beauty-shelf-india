@@ -1,0 +1,70 @@
+table citations
+	lineageTag: 0f265b4c-f686-4181-be30-5495c164692d
+
+	measure 'Total Citations' = COUNTROWS(citations)
+		formatString: #,0
+		lineageTag: 2e149eed-3d74-4990-9187-293300a2e6ad
+
+	measure 'Websites Cited' = DISTINCTCOUNT(citations[domain])
+		formatString: #,0
+		lineageTag: d9d19ad6-254d-414a-873b-21fc9f10626c
+
+	measure 'Brand Site Share' = DIVIDE(CALCULATE(COUNTROWS(citations), citations[site_type] = "Brand website"), COUNTROWS(citations))
+		formatString: 0.0%
+		lineageTag: 4b9837c4-a4e4-49d0-a87b-2c91d8122c33
+
+	measure 'Citations Top8' = IF(NOT ISBLANK([Total Citations]) && RANKX(ALLSELECTED(citations[domain]), [Total Citations], , DESC, Dense) <= 8, [Total Citations])
+		formatString: #,0
+		lineageTag: 5372736c-093a-4226-88f3-b334b5bb22ae
+
+	column answer_id
+		dataType: string
+		lineageTag: 351751e2-c020-4b21-9144-48fda1887c21
+		summarizeBy: none
+		sourceColumn: answer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column domain
+		dataType: string
+		lineageTag: bc077d8a-b3c2-42dd-8b01-3319bac46056
+		summarizeBy: none
+		sourceColumn: domain
+
+		annotation SummarizationSetBy = Automatic
+
+	column site_type
+		dataType: string
+		lineageTag: 1f867578-d204-48e1-8bd9-4f0efe25ff91
+		summarizeBy: none
+		sourceColumn: site_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column site_brand
+		dataType: string
+		lineageTag: 4e8fb68b-2113-4ee2-a810-4bb460573bea
+		summarizeBy: none
+		sourceColumn: site_brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column url
+		dataType: string
+		lineageTag: 886261cd-9f76-40fd-b3fc-c8641e072e4a
+		summarizeBy: none
+		sourceColumn: url
+
+		annotation SummarizationSetBy = Automatic
+
+	partition citations = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\citations.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					#"Changed Types" = Table.TransformColumnTypes(#"Promoted Headers", {{"answer_id", type text}, {"domain", type text}, {"site_type", type text}, {"site_brand", type text}, {"url", type text}})
+				in
+					#"Changed Types"
+
+	annotation PBI_ResultType = Table

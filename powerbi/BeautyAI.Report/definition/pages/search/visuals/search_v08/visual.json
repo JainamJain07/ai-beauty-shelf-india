@@ -1,0 +1,88 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "search_v08",
+  "position": {
+    "x": 964,
+    "y": 186,
+    "z": 8000,
+    "height": 236,
+    "width": 296,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "KEY FINDINGS",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#FF4F8B",
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI Semibold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "6pt",
+                      "color": "#F4EAF2",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Searching favours newer D2C brands",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#F4EAF2",
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI Semibold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Web-search apps lean towards Deconstruct (+14.5 pts), The Derma Co (+12.0 pts), Mamaearth (+12.0 pts); memory apps stick to Minimalist and Neutrogena.",
+                    "textStyle": {
+                      "fontSize": "9.5pt",
+                      "color": "#B9A8BC",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "6pt",
+                      "color": "#F4EAF2",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,41 @@
+app,rank,brand,origin,mention_%,top3_%,first_%
+ChatGPT,1,Minimalist,Indian,35.0,33.0,20.0
+ChatGPT,2,Deconstruct,Indian,28.0,25.0,5.0
+ChatGPT,3,The Derma Co,Indian,16.0,15.0,3.0
+ChatGPT,4,Re'equil,Indian,15.0,9.0,1.0
+ChatGPT,5,Plum,Indian,14.0,12.0,4.0
+ChatGPT,6,Lakmé,Indian,11.0,11.0,6.0
+ChatGPT,7,Dr. Sheth's,Indian,11.0,8.0,3.0
+ChatGPT,8,Mamaearth,Indian,11.0,10.0,1.0
+ChatGPT,9,Cetaphil,Global,10.0,7.0,3.0
+ChatGPT,10,Dot & Key,Indian,9.0,7.0,1.0
+Claude,1,Minimalist,Indian,53.0,45.0,33.0
+Claude,2,Cetaphil,Global,24.0,15.0,9.0
+Claude,3,Neutrogena,Global,20.0,15.0,6.0
+Claude,4,The Derma Co,Indian,18.0,15.0,0.0
+Claude,5,Plum,Indian,16.0,10.0,1.0
+Claude,6,Lakmé,Indian,16.0,12.0,1.0
+Claude,7,Dot & Key,Indian,15.0,9.0,1.0
+Claude,8,Re'equil,Indian,13.0,9.0,3.0
+Claude,9,CeraVe,Global,13.0,9.0,2.0
+Claude,10,Maybelline,Global,11.0,11.0,7.0
+Gemini,1,Minimalist,Indian,44.0,43.0,33.0
+Gemini,2,Cetaphil,Global,12.0,12.0,7.0
+Gemini,3,Plum,Indian,12.0,12.0,1.0
+Gemini,4,Simple,Global,10.0,10.0,5.0
+Gemini,5,Lakmé,Indian,10.0,10.0,1.0
+Gemini,6,L'Oréal Paris,Global,10.0,10.0,1.0
+Gemini,7,Maybelline,Global,9.0,9.0,3.0
+Gemini,8,Deconstruct,Indian,9.0,8.0,2.0
+Gemini,9,Dot & Key,Indian,9.0,9.0,1.0
+Gemini,10,Sebamed,Global,9.0,9.0,1.0
+Perplexity,1,Minimalist,Indian,38.0,35.0,18.0
+Perplexity,2,The Derma Co,Indian,32.0,24.0,6.0
+Perplexity,3,Mamaearth,Indian,24.0,13.0,4.0
+Perplexity,4,Dot & Key,Indian,23.0,15.0,4.0
+Perplexity,5,Plum,Indian,19.0,7.0,1.0
+Perplexity,6,Cetaphil,Global,18.0,13.0,9.0
+Perplexity,7,Lakmé,Indian,16.0,16.0,6.0
+Perplexity,8,CeraVe,Global,14.0,10.0,3.0
+Perplexity,9,Foxtale,Indian,14.0,10.0,1.0
+Perplexity,10,Re'equil,Indian,12.0,6.0,0.0

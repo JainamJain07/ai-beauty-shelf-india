@@ -1,0 +1,211 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "summary_v13",
+  "position": {
+    "x": 954,
+    "y": 188,
+    "z": 13000,
+    "height": 512,
+    "width": 306,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "KEY FINDINGS",
+                    "textStyle": {
+                      "fontSize": "9pt",
+                      "color": "#FF4F8B",
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI Semibold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "6pt",
+                      "color": "#F4EAF2",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Minimalist leads by a mile",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#F4EAF2",
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI Semibold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Mentioned in 42.5% of AI answers, 2.4x the next brand (The Derma Co, 18.0%). It is #1 on all 4 apps.",
+                    "textStyle": {
+                      "fontSize": "9.5pt",
+                      "color": "#B9A8BC",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "6pt",
+                      "color": "#F4EAF2",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Indian brands own the shelf",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#F4EAF2",
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI Semibold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "61% of brand mentions go to Indian brands, 32% to global ones and only 4% to K-beauty.",
+                    "textStyle": {
+                      "fontSize": "9.5pt",
+                      "color": "#B9A8BC",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "6pt",
+                      "color": "#F4EAF2",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "The apps rarely agree",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#F4EAF2",
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI Semibold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "For the same question, two apps share only 20-35% of their brands. Your shortlist depends on which app you ask.",
+                    "textStyle": {
+                      "fontSize": "9.5pt",
+                      "color": "#B9A8BC",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "6pt",
+                      "color": "#F4EAF2",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Web search changes the answer",
+                    "textStyle": {
+                      "fontSize": "11pt",
+                      "color": "#F4EAF2",
+                      "fontWeight": "bold",
+                      "fontFamily": "Segoe UI Semibold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Deconstruct appears in 28% of ChatGPT's answers but 0% of Claude's.",
+                    "textStyle": {
+                      "fontSize": "9.5pt",
+                      "color": "#B9A8BC",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "6pt",
+                      "color": "#F4EAF2",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Method: 100 questions x 4 apps, each asked once. ChatGPT & Perplexity searched the web; Claude & Gemini answered from memory.",
+                    "textStyle": {
+                      "fontSize": "8pt",
+                      "color": "#7D6C80",
+                      "fontFamily": "Segoe UI"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

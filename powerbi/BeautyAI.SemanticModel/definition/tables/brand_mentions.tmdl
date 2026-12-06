@@ -1,0 +1,110 @@
+table brand_mentions
+	lineageTag: 18bb46f1-7619-496b-bb18-2b6b75d6d654
+
+	measure 'Total Questions' = DISTINCTCOUNT(answers[question_id])
+		formatString: #,0
+		lineageTag: 9b3bd824-9acc-497c-bc28-942cf5e5571e
+
+	measure 'Total Answers' = COUNTROWS(answers)
+		formatString: #,0
+		lineageTag: b508497b-8229-4470-bb01-c7d99008b987
+
+	measure 'Brands Recommended' = DISTINCTCOUNT(brand_mentions[brand])
+		formatString: #,0
+		lineageTag: aaf7b155-6350-452b-b0e9-c96d6e73a344
+
+	measure 'Brand Mentions' = COUNTROWS(brand_mentions)
+		formatString: #,0
+		lineageTag: c285e0bd-9e48-43b8-bec5-438f92b295bb
+
+	measure 'Avg Products per Answer' = AVERAGE(answers[n_products])
+		formatString: 0.0
+		lineageTag: c2691445-cc95-45c2-8e55-32f63b1d8604
+
+	measure 'Mention Rate' = DIVIDE(DISTINCTCOUNT(brand_mentions[answer_id]), [Total Answers])
+		formatString: 0.0%
+		lineageTag: c4d5f68e-e00e-4a0d-b9a6-f6072f234327
+
+	measure 'First Pick Rate' = DIVIDE(CALCULATE(DISTINCTCOUNT(brand_mentions[answer_id]), brand_mentions[best_rank] = 1), [Total Answers])
+		formatString: 0.0%
+		lineageTag: 4eb94c16-a108-4c76-aac0-22c2575ba83c
+
+	measure 'Indian Brand Share' = DIVIDE(CALCULATE(COUNTROWS(brand_mentions), brands[origin] = "Indian"), COUNTROWS(brand_mentions))
+		formatString: 0.0%
+		lineageTag: d98ea7bd-4984-42af-a67d-002c2edcf933
+
+	measure 'Mention Rate Top10' = IF(NOT ISBLANK([Mention Rate]) && RANKX(ALLSELECTED(brands[brand]), [Mention Rate], , DESC, Dense) <= 10, [Mention Rate])
+		formatString: 0.0%
+		lineageTag: d834b24c-06be-4f1a-90a8-e84dfdd0d2f8
+
+	measure 'Heat Rate' = IF(MAX(brands[overall_rank]) <= 15, [Mention Rate])
+		formatString: 0%
+		lineageTag: cd17a11a-99d5-459e-bf30-a2d62d99ad8e
+
+	measure 'Top Brand' = CONCATENATEX(TOPN(1, VALUES(brands[brand]), [Mention Rate], DESC), brands[brand], ", ")
+		lineageTag: a5d21aa5-9b22-48f9-85f5-a5d9d4ee4c45
+
+	measure 'Leader Mention Rate' = MAXX(VALUES(brands[brand]), [Mention Rate])
+		formatString: 0.0%
+		lineageTag: f8dc329f-1625-4055-afb3-2fa47b2ba2d6
+
+	measure 'Web Search Rate' = CALCULATE([Mention Rate], apps[search_mode] = "Web search")
+		formatString: 0.0%
+		lineageTag: 2a214eb3-ec62-4ac1-adf9-a0df52411de5
+
+	measure 'Memory Rate' = CALCULATE([Mention Rate], apps[search_mode] = "Memory")
+		formatString: 0.0%
+		lineageTag: 0a4af5a4-59d6-4a6f-840c-bcc41889e1eb
+
+	measure 'Web minus Memory' = [Web Search Rate] - [Memory Rate]
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: 16617752-86a4-4d0a-94c7-3bc68dfcbaf1
+
+	measure 'Gap Top15' = IF(NOT ISBLANK([Web minus Memory]) && RANKX(ALLSELECTED(brands[brand]), ABS([Web minus Memory]), , DESC, Dense) <= 15, [Web minus Memory])
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: 1d3e1e8a-ef89-48d9-8811-35ebfecd43e2
+
+	measure 'Favoured by Web Search' = IF([Gap Top15] > 0, [Gap Top15])
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: 01f17dbe-0cd1-4b94-8212-6019d3e29ff3
+
+	measure 'Favoured by Memory' = IF([Gap Top15] < 0, [Gap Top15])
+		formatString: +0.0%;-0.0%;0.0%
+		lineageTag: 26f567e4-48d6-4161-bf8d-11b3c5738672
+
+	column answer_id
+		dataType: string
+		lineageTag: f4126430-21c3-43ce-b650-def88a6b5a3b
+		summarizeBy: none
+		sourceColumn: answer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column brand
+		dataType: string
+		lineageTag: 0f90184f-882e-46f1-9a95-f2929b9c2a6e
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column best_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d9b3af6-86b9-460d-95ed-6d4dda9924da
+		summarizeBy: none
+		sourceColumn: best_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	partition brand_mentions = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\brand_mentions.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					#"Changed Types" = Table.TransformColumnTypes(#"Promoted Headers", {{"answer_id", type text}, {"brand", type text}, {"best_rank", Int64.Type}})
+				in
+					#"Changed Types"
+
+	annotation PBI_ResultType = Table

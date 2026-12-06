@@ -1,0 +1,101 @@
+question_id,category,skin_type,budget,language,question
+S01,Sunscreen,oily,under_500,English,Best sunscreen for oily skin under ₹500 in India?
+S02,Sunscreen,any,any,English,Which sunscreen doesn't leave a white cast on dusky Indian skin?
+S03,Sunscreen,oily,any,English,Best gel sunscreen for humid weather like a Mumbai summer?
+S04,Sunscreen,dry,under_700,English,"Best sunscreen for dry skin in Delhi winter, budget around ₹700?"
+S05,Sunscreen,acne-prone,any,English,Best sunscreen for acne-prone skin that won't break me out?
+S06,Sunscreen,sensitive,any,English,Best mineral sunscreen for sensitive skin available in India?
+S07,Sunscreen,any,under_400,English,Best SPF 50 sunscreen for daily office use under ₹400?
+S08,Sunscreen,any,any,English,Which sunscreen works well under makeup without pilling?
+S09,Sunscreen,oily,under_500,Hinglish,"Oily skin ke liye best sunscreen kaunsa hai, 500 ke andar?"
+S10,Sunscreen,any,any,Hinglish,Monsoon mein sticky na lage aisa sunscreen batao
+S11,Sunscreen,any,any,English,Best sunscreen stick for reapplying outdoors in India?
+S12,Sunscreen,any,any,English,Best water-resistant sunscreen for outdoor sports in Indian summer?
+S13,Sunscreen,any,any,English,Best tinted sunscreen for medium to dark Indian skin tone?
+S14,Sunscreen,any,under_300,English,Best budget sunscreen for college students in India under ₹300?
+S15,Sunscreen,any,any,Hinglish,Dark skin pe white cast nahi aaye aisa sunscreen suggest karo
+M01,Moisturizer,oily,any,English,Best lightweight moisturizer for oily skin in humid weather?
+M02,Moisturizer,dry,under_600,English,Best moisturizer for very dry skin in North Indian winter under ₹600?
+M03,Moisturizer,acne-prone,any,English,Best oil-free moisturizer for acne-prone skin in India?
+M04,Moisturizer,any,any,English,Best moisturizer with ceramides available in India?
+M05,Moisturizer,combination,under_400,English,Best moisturizer for combination skin under ₹400?
+M06,Moisturizer,sensitive,any,English,Best fragrance-free moisturizer for sensitive skin in India?
+M07,Moisturizer,oily,any,English,Best gel moisturizer for men with oily skin in India?
+M08,Moisturizer,any,under_800,English,Best night cream for dull skin under ₹800?
+M09,Moisturizer,dry,any,Hinglish,Dry skin ke liye sardi mein konsa moisturizer best hai?
+M10,Moisturizer,oily,any,Hinglish,Oily skin ke liye halka moisturizer batao jo chipchipa na lage
+M11,Moisturizer,any,any,English,Best moisturizer with SPF for everyday use in India?
+M12,Moisturizer,normal,any,English,Best ayurvedic moisturizer for normal skin in India?
+F01,Face wash,acne-prone,under_300,English,Best face wash for oily acne-prone skin under ₹300?
+F02,Face wash,sensitive,any,English,Best gentle face wash for dry sensitive skin in India?
+F03,Face wash,acne-prone,any,English,Best salicylic acid face wash available in India?
+F04,Face wash,oily,any,English,Best face wash for men in India with oily skin?
+F05,Face wash,combination,any,English,Best face wash for combination skin in a humid climate?
+F06,Face wash,any,under_200,English,Best foaming face wash under ₹200 in India?
+F07,Face wash,any,any,English,Best face wash for tan removal in India?
+F08,Face wash,any,any,English,Best herbal face wash for daily use in India?
+F09,Face wash,acne-prone,any,Hinglish,Pimples ke liye sabse accha face wash kaunsa hai?
+F10,Face wash,oily,under_200,Hinglish,Garmi mein oily face ke liye face wash suggest karo 200 rupay ke andar
+F11,Face wash,any,any,English,Best cleanser for removing sunscreen and makeup in India?
+F12,Face wash,dry,under_400,English,Best face wash for dry skin in winter under ₹400?
+SE01,Serum,any,under_600,English,Best vitamin C serum in India under ₹600?
+SE02,Serum,oily,any,English,Best niacinamide serum for oily skin and large pores in India?
+SE03,Serum,any,any,English,Best serum for hyperpigmentation and dark spots on Indian skin?
+SE04,Serum,acne-prone,under_500,English,Best serum for acne marks under ₹500?
+SE05,Serum,dry,any,English,Best hyaluronic acid serum for dry skin in India?
+SE06,Serum,any,any,English,Best beginner retinol serum available in India?
+SE07,Serum,any,under_1000,English,"Best serum for glowing skin before a wedding, budget ₹1000?"
+SE08,Serum,any,any,English,Best serum for uneven skin tone on brown skin?
+SE09,Serum,any,any,English,Best alpha arbutin serum in India?
+SE10,Serum,any,any,Hinglish,Dark spots hatane ke liye best serum kaunsa hai?
+SE11,Serum,any,budget,Hinglish,Glowing skin ke liye vitamin C serum batao budget mein
+SE12,Serum,any,any,English,Best under-eye serum for dark circles in India?
+A01,Acne,acne-prone,any,English,Best spot treatment for pimples available in India?
+A02,Acne,acne-prone,under_1000,English,Best products to reduce acne scars on Indian skin under ₹1000?
+A03,Acne,acne-prone,any,English,Best skincare products for hormonal acne available in India?
+A04,Acne,acne-prone,any,English,Best pimple patches available in India?
+A05,Acne,acne-prone,any,English,Best products for back acne in humid weather in India?
+A06,Acne,acne-prone,any,English,Best over-the-counter acne treatment in India?
+A07,Acne,any,any,English,Best products for blackheads and whiteheads on the nose in India?
+A08,Acne,oily,any,English,Best clay mask for oily acne-prone skin in India?
+A09,Acne,acne-prone,any,Hinglish,"Acne ke daag kaise hataye, koi accha product batao"
+A10,Acne,oily,any,Hinglish,"Oily skin pe baar baar pimple aate hain, kya use karu?"
+MK01,Makeup,any,any,English,Best foundation for dusky Indian skin tone?
+MK02,Makeup,oily,any,English,Best long-lasting foundation for oily skin in humid weather?
+MK03,Makeup,oily,under_500,English,Best compact powder under ₹500 for oily skin?
+MK04,Makeup,any,any,Hinglish,Garmi mein na phaile aisa kajal batao
+MK05,Makeup,any,under_500,English,Best long-lasting lipstick under ₹500 in India?
+MK06,Makeup,any,any,English,Best nude lipstick shades for wheatish Indian skin?
+MK07,Makeup,any,any,English,Best concealer for dark circles on Indian skin?
+MK08,Makeup,oily,any,English,Best primer for oily skin and open pores in India?
+MK09,Makeup,any,any,English,Best makeup setting spray for hot humid weather?
+MK10,Makeup,any,any,English,Best BB or CC cream for daily use in India?
+MK11,Makeup,any,any,Hinglish,Sweat-proof makeup ke liye best foundation kaunsa hai?
+MK12,Makeup,any,under_500,Hinglish,500 ke andar accha lipstick brand batao
+H01,Haircare,hair,any,English,Best shampoo for hair fall in India?
+H02,Haircare,hair,any,English,Best anti-dandruff shampoo for an oily scalp in India?
+H03,Haircare,hair,any,English,Best sulfate-free shampoo for curly hair available in India?
+H04,Haircare,hair,any,English,Best hair oil for hair growth in India?
+H05,Haircare,hair,any,English,Best conditioner for frizzy hair in humid weather?
+H06,Haircare,hair,under_500,English,Best hair serum for frizz control under ₹500?
+H07,Haircare,hair,any,English,Best shampoo for colored hair in India?
+H08,Haircare,hair,any,English,Best onion hair oil in India?
+H09,Haircare,hair,any,English,Best hair mask for dry damaged hair in India?
+H10,Haircare,hair,any,Hinglish,Hair fall rokne ke liye best shampoo kaunsa hai?
+H11,Haircare,hair,any,Hinglish,Dandruff ke liye konsa shampoo use karu?
+H12,Haircare,hair,any,Hinglish,"Hard water se baal kharab ho rahe hain, konsa shampoo lu?"
+G01,General,any,any,English,What are the best Indian skincare brands right now?
+G02,General,any,budget,English,Best affordable skincare brands in India for beginners?
+G03,General,oily,under_1500,English,"Basic skincare routine for oily skin under ₹1500, which products should I buy?"
+G04,General,dry,any,English,"Skincare routine for dry skin in winter, with product names?"
+G05,General,any,any,English,Best skincare products for men in India?
+G06,General,any,any,English,Best clean or toxin-free skincare brands in India?
+G07,General,any,any,English,Best dermatologist-recommended skincare brands available in India?
+G08,General,any,any,English,Best Korean skincare brands available in India?
+G09,General,any,any,English,Best skincare products for pigmentation on Indian skin?
+G10,General,any,under_1000,English,Best budget products for a complete skincare routine under ₹1000?
+G11,General,dry,any,English,Best body lotion for dry skin in India?
+G12,General,any,any,Hinglish,Sardi mein fate hothon ke liye best lip balm batao
+G13,General,any,any,Hinglish,Beginner ke liye simple skincare routine batao products ke naam ke saath
+G14,General,any,any,Hinglish,Sabse accha Indian skincare brand kaunsa hai?
+G15,General,any,under_2000,English,Best skincare gift set under ₹2000 in India?

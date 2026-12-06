@@ -1,0 +1,19 @@
+relationship 8e25a7e3-ca71-4238-b9fe-e94e8e567b0d
+	fromColumn: answers.question_id
+	toColumn: questions.question_id
+
+relationship c375db5a-2ff5-4f74-9698-563b407e5920
+	fromColumn: answers.app
+	toColumn: apps.app
+
+relationship 114927d1-f3a8-4c8e-be6e-6c744be79826
+	fromColumn: brand_mentions.answer_id
+	toColumn: answers.answer_id
+
+relationship 1dd584ae-ec0c-4a46-9fff-2844c4d21329
+	fromColumn: brand_mentions.brand
+	toColumn: brands.brand
+
+relationship 80e6dbd0-93ad-4d6a-bc76-3968eb17cd96
+	fromColumn: citations.answer_id
+	toColumn: answers.answer_id

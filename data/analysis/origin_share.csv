@@ -1,0 +1,13 @@
+app,language,brand_mentions,Indian_%,Global_%,Korean_%,Unknown_%,Generic_%
+ChatGPT,all,324,67.3,26.9,3.1,2.8,0.0
+ChatGPT,en,260,68.1,25.4,3.8,2.7,0.0
+ChatGPT,hinglish,64,64.1,32.8,0.0,3.1,0.0
+Claude,all,385,55.6,40.0,4.4,0.0,0.0
+Claude,en,312,54.5,40.7,4.8,0.0,0.0
+Claude,hinglish,73,60.3,37.0,2.7,0.0,0.0
+Gemini,all,299,53.8,41.1,4.7,0.3,0.0
+Gemini,en,239,54.4,40.2,5.0,0.4,0.0
+Gemini,hinglish,60,51.7,45.0,3.3,0.0,0.0
+Perplexity,all,507,64.9,25.0,4.7,4.5,0.8
+Perplexity,en,401,62.8,24.9,6.0,5.5,0.7
+Perplexity,hinglish,106,72.6,25.5,0.0,0.9,0.9

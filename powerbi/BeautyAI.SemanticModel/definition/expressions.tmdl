@@ -1,0 +1,4 @@
+expression DataFolder = "D:\New folder (2)\BeautyAI_powerbi\BeautyAI\powerbi\data" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: e46e8010-a027-44e4-891c-32ac8fe34acd
+
+	annotation PBI_ResultType = Text

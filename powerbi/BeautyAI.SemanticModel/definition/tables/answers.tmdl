@@ -1,0 +1,80 @@
+table answers
+	lineageTag: 984e2e0d-53cc-4124-acc1-3e0a9a891192
+
+	column answer_id
+		dataType: string
+		lineageTag: 1003b76e-3b1a-4a89-9fdf-b6f804b5f2cf
+		summarizeBy: none
+		sourceColumn: answer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column question_id
+		dataType: string
+		lineageTag: 084d2d9b-4fb4-42d9-a5f3-b2b1618f50b1
+		summarizeBy: none
+		sourceColumn: question_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column app
+		dataType: string
+		lineageTag: e0a6ebf0-16c6-4f8f-8ff2-e4f7e33867ed
+		summarizeBy: none
+		sourceColumn: app
+
+		annotation SummarizationSetBy = Automatic
+
+	column used_web
+		dataType: string
+		lineageTag: dbfc5793-477f-4e43-bbe0-58eba4cc740d
+		summarizeBy: none
+		sourceColumn: used_web
+
+		annotation SummarizationSetBy = Automatic
+
+	column n_products
+		dataType: int64
+		formatString: 0
+		lineageTag: 071ef3a5-9e14-40fb-b2fc-6220d47ccae7
+		summarizeBy: none
+		sourceColumn: n_products
+
+		annotation SummarizationSetBy = Automatic
+
+	column n_links
+		dataType: int64
+		formatString: 0
+		lineageTag: b45a6797-7d22-4f1d-b16b-cbb7665a8836
+		summarizeBy: none
+		sourceColumn: n_links
+
+		annotation SummarizationSetBy = Automatic
+
+	column recommended_products
+		dataType: string
+		lineageTag: f2c0428c-80b0-4171-ba6c-ea2dc9c0329c
+		summarizeBy: none
+		sourceColumn: recommended_products
+
+		annotation SummarizationSetBy = Automatic
+
+	column answer_text
+		dataType: string
+		lineageTag: 1c8b95be-7d9d-4813-8427-31a5fa5c9072
+		summarizeBy: none
+		sourceColumn: answer_text
+
+		annotation SummarizationSetBy = Automatic
+
+	partition answers = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\answers.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					#"Changed Types" = Table.TransformColumnTypes(#"Promoted Headers", {{"answer_id", type text}, {"question_id", type text}, {"app", type text}, {"used_web", type text}, {"n_products", Int64.Type}, {"n_links", Int64.Type}, {"recommended_products", type text}, {"answer_text", type text}})
+				in
+					#"Changed Types"
+
+	annotation PBI_ResultType = Table

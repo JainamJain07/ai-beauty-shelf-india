@@ -1,0 +1,7 @@
+App pair,Brand overlap,Same #1 brand
+ChatGPT vs Claude,0.243,0.35
+ChatGPT vs Gemini,0.263,0.31
+ChatGPT vs Perplexity,0.21899999999999997,0.27
+Claude vs Gemini,0.35200000000000004,0.42
+Claude vs Perplexity,0.285,0.32
+Gemini vs Perplexity,0.201,0.27

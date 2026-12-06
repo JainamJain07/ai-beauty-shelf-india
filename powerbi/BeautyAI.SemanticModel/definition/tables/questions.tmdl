@@ -1,0 +1,62 @@
+table questions
+	lineageTag: 5b56f5e8-232d-4c29-9583-d315126de3f4
+
+	column question_id
+		dataType: string
+		lineageTag: 95ae1eb0-b6c1-4dcb-8ad3-c9995fd8eda9
+		summarizeBy: none
+		sourceColumn: question_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: de30dc96-3561-4bd0-a334-d0365da6a1ea
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column skin_type
+		dataType: string
+		lineageTag: 0891671f-ea04-48ce-8aeb-fae8f4057107
+		summarizeBy: none
+		sourceColumn: skin_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column budget
+		dataType: string
+		lineageTag: 43bdb472-8154-493d-983a-23b5080de1ce
+		summarizeBy: none
+		sourceColumn: budget
+
+		annotation SummarizationSetBy = Automatic
+
+	column language
+		dataType: string
+		lineageTag: 539c1707-4068-4f1b-806f-678f8254d3ea
+		summarizeBy: none
+		sourceColumn: language
+
+		annotation SummarizationSetBy = Automatic
+
+	column question
+		dataType: string
+		lineageTag: 30356c55-d7d1-4110-8fb1-ff3840b6404d
+		summarizeBy: none
+		sourceColumn: question
+
+		annotation SummarizationSetBy = Automatic
+
+	partition questions = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "\questions.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+					#"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+					#"Changed Types" = Table.TransformColumnTypes(#"Promoted Headers", {{"question_id", type text}, {"category", type text}, {"skin_type", type text}, {"budget", type text}, {"language", type text}, {"question", type text}})
+				in
+					#"Changed Types"
+
+	annotation PBI_ResultType = Table
