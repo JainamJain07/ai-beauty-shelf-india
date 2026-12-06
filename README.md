@@ -28,7 +28,7 @@ This project measures which brands win that shelf in India, across **ChatGPT, Cl
 
 ## 📊 Dashboard
 
-An interactive dashboard in two versions: **Streamlit** (live link) and **Power BI** (`.pbip` project). Every chart reacts to the filters: AI app, language (English / Hinglish), category and search mode.
+An interactive dashboard in two versions: **Streamlit** (https://ai-brand-picks.streamlit.app/) and **Power BI** (`.pbip` project). Every chart reacts to the filters: AI app, language (English / Hinglish), category and search mode.
 
 | Page | What it shows |
 |---|---|
